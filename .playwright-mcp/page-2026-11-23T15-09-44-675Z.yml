@@ -1,0 +1,152 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e3]:
+    - banner [ref=f12e4]:
+      - generic [ref=f12e5]:
+        - generic [ref=f12e6]:
+          - button [ref=f12e7] [cursor=pointer]
+          - paragraph [ref=f12e13]:
+            - strong [ref=f12e14]: Sustable
+            - text: Carbon
+        - generic [ref=f12e15]:
+          - button [ref=f12e16] [cursor=pointer]:
+            - paragraph [ref=f12e20]: Sustable Şirketi
+          - separator [ref=f12e21]
+          - button [ref=f12e22] [cursor=pointer]
+          - button "0" [ref=f12e29] [cursor=pointer]
+          - button "settings" [ref=f12e37] [cursor=pointer]
+          - button [ref=f12e41] [cursor=pointer]
+    - generic [ref=f12e43]:
+      - generic [ref=f12e44]:
+        - navigation:
+          - generic [ref=f12e45]:
+            - button [ref=f12e46] [cursor=pointer]
+            - region "scrollable content" [ref=f12e54]:
+              - generic [ref=f12e56]:
+                - list [ref=f12e57]:
+                  - listitem [ref=f12e58] [cursor=pointer]: Genel
+                  - generic [ref=f12e61]:
+                    - link [ref=f12e62] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/home
+                      - button "Ana Sayfa" [ref=f12e63]
+                    - link [ref=f12e69] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/analytics
+                      - button "Analitik" [ref=f12e70]
+                - list [ref=f12e76]:
+                  - listitem [ref=f12e77] [cursor=pointer]: Karbon Ayak İzi
+                  - generic [ref=f12e80]:
+                    - link [ref=f12e81] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                      - button "Hesaplama" [ref=f12e82]
+                    - link [ref=f12e88] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                      - button "Sonuçlar" [ref=f12e89]
+                    - link [ref=f12e95] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-source
+                      - button "Sera Gazı Kaynakları" [ref=f12e96]
+                    - button "Yönetici İşlemleri" [ref=f12e102] [cursor=pointer]
+                    - link [ref=f12e110] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                      - button "Onay Bekleyen Kayıtlarım" [ref=f12e111]
+                - list [ref=f12e117]:
+                  - listitem [ref=f12e118] [cursor=pointer]: Su Ayak İzi
+                  - generic [ref=f12e121]:
+                    - link [ref=f12e122] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                      - button "Hesaplama" [ref=f12e123]
+                    - link [ref=f12e129] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                      - button "Sonuçlar" [ref=f12e130]
+                    - link [ref=f12e136] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                      - button "Su Envanteri" [ref=f12e137]
+                    - link [ref=f12e143] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                      - button "Yoğunluk Takip Parametresi" [ref=f12e144]
+                - list [ref=f12e150]:
+                  - listitem [ref=f12e151] [cursor=pointer]: Raporlama
+                  - generic [ref=f12e154]:
+                    - link [ref=f12e155] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/iso-report
+                      - button "ISO 14064-1" [ref=f12e156]
+                    - link [ref=f12e163] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-report
+                      - button "GHG Protokol" [ref=f12e164]
+                    - link [ref=f12e169] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cdp-report
+                      - button "CDP" [ref=f12e170]
+                    - link [ref=f12e186] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f12e187]
+                - list [ref=f12e194]:
+                  - listitem [ref=f12e195] [cursor=pointer]: Dekarbonizasyon
+                  - generic [ref=f12e198]:
+                    - link [ref=f12e199] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/decarbonization
+                      - button "Azaltım" [ref=f12e200]
+                    - link [ref=f12e206] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/simulation
+                      - button "Simülasyon" [ref=f12e207]
+                - list [ref=f12e213]:
+                  - listitem [ref=f12e214] [cursor=pointer]: Dengeleme
+                  - link [ref=f12e218] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/cfi
+                    - button "Karbon Finansal Araçları" [ref=f12e219]
+                - list [ref=f12e225]:
+                  - listitem [ref=f12e226] [cursor=pointer]: Envanter
+                  - button "Envanter Yönetimi" [ref=f12e230] [cursor=pointer]
+      - main [ref=f12e239]:
+        - generic [ref=f12e240]:
+          - generic [ref=f12e243]:
+            - heading "Hesaplama" [level=4] [ref=f12e244]
+            - navigation [ref=f12e245]:
+              - list [ref=f12e246]:
+                - listitem [ref=f12e247]:
+                  - link "Ana Sayfa" [ref=f12e248] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                - listitem [aria-hidden] [ref=f12e249]
+                - listitem [ref=f12e251]:
+                  - generic: Hesaplama
+          - generic [ref=f12e252]:
+            - generic [ref=f12e254]:
+              - generic [ref=f12e255]: Yıl Seç
+              - generic [ref=f12e256]:
+                - combobox "Yıl Seç 2025" [ref=f12e257] [cursor=pointer]: "2025"
+                - textbox [aria-hidden]: "2025"
+                - group [aria-hidden]:
+                  - generic: Yıl Seç
+            - generic [ref=f12e261]:
+              - combobox "Tesis Seç" [expanded] [active] [ref=f12e262]
+              - button "Kapat" [ref=f12e264] [cursor=pointer]
+              - group [aria-hidden]
+            - generic [ref=f12e269]:
+              - generic: Kapsam Seç
+              - generic [ref=f12e270]:
+                - combobox "Kapsam Seç" [ref=f12e271]
+                - button "Aç" [ref=f12e273] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: Kapsam Seç
+            - generic [ref=f12e278]:
+              - generic: Kategori Seç
+              - generic [ref=f12e279]:
+                - combobox "Kategori Seç" [ref=f12e280]
+                - button "Aç" [ref=f12e282] [cursor=pointer]
+                - group [aria-hidden]:
+                  - generic: Kategori Seç
+          - separator [ref=f12e285]
+          - generic [ref=f12e288]:
+            - img "empty content" [ref=f12e289]
+            - generic [ref=f12e290]: Faaliyet verisi girmek için zorunlu alanları doldurunuz
+  - generic [ref=f12e295] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f12e296]
+    - generic [ref=f12e300]:
+      - button "Open issues overlay" [ref=f12e301]:
+        - generic [ref=f12e302]:
+          - generic [aria-hidden] [ref=f12e303]: "0"
+          - generic [ref=f12e304]: "1"
+        - generic [ref=f12e305]: Issue
+      - button "Collapse issues badge" [ref=f12e306]
+  - alert [ref=f12e309]
+  - listbox [ref=f12e311]:
+    - option "0001 - Bursa Şube" [ref=f12e312] [cursor=pointer]
+    - option "0002 - İstanbul Şube" [ref=f12e313] [cursor=pointer]
+    - option "0003 - Ankara Şube" [ref=f12e314] [cursor=pointer]

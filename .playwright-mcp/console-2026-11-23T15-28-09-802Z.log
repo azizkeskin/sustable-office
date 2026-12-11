@@ -1,0 +1,32 @@
+[     120ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[     203ms] [LOG] [Fast Refresh] done in 182ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[     340ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     861ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /facility/page @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1199ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-ghg-source/group/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    6347ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/cyan-blur.png:1
+[    6358ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/red-blur.png:1
+[    9946ms] [ERROR] MUI: A component is changing the uncontrolled value state of Autocomplete to be controlled.
+Elements should not switch from uncontrolled to controlled (or vice versa).
+Decide between using a controlled or uncontrolled Autocomplete element for the lifetime of the component.
+The nature of the state is determined during the first render. It's considered controlled if the value is not `undefined`.
+More info: https://fb.me/react-controlled-components @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   14147ms] [ERROR] MUI: A component is changing the uncontrolled value state of Autocomplete to be controlled.
+Elements should not switch from uncontrolled to controlled (or vice versa).
+Decide between using a controlled or uncontrolled Autocomplete element for the lifetime of the component.
+The nature of the state is determined during the first render. It's considered controlled if the value is not `undefined`.
+More info: https://fb.me/react-controlled-components @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   21560ms] [ERROR] MUI: A component is changing the uncontrolled value state of Autocomplete to be controlled.
+Elements should not switch from uncontrolled to controlled (or vice versa).
+Decide between using a controlled or uncontrolled Autocomplete element for the lifetime of the component.
+The nature of the state is determined during the first render. It's considered controlled if the value is not `undefined`.
+More info: https://fb.me/react-controlled-components @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   22847ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-ghg-source/create-group @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   23003ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   23064ms] [LOG] [Fast Refresh] done in 161ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   23281ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   23282ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-ghg-source/group/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771

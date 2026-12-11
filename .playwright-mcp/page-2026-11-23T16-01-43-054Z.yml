@@ -1,0 +1,283 @@
+- generic [ref=f14e1]:
+  - generic [ref=f14e3]:
+    - banner [ref=f14e4]:
+      - generic [ref=f14e5]:
+        - generic [ref=f14e6]:
+          - button [ref=f14e7] [cursor=pointer]
+          - paragraph [ref=f14e13]:
+            - strong [ref=f14e14]: Sustable
+            - text: Carbon
+        - generic [ref=f14e15]:
+          - button [ref=f14e934] [cursor=pointer]:
+            - paragraph [ref=f14e20]: Sustable Şirketi
+          - separator [ref=f14e21]
+          - button [ref=f14e22] [cursor=pointer]
+          - button "1" [ref=f14e935] [cursor=pointer]
+          - button "settings" [ref=f14e936] [cursor=pointer]
+          - button [ref=f14e42] [cursor=pointer]
+    - generic [ref=f14e44]:
+      - generic [ref=f14e45]:
+        - navigation:
+          - generic [ref=f14e46]:
+            - button [ref=f14e47] [cursor=pointer]
+            - region "scrollable content" [ref=f14e937]:
+              - generic [ref=f14e57]:
+                - list [ref=f14e58]:
+                  - listitem [ref=f14e59] [cursor=pointer]: Genel
+                  - generic [ref=f14e62]:
+                    - link [ref=f14e938] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/home
+                      - button "Ana Sayfa" [ref=f14e939]
+                    - link [ref=f14e940] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/analytics
+                      - button "Analitik" [ref=f14e941]
+                - list [ref=f14e77]:
+                  - listitem [ref=f14e78] [cursor=pointer]: Karbon Ayak İzi
+                  - generic [ref=f14e81]:
+                    - link [ref=f14e942] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                      - button "Hesaplama" [ref=f14e943]
+                    - link [ref=f14e944] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                      - button "Sonuçlar" [ref=f14e945]
+                    - link [ref=f14e946] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-source
+                      - button "Sera Gazı Kaynakları" [ref=f14e947]
+                    - button "Yönetici İşlemleri" [ref=f14e948] [cursor=pointer]
+                    - link [ref=f14e949] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                      - button "Onay Bekleyen Kayıtlarım" [ref=f14e950]
+                - list [ref=f14e118]:
+                  - listitem [ref=f14e119] [cursor=pointer]: Su Ayak İzi
+                  - generic [ref=f14e122]:
+                    - link [ref=f14e951] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                      - button "Hesaplama" [ref=f14e952]
+                    - link [ref=f14e953] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                      - button "Sonuçlar" [ref=f14e954]
+                    - link [ref=f14e955] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                      - button "Su Envanteri" [ref=f14e956]
+                    - link [ref=f14e957] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                      - button "Yoğunluk Takip Parametresi" [ref=f14e958]
+                - list [ref=f14e151]:
+                  - listitem [ref=f14e152] [cursor=pointer]: Raporlama
+                  - generic [ref=f14e155]:
+                    - link [ref=f14e959] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/iso-report
+                      - button "ISO 14064-1" [ref=f14e960]
+                    - link [ref=f14e961] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-report
+                      - button "GHG Protokol" [ref=f14e962]
+                    - link [ref=f14e963] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cdp-report
+                      - button "CDP" [ref=f14e964]
+                    - link [ref=f14e965] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f14e966]
+                - list [ref=f14e195]:
+                  - listitem [ref=f14e196] [cursor=pointer]: Dekarbonizasyon
+                  - generic [ref=f14e199]:
+                    - link [ref=f14e967] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/decarbonization
+                      - button "Azaltım" [ref=f14e968]
+                    - link [ref=f14e969] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/simulation
+                      - button "Simülasyon" [ref=f14e970]
+                - list [ref=f14e214]:
+                  - listitem [ref=f14e215] [cursor=pointer]: Dengeleme
+                  - link [ref=f14e971] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/cfi
+                    - button "Karbon Finansal Araçları" [ref=f14e972]
+                - list [ref=f14e226]:
+                  - listitem [ref=f14e227] [cursor=pointer]: Envanter
+                  - button "Envanter Yönetimi" [ref=f14e973] [cursor=pointer]
+      - main [ref=f14e240]:
+        - generic [ref=f14e241]:
+          - generic [ref=f14e244]:
+            - heading "Sera Gazı Kaynağı Oluştur" [level=4] [ref=f14e974]
+            - navigation [ref=f14e246]:
+              - list [ref=f14e247]:
+                - listitem [ref=f14e248]:
+                  - link "Ana Sayfa" [ref=f14e975] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                - listitem [aria-hidden] [ref=f14e250]
+                - listitem [ref=f14e252]:
+                  - link "Sera Gazı Kaynakları":
+                    - /url: http://localhost:4201/carbon/com/138/ghg-source
+          - generic [ref=f14e254]:
+            - generic [ref=f14e255]:
+              - generic [ref=f14e256]: Genel Bilgiler
+              - generic [ref=f14e261]:
+                - generic: Sera Gazı Kaynağı Adı
+                - generic [ref=f14e262]:
+                  - textbox "Sera Gazı Kaynağı Adı" [ref=f14e976]
+                  - group [aria-hidden]:
+                    - generic: Sera Gazı Kaynağı Adı
+            - generic [ref=f14e264]:
+              - generic [ref=f14e265]: Emisyon Faktörü Bilgileri
+              - generic [ref=f14e270]:
+                - generic [ref=f14e271]:
+                  - generic [ref=f14e272]: Tier
+                  - generic [ref=f14e273]:
+                    - combobox "Tier Tier-1 (Uluslararası Emisyon Faktörleri)" [ref=f14e977] [cursor=pointer]: Tier-1 (Uluslararası Emisyon Faktörleri)
+                    - textbox [aria-hidden]: "1"
+                    - group [aria-hidden]:
+                      - generic: Tier
+                - generic [ref=f14e275]:
+                  - generic [ref=f14e614]: Veritabanı
+                  - generic [ref=f14e276]:
+                    - combobox "Veritabanı IPCC 2006" [ref=f14e978] [cursor=pointer]: IPCC 2006
+                    - textbox [aria-hidden]: "1"
+                    - group [aria-hidden]:
+                      - generic: Veritabanı
+                - generic [ref=f14e279]:
+                  - generic [ref=f14e776]: Kaçak Emisyon Kaynağı
+                  - generic [ref=f14e280]:
+                    - combobox "Kaçak Emisyon Kaynağı" [ref=f14e979]: Karada Üretim Faaliyetleri
+                    - button "Aç" [ref=f14e980] [cursor=pointer]
+                    - group [aria-hidden]:
+                      - generic: Kaçak Emisyon Kaynağı
+                - generic [ref=f14e287]:
+                  - generic [ref=f14e804]: Faaliyet
+                  - generic [ref=f14e288]:
+                    - combobox "Faaliyet" [ref=f14e981]: Üretilen Ürün
+                    - button "Aç" [ref=f14e982] [cursor=pointer]
+                    - group [aria-hidden]:
+                      - generic: Faaliyet
+                - generic [ref=f14e295]:
+                  - generic [ref=f14e817]: Ürün
+                  - generic [ref=f14e296]:
+                    - combobox "Ürün" [ref=f14e983]: Ham Petrol
+                    - button "Aç" [ref=f14e984] [cursor=pointer]
+                    - group [aria-hidden]:
+                      - generic: Ürün
+                - generic [ref=f14e302]:
+                  - generic [ref=f14e882]: Birim
+                  - generic [ref=f14e303]:
+                    - combobox "Birim bbl" [active] [ref=f14e985] [cursor=pointer]: bbl
+                    - textbox [aria-hidden]: "9272"
+                    - group [aria-hidden]:
+                      - generic: Birim
+            - generic [ref=f14e305]:
+              - generic [ref=f14e306]: Belirsizlik Değeri
+              - generic [ref=f14e311]:
+                - generic [ref=f14e312]: Varsayılan Belirsizlik
+                - generic [ref=f14e313]:
+                  - textbox "Varsayılan Belirsizlik" [ref=f14e986]: 0,07
+                  - group [aria-hidden]:
+                    - generic: Varsayılan Belirsizlik
+            - separator [ref=f14e315]
+            - generic [ref=f14e316]:
+              - generic [ref=f14e317]: Sapma Eşik Değeri (%)
+              - generic [ref=f14e322]:
+                - generic: Sapma Eşik Değeri (%)
+                - generic [ref=f14e323]:
+                  - textbox "Sapma Eşik Değeri (%)" [ref=f14e987]:
+                    - /placeholder: "Örn: 15 (% olarak)"
+                  - img [aria-hidden] [ref=f14e326] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Sapma Eşik Değeri (%)
+            - generic [ref=f14e330]:
+              - generic [ref=f14e331]: Tesis Seç
+              - generic [ref=f14e335]:
+                - generic [ref=f14e337]:
+                  - generic [ref=f14e339]:
+                    - generic: Tesis Grubu
+                    - generic [ref=f14e340]:
+                      - combobox "Tesis Grubu" [ref=f14e991]
+                      - button "Aç" [ref=f14e992] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: Tesis Grubu
+                  - generic [ref=f14e347]:
+                    - generic: Ülke
+                    - generic [ref=f14e348]:
+                      - combobox "Ülke" [ref=f14e993]
+                      - button "Aç" [ref=f14e994] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: Ülke
+                  - generic [ref=f14e355]:
+                    - generic: Şehir
+                    - generic [ref=f14e356]:
+                      - combobox "Şehir" [ref=f14e995]
+                      - button "Aç" [ref=f14e996] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: Şehir
+                  - generic [ref=f14e363]:
+                    - textbox "Ara" [ref=f14e998]
+                    - group [aria-hidden]
+                - table [ref=f14e368]:
+                  - rowgroup [ref=f14e369]:
+                    - row [ref=f14e999]:
+                      - columnheader [ref=f14e371]:
+                        - checkbox [ref=f14e373] [cursor=pointer]
+                      - columnheader "Tanımlayıcı Kod sorted ascending" [ref=f14e1000]:
+                        - button "Tanımlayıcı Kod sorted ascending" [ref=f14e1001] [cursor=pointer]:
+                          - text: Tanımlayıcı Kod
+                          - generic [ref=f14e378]: sorted ascending
+                      - columnheader "Tesis Adı" [ref=f14e1002]:
+                        - button "Tesis Adı" [ref=f14e1003] [cursor=pointer]
+                      - columnheader "Tesis Grubu" [ref=f14e1004]:
+                        - button "Tesis Grubu" [ref=f14e1005] [cursor=pointer]
+                      - columnheader "Ülke" [ref=f14e1006]:
+                        - button "Ülke" [ref=f14e1007] [cursor=pointer]
+                      - columnheader "Şehir" [ref=f14e1008]:
+                        - button "Şehir" [ref=f14e1009] [cursor=pointer]
+                      - columnheader "Adres" [ref=f14e1010]:
+                        - button "Adres" [ref=f14e1011] [cursor=pointer]
+                  - rowgroup [ref=f14e391]:
+                    - row [ref=f14e1012]:
+                      - cell [ref=f14e393]:
+                        - checkbox [ref=f14e395] [cursor=pointer]
+                      - cell "0001" [ref=f14e1013]
+                      - cell "Bursa Şube" [ref=f14e1014]
+                      - cell "-" [ref=f14e1015]
+                      - cell "TÜRKİYE" [ref=f14e1016]
+                      - cell "Bursa" [ref=f14e1017]
+                      - cell "Bursa" [ref=f14e1018]
+                    - row [ref=f14e1019]:
+                      - cell [ref=f14e405]:
+                        - checkbox [ref=f14e407] [cursor=pointer]
+                      - cell "0002" [ref=f14e1020]
+                      - cell "İstanbul Şube" [ref=f14e1021]
+                      - cell "-" [ref=f14e1022]
+                      - cell "TÜRKİYE" [ref=f14e1023]
+                      - cell "İstanbul" [ref=f14e1024]
+                      - cell "İstanbul" [ref=f14e1025]
+                    - row [ref=f14e1026]:
+                      - cell [ref=f14e417]:
+                        - checkbox [ref=f14e419] [cursor=pointer]
+                      - cell "0003" [ref=f14e1027]
+                      - cell "Ankara Şube" [ref=f14e1028]
+                      - cell "-" [ref=f14e1029]
+                      - cell "TÜRKİYE" [ref=f14e1030]
+                      - cell "Ankara" [ref=f14e1031]
+                      - cell "Ankara" [ref=f14e1032]
+                - generic [ref=f14e428]:
+                  - generic [ref=f14e430]:
+                    - paragraph [ref=f14e431]: "Sayfa başına satır:"
+                    - generic [ref=f14e432]:
+                      - 'combobox "Sayfa başına satır: 10" [ref=f14e1033] [cursor=pointer]': "10"
+                      - textbox [aria-hidden]: "10"
+                    - paragraph [ref=f14e434]: 1-3 / 3
+                    - generic [ref=f14e435]:
+                      - button "Önceki sayfaya git" [disabled]
+                      - button "Sonraki sayfaya git" [disabled]
+                  - generic [ref=f14e436] [cursor=pointer]:
+                    - checkbox "Daralt" [checked] [ref=f14e1034]
+                    - generic [ref=f14e442]: Daralt
+            - button "Kaydet" [ref=f14e1035] [cursor=pointer]
+  - generic [ref=f14e448] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f14e449]
+    - generic [ref=f14e453]:
+      - button "Open issues overlay" [ref=f14e454]:
+        - generic [ref=f14e455]:
+          - generic [aria-hidden] [ref=f14e456]: "1"
+          - generic [ref=f14e457]: "2"
+        - generic [ref=f14e458]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f14e459]: s
+      - button "Collapse issues badge" [ref=f14e460]
+  - alert [ref=f14e463]

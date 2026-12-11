@@ -1,0 +1,132 @@
+User Story – Sustable Ana Ekran
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, yetkili olduğum ürünlere hızlıca erişmek, şirketimin sürdürülebilirlik performansını tek ekrandan takip etmek ve performans panomu kişiselleştirmek istiyorum.
+Kabul Kriterleri
+- Sol üstte App Launcher ve Sustable logosu bulunmalıdır. App Launcher içerisinde ürünler ait oldukları serilere göre gruplandırılmalıdır.
+- Sağ üstte organizasyon seçimi, dil seçimi, bildirimler, ayarlar ve kullanıcı profili bulunmalıdır.
+- Holding kullanıcıları, holdingin kendi hesabı ile yetkili oldukları bağlı şirketler arasında geçiş yapabilmelidir.
+- Kullanıcının adı “Merhaba, [Ad]” formatında gösterilmelidir.
+- Hızlı Erişim alanında kullanıcı tarafından seçilebilen en fazla 6 ürün bulunmalıdır.
+- Tüm Ürünler butonuna tıklandığında ürün seçim paneli açılmalıdır.
+- Yıl seçimine göre göstergeler ve grafikler otomatik güncellenmelidir.
+- Yıl seçiminin solundaki düzenleme ikonuna tıklandığında Panoyu Düzenle Drawer'ı açılmalıdır.
+- Detaylı Analiz butonuna tıklandığında Analitik ekranına geçiş yapılmalıdır.
+- Kullanıcı en fazla 4 temel gösterge seçebilmelidir.
+- Grafik seçiminde adet sınırlaması bulunmamalıdır.
+- Grafikler sürükle-bırak yöntemiyle sıralanabilmeli ve boyutlandırılabilmelidir.
+- Hızlı Erişim, Göstergeler ve Grafikler alanlarının görünürlüğü düzenlenebilmelidir.
+- Pano tercihleri kullanıcı ve organizasyon bazında saklanmalıdır.
+- Tüm içerikler mevcut kullanıcı yetkileri kapsamında görüntülenmelidir.
+Tasarım Gereksinimleri
+- MUI Minimal tasarım altyapısı kullanılmalıdır.
+- Kartlar gölgesiz, ince çerçeveli ve yuvarlatılmış köşeli olmalıdır.
+- Mevcut Sustable ürün logoları kullanılmalıdır.
+- Ekran responsive yapıda olmalıdır.
+ {IMG media/image1.png}
+User Story – Panoyu Düzenle / Hızlı Erişim
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, sık kullandığım ürünleri seçmek ve sıralamak, böylece ana ekrandan ilgili ürünlere hızlıca erişmek istiyorum.
+Kabul Kriterleri
+- Panoyu Düzenle ikonuna tıklandığında sağdan Drawer açılmalıdır.
+- Drawer içerisinde Hızlı Erişim, Göstergeler ve Grafikler sekmeleri bulunmalıdır.
+- Kullanıcının erişim yetkisi bulunan ürünler, Seçili Ürünler ve Diğer Ürünler başlıkları altında listelenmelidir.
+- Ürünler arasında arama yapılabilmelidir.
+- Kullanıcı en fazla 6 ürün seçebilmelidir.
+- Seçili ürün sayısı dinamik olarak gösterilmelidir.
+- Ürünlerin sıralaması sürükle-bırak yöntemiyle değiştirilebilmelidir.
+- Hızlı Erişim alanı tamamen gizlenebilmelidir.
+- Kaydet butonuna tıklandığında seçimler ve sıralama ana ekrana uygulanmalıdır.
+- İptal butonuna tıklandığında değişiklikler uygulanmamalıdır.
+- Yapılan düzenlemeler kullanıcı ve organizasyon bazında saklanmalıdır.
+ {IMG media/image2.png}
+User Story – Panoyu Düzenle / Göstergeler
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, ana ekranda görüntülenecek temel performans göstergelerini ihtiyaçlarıma göre seçmek ve sıralamak istiyorum.
+Kabul Kriterleri
+- Göstergeler, Seçili Göstergeler ve Diğer Göstergeler başlıkları altında listelenmelidir.
+- Göstergeler arasında arama yapılabilmelidir.
+- Kullanıcı en fazla 4 gösterge seçebilmelidir.
+- Seçili gösterge sayısı dinamik olarak gösterilmelidir.
+- Göstergelerin sıralaması sürükle-bırak yöntemiyle değiştirilebilmelidir.
+- Temel Göstergeleri Göster seçeneği ile gösterge alanı tamamen gizlenebilmelidir.
+- Yalnızca kullanıcının erişim yetkisi bulunan göstergeler listelenmelidir.
+- Kaydet butonuna tıklandığında değişiklikler ana ekrana uygulanmalıdır.
+- İptal butonuna tıklandığında değişiklikler uygulanmamalıdır.
+- Yapılan düzenlemeler kullanıcı ve organizasyon bazında saklanmalıdır.
+ {IMG media/image3.jpeg}
+User Story – Panoyu Düzenle / Grafikler
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, ana ekranda görüntülenecek grafikleri ihtiyaçlarıma göre seçmek, sıralamak ve boyutlandırmak istiyorum.
+Kabul Kriterleri
+- Grafikler, Seçili Grafikler ve Diğer Grafikler başlıkları altında listelenmelidir.
+- Grafikler arasında arama yapılabilmelidir.
+- Grafik seçiminde adet sınırlaması bulunmamalıdır.
+- Seçili grafik sayısı dinamik olarak gösterilmelidir.
+- Grafiklerin sıralaması sürükle-bırak yöntemiyle değiştirilebilmelidir.
+- Grafiklerin boyutları ana ekran üzerinden düzenlenebilmelidir.
+- Yalnızca kullanıcının erişim yetkisi bulunan grafikler listelenmelidir.
+- Kaydet butonuna tıklandığında değişiklikler ana ekrana uygulanmalıdır.
+- İptal butonuna tıklandığında değişiklikler uygulanmamalıdır.
+- Yapılan düzenlemeler kullanıcı ve organizasyon bazında saklanmalıdır.
+ {IMG media/image4.jpeg}
+User Story – Detaylı Analiz
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, sürdürülebilirlik verilerini farklı analiz alanları, metrikler ve dönemler bazında incelemek, şirketlerimi veya lokasyonlarımı karşılaştırmak ve analiz sonuçlarını dışa aktarmak istiyorum.
+Kabul Kriterleri
+- Ana ekrandaki Detaylı Analiz butonu üzerinden ilgili ekrana geçiş yapılabilmelidir.
+- Genel Bakışa Dön bağlantısı ile ana ekrana dönülebilmelidir.
+- Analiz Alanı filtresinde Karbon Ayak İzi, Su Ayak İzi, TSRS, GRI vb. başlıklar bulunmalıdır.
+- Metrikler, seçilen analiz alanına göre dinamik olarak listelenmelidir.
+- Şirket ve lokasyon bazında karşılaştırma yapılabilmeli ve çoklu seçim desteklenmelidir.
+- Dönem seçimi ve aylık, çeyreklik, yıllık zaman kırılımları bulunmalıdır.
+- Filtre seçimlerine göre grafik ve detaylı veri tablosu otomatik güncellenmelidir.
+- Seçilen metrik tek bir grafik alanında görüntülenmelidir.
+- Metriğe uygun grafik türleri arasında geçiş yapılabilmelidir.
+- Grafik üzerinde ilgili değerler detaylı olarak görüntülenebilmelidir.
+- Grafik ve tablo verileri birbiriyle tutarlı olmalıdır.
+- Detaylı veri tablosunda arama yapılabilmelidir.
+- Filtreler isimlendirilerek kaydedilebilmeli ve tekrar kullanılabilmelidir.
+- Kayıtlı filtrelerden biri varsayılan olarak belirlenebilmelidir.
+- Filtreleri Sıfırla seçeneği mevcut filtre seçimlerini temizlemelidir.
+- Kayıtlı filtreler kullanıcı ve organizasyon bazında saklanmalıdır.
+- Analiz sonuçları ve grafikler dışa aktarılabilmelidir.
+- Tüm veriler mevcut kullanıcı yetkileri kapsamında görüntülenmelidir.
+ {IMG media/image5.png}
+User Story – App Launcher / Ürün Seçimi
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, erişim yetkimin bulunduğu ürünleri ait oldukları ürün serilerine göre görüntülemek ve ürünler arasında hızlıca geçiş yapmak istiyorum.
+Kabul Kriterleri
+- Sol üstteki App Launcher ikonuna tıklandığında ürün seçim paneli açılmalıdır.
+- Ürünler Engine, Navigator, Manager ve Radar serilerine göre gruplandırılmalıdır.
+- Her ürün, kendi logosu, adı ve kısa açıklamasıyla gösterilmelidir.
+- Yalnızca kullanıcının seçili organizasyonda erişim yetkisinin bulunduğu ürünler listelenmelidir.
+- Erişilebilir toplam ürün sayısı panelin üst kısmında gösterilmelidir.
+- Ürüne tıklandığında ilgili ürün ekranına doğrudan geçiş yapılmalıdır.
+- App Launcher tüm ürün ekranlarında erişilebilir olmalıdır.
+- Panel dışına tıklandığında panel kapanmalıdır.
+- Yeni ürün ve ürün serileri dinamik olarak desteklenmelidir.
+- Tümünü Yönet bağlantısı yalnızca ürün yönetim yetkisine sahip kullanıcılara gösterilmelidir.
+- Mevcut MUI Minimal tasarım dili ve Sustable ürün logoları kullanılmalıdır.
+ {IMG media/image6.png}
+User Story – Lokasyon Görünümü ve Kart Konumlandırma
+Kullanıcı Hikâyesi
+Bir Sustable kullanıcısı olarak, lokasyonlarıma ait görsel veya videolar üzerinde sürdürülebilirlik göstergelerini görüntülemek ve veri kartlarını ihtiyaçlarıma göre konumlandırmak istiyorum.
+Kabul Kriterleri
+- Lokasyon Görünümü, ana ekrana eklenebilen ve boyutlandırılabilen bir pano bileşeni olmalıdır.
+- Kullanıcı, erişim yetkisi bulunan lokasyonlar arasından seçim yapabilmelidir.
+- JPG, PNG ve MP4 formatında görsel veya video yüklenebilmelidir.
+- Üç nokta menüsü üzerinden Lokasyon Görünümü Ayarları Drawer'ı açılmalıdır.
+- Kullanıcı, önceden tanımlanmış metrikler arasından adet sınırlaması olmaksızın veri kartı seçebilmelidir.
+- Veri kartları ilgili ürünlerden otomatik olarak beslenmeli, manuel veri girişine izin verilmemelidir.
+- Veri kartlarının görünürlüğü ve boyutları düzenlenebilmelidir.
+- Konumlandırma modunda veri kartları görsel üzerinde sürükle-bırak yöntemiyle taşınabilmelidir.
+- Kartların üst üste gelmesi ve görsel alanının dışına taşması engellenmelidir.
+- Kartların konumları ve boyutları farklı ekran çözünürlüklerine uyum sağlamalıdır.
+- Konumlandırma tutamaçları ve hizalama çizgileri yalnızca düzenleme modunda gösterilmelidir.
+- Konumu Kaydet butonuyla yeni yerleşim kaydedilmeli, İptal butonuyla mevcut yerleşim korunmalıdır.
+- Yıl ve lokasyon seçimine göre ilgili veriler otomatik güncellenmelidir.
+- Yetkili kullanıcılar lokasyon görünümünü kurum genelinde paylaşabilmelidir.
+- Paylaşım sırasında mevcut kullanıcı ve veri erişim yetkileri korunmalıdır.
+- Yapılan düzenlemeler kullanıcı, organizasyon ve lokasyon bazında saklanmalıdır.
+ {IMG media/image7.png}
+ {IMG media/image8.png}

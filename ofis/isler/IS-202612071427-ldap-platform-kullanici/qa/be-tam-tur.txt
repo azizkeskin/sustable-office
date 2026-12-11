@@ -1,0 +1,19 @@
+# Tam backend test turu — backend worktree is-202612071427, 2026-12-07
+# Komut: rm -rf target/test-classes && mvn -o test
+# 'Running ' satırı: 536 (271 test dosyası + @Nested sınıflar)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.102 s -- in io.sustable.api.core.security.TrustedEdgeLoginLockoutIntegrationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in io.sustable.api.core.exception.ExceptionConstantsConsistencyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.145 s -- in io.sustable.api.authentication.service.LdapLoginUsernameCaseIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.492 s -- in io.sustable.api.authentication.service.DbLoginUsernameCaseIntegrationTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.892 s -- in io.sustable.api.authentication.service.TokenRefreshRotationIntegrationTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.305 s -- in io.sustable.api.authentication.service.LdapPlatformLoginIntegrationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.325 s -- in io.sustable.api.authentication.service.LoginAttemptLimitIntegrationTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.335 s -- in UserAdminController
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.236 s -- in io.sustable.api.controller.user.AuthControllerLoginAuditTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.409 s -- in io.sustable.api.controller.user.UserLdapIntegrationTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.119 s -- in io.sustable.api.controller.shareholder.ShareHolderLdapIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 s -- in ShareHolderLdap (LDAP kapalı)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.235 s -- in io.sustable.api.service.log.LoginAuditLogServiceTest
+...
+[INFO] Tests run: 2898, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

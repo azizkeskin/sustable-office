@@ -1,0 +1,75 @@
+Sahte LLM (127.0.0.1:18999) istek gövdeleri özeti, 2026-11-27. Model 'sahte-model', stream=true.
+
+=== istek-001-155822.json — Deneme 1: iki taslak, ikisinde de aynı tablo
+Sistem isteminde tablo kuralı: VAR
+Kuraldan önceki 60 karakter: '. Apart from these, no all-caps words are used for emphasis.'
+Kural: - The rows inside <tablo> are tables from the drafts; these tables will be added separately and verbatim below the consolidated text. Do not rewrite a table or its rows in the text as a table, a list or a row-by-row account, and do not produce tables. The text must not contradict the tables; a key value from a table may be mentioned in a sentence if needed. Tables do not count towards the target length. The rules on keeping numbers, facts and names do not apply to <tablo> content: those values are kept by the tables and are not listed again in the text.
+Kullanıcı isteminde <tablo> blok sayısı: 2
+<birlestirilecek_metinler>
+<metin ad="Alt taslak 1">
+Banka 2027 yılında ERTA programını yürütmüştür. Enerji tüketimi yüzde 10 azalmıştır.
+<tablo>
+Kapsam | Deger | Birim
+Elektrik QA | 4321 | MWh
+Dogalgaz QA | 8765 | m3
+</tablo>
+</metin>
+<metin ad="Alt taslak 2">
+Banka 2027 yılında ERTA programını yürütmüştür. Tedarik zincirinde 40 tedarikçi değerlendirilmiştir.
+<tablo>
+Kapsam | Deger | Birim
+Elektrik QA | 4321 | MWh
+Dogalgaz QA | 8765 | m3
+</tablo>
+</metin>
+</birlestirilecek_metinler>
+
+Target length: 10-17 words (the texts to be consolidated total 22 words).
+
+Write only the final consolidated text of the "Taslak A" section: do not append the texts one after another; produce a single text without repetition, rewritten to follow the flow of the topic.
+
+=== istek-002-160000.json — Deneme 1b: iki taslak, farklı tablolar (4321 / 9999)
+Sistem isteminde tablo kuralı: VAR
+Kuraldan önceki 60 karakter: '. Apart from these, no all-caps words are used for emphasis.'
+Kural: - The rows inside <tablo> are tables from the drafts; these tables will be added separately and verbatim below the consolidated text. Do not rewrite a table or its rows in the text as a table, a list or a row-by-row account, and do not produce tables. The text must not contradict the tables; a key value from a table may be mentioned in a sentence if needed. Tables do not count towards the target length. The rules on keeping numbers, facts and names do not apply to <tablo> content: those values are kept by the tables and are not listed again in the text.
+Kullanıcı isteminde <tablo> blok sayısı: 2
+<birlestirilecek_metinler>
+<metin ad="Alt taslak 1">
+Banka 2027 yılında ERTA programını yürütmüştür. Enerji tüketimi yüzde 10 azalmıştır.
+<tablo>
+Kapsam | Deger | Birim
+Elektrik QA | 4321 | MWh
+Dogalgaz QA | 8765 | m3
+</tablo>
+</metin>
+<metin ad="Alt taslak 2">
+Banka 2027 yılında ERTA programını yürütmüştür. Tedarik zincirinde 40 tedarikçi değerlendirilmiştir.
+<tablo>
+Kapsam | Deger | Birim
+Elektrik QA | 9999 | MWh
+Dogalgaz QA | 8765 | m3
+</tablo>
+</metin>
+</birlestirilecek_metinler>
+
+Target length: 10-17 words (the texts to be consolidated total 22 words).
+
+Write only the final consolidated text of the "Taslak A" section: do not append the texts one after another; produce a single text without repetition, rewritten to follow the flow of the topic.
+
+=== istek-003-160213.json — Deneme 1d: tablosuz iki taslak
+Sistem isteminde tablo kuralı: YOK
+Kullanıcı isteminde <tablo> blok sayısı: 0
+<birlestirilecek_metinler>
+<metin ad="Alt taslak 1">
+Banka 2027 yilinda ERTA programini yurutmustur. Enerji tuketimi yuzde 10 azalmistir.
+</metin>
+<metin ad="Alt taslak 2">
+Banka 2027 yilinda ERTA programini yurutmustur. Tedarik zincirinde 40 tedarikci degerlendirilmistir.
+</metin>
+</birlestirilecek_metinler>
+
+Target length: 10-17 words (the texts to be consolidated total 22 words).
+
+Write only the final consolidated text of the "Taslak A" section: do not append the texts one after another; produce a single text without repetition, rewritten to follow the flow of the topic.
+
+Deneme 1c (yalnız tablolu taslaklar): sahte LLM'e istek GELMEDİ (dosya yok); FE /consolidate çağırmadı; BE ucu doğrudan çağrıldığında 200, boş gövde, 27 ms.

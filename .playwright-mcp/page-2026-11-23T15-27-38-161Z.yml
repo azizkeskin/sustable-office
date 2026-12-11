@@ -1,0 +1,281 @@
+- generic [ref=f22e1]:
+  - generic [ref=f22e3]:
+    - banner [ref=f22e4]:
+      - generic [ref=f22e5]:
+        - generic [ref=f22e6]:
+          - button [ref=f22e7] [cursor=pointer]
+          - paragraph [ref=f22e13]:
+            - strong [ref=f22e14]: Sustable
+            - text: Carbon
+        - generic [ref=f22e15]:
+          - button [ref=f22e946] [cursor=pointer]:
+            - paragraph [ref=f22e20]: Sustable Şirketi
+          - separator [ref=f22e21]
+          - button [ref=f22e22] [cursor=pointer]
+          - button "0" [ref=f22e947] [cursor=pointer]
+          - button "settings" [ref=f22e948] [cursor=pointer]
+          - button [ref=f22e45] [cursor=pointer]
+    - generic [ref=f22e47]:
+      - generic [ref=f22e48]:
+        - navigation:
+          - generic [ref=f22e49]:
+            - button [ref=f22e50] [cursor=pointer]
+            - region "scrollable content" [ref=f22e949]:
+              - generic [ref=f22e60]:
+                - list [ref=f22e61]:
+                  - listitem [ref=f22e62] [cursor=pointer]: General
+                  - generic [ref=f22e65]:
+                    - link [ref=f22e950] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/home
+                      - button "Home" [ref=f22e951]
+                    - link [ref=f22e952] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/analytics
+                      - button "Analytics" [ref=f22e953]
+                - list [ref=f22e80]:
+                  - listitem [ref=f22e81] [cursor=pointer]: Carbon Footprint
+                  - generic [ref=f22e84]:
+                    - link [ref=f22e954] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                      - button "Calculate" [ref=f22e955]
+                    - link [ref=f22e956] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                      - button "Results" [ref=f22e957]
+                    - link [ref=f22e958] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-source
+                      - button "GHG Sources" [ref=f22e959]
+                    - button "Admin Operations" [ref=f22e960] [cursor=pointer]
+                    - link [ref=f22e961] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                      - button "My Pending Approvals" [ref=f22e962]
+                - list [ref=f22e121]:
+                  - listitem [ref=f22e122] [cursor=pointer]: Water Footprint
+                  - generic [ref=f22e125]:
+                    - link [ref=f22e963] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                      - button "Calculate" [ref=f22e964]
+                    - link [ref=f22e965] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                      - button "Results" [ref=f22e966]
+                    - link [ref=f22e967] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                      - button "Water Footprint Definition" [ref=f22e968]
+                    - link [ref=f22e969] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                      - button "Intensity Tracking" [ref=f22e970]
+                - list [ref=f22e154]:
+                  - listitem [ref=f22e155] [cursor=pointer]: Reporting
+                  - generic [ref=f22e158]:
+                    - link [ref=f22e971] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/iso-report
+                      - button "ISO 14064-1" [ref=f22e972]
+                    - link [ref=f22e973] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-report
+                      - button "GHG Protocol" [ref=f22e974]
+                    - link [ref=f22e975] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cdp-report
+                      - button "CDP" [ref=f22e976]
+                    - link [ref=f22e977] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f22e978]
+                - list [ref=f22e198]:
+                  - listitem [ref=f22e199] [cursor=pointer]: Decarbonization
+                  - generic [ref=f22e202]:
+                    - link [ref=f22e979] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/decarbonization
+                      - button "Reduction" [ref=f22e980]
+                    - link [ref=f22e981] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/simulation
+                      - button "Simulation" [ref=f22e982]
+                - list [ref=f22e217]:
+                  - listitem [ref=f22e218] [cursor=pointer]: Offsetting
+                  - link [ref=f22e983] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/cfi
+                    - button "Carbon Financial Instruments" [ref=f22e984]
+                - list [ref=f22e229]:
+                  - listitem [ref=f22e230] [cursor=pointer]: Inventory
+                  - button "Inventory Management" [ref=f22e985] [cursor=pointer]
+      - main [ref=f22e243]:
+        - generic [ref=f22e244]:
+          - generic [ref=f22e247]:
+            - heading "Create GHG Source" [level=4] [ref=f22e986]
+            - navigation [ref=f22e249]:
+              - list [ref=f22e250]:
+                - listitem [ref=f22e251]:
+                  - link "Home" [ref=f22e987] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                - listitem [aria-hidden] [ref=f22e253]
+                - listitem [ref=f22e255]:
+                  - link "GHG Sources":
+                    - /url: http://localhost:4201/carbon/com/138/ghg-source
+          - generic [ref=f22e257]:
+            - generic [ref=f22e258]:
+              - generic [ref=f22e259]: General Informations
+              - generic [ref=f22e264]:
+                - generic: GHG Source Name
+                - generic [ref=f22e265]:
+                  - textbox "GHG Source Name" [ref=f22e988]
+                  - group [aria-hidden]:
+                    - generic: GHG Source Name
+            - generic [ref=f22e267]:
+              - generic [ref=f22e268]: Emission Factor Info
+              - generic [ref=f22e273]:
+                - generic [ref=f22e274]:
+                  - generic [ref=f22e275]: Tier
+                  - generic [ref=f22e276]:
+                    - combobox "Tier Tier-1 (International Emission Factors)" [ref=f22e989] [cursor=pointer]: Tier-1 (International Emission Factors)
+                    - textbox [aria-hidden]: "1"
+                    - group [aria-hidden]:
+                      - generic: Tier
+                - generic [ref=f22e278]:
+                  - generic [ref=f22e609]: Database
+                  - generic [ref=f22e279]:
+                    - combobox "Database IPCC 2006" [ref=f22e990] [cursor=pointer]: IPCC 2006
+                    - textbox [aria-hidden]: "1"
+                    - group [aria-hidden]:
+                      - generic: Database
+                - generic [ref=f22e282]:
+                  - generic [ref=f22e767]: Sector
+                  - generic [ref=f22e283]:
+                    - combobox "Sector" [ref=f22e991]: Energy Industries
+                    - button "Open" [ref=f22e992] [cursor=pointer]
+                    - group [aria-hidden]:
+                      - generic: Sector
+                - generic [ref=f22e290]:
+                  - generic [ref=f22e789]: Type of Activity
+                  - generic [ref=f22e291]:
+                    - combobox "Type of Activity" [ref=f22e993]: Flare — Natural gas production basis (Tier 1)
+                    - button "Open" [ref=f22e994] [cursor=pointer]
+                    - group [aria-hidden]:
+                      - generic: Type of Activity
+                - generic [ref=f22e297]:
+                  - generic [ref=f22e894]: Unit
+                  - generic [ref=f22e298]:
+                    - combobox "Unit m³" [active] [ref=f22e995] [cursor=pointer]: m³
+                    - textbox [aria-hidden]: "9265"
+                    - group [aria-hidden]:
+                      - generic: Unit
+                - generic [ref=f22e793]:
+                  - alert [ref=f22e794]:
+                    - generic [ref=f22e798]: Gas sent to flare must not also be counted in 1.1 natural gas consumption sources; otherwise the same gas is reported twice.
+                  - alert [ref=f22e799]:
+                    - generic [ref=f22e803]: This method estimates flaring emissions from production volume (IPCC Tier 1). If the flared gas volume is known, use "Flare — Flared gas volume basis".
+            - generic [ref=f22e300]:
+              - generic [ref=f22e301]: Uncertainty Value
+              - generic [ref=f22e306]:
+                - generic [ref=f22e307]: Default Uncertainty
+                - generic [ref=f22e308]:
+                  - textbox "Default Uncertainty" [ref=f22e996]: "0.01"
+                  - group [aria-hidden]:
+                    - generic: Default Uncertainty
+            - separator [ref=f22e310]
+            - generic [ref=f22e311]:
+              - generic [ref=f22e312]: Deviation Threshold (%)
+              - generic [ref=f22e317]:
+                - generic: Deviation Threshold (%)
+                - generic [ref=f22e318]:
+                  - textbox "Deviation Threshold (%)" [ref=f22e997]:
+                    - /placeholder: e.g. 15 (as percentage)
+                  - img [aria-hidden] [ref=f22e321] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Deviation Threshold (%)
+            - generic [ref=f22e325]:
+              - generic [ref=f22e326]: Select Facility
+              - generic [ref=f22e330]:
+                - generic [ref=f22e332]:
+                  - generic [ref=f22e334]:
+                    - generic: Facility Groups
+                    - generic [ref=f22e335]:
+                      - combobox "Facility Groups" [ref=f22e1001]
+                      - button "Open" [ref=f22e1002] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: Facility Groups
+                  - generic [ref=f22e342]:
+                    - generic: Country
+                    - generic [ref=f22e343]:
+                      - combobox "Country" [ref=f22e1003]
+                      - button "Open" [ref=f22e1004] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: Country
+                  - generic [ref=f22e350]:
+                    - generic: State
+                    - generic [ref=f22e351]:
+                      - combobox "State" [ref=f22e1005]
+                      - button "Open" [ref=f22e1006] [cursor=pointer]
+                      - group [aria-hidden]:
+                        - generic: State
+                  - generic [ref=f22e358]:
+                    - textbox "Search" [ref=f22e1008]
+                    - group [aria-hidden]
+                - table [ref=f22e363]:
+                  - rowgroup [ref=f22e364]:
+                    - row [ref=f22e1009]:
+                      - columnheader [ref=f22e366]:
+                        - checkbox [ref=f22e368] [cursor=pointer]
+                      - columnheader "Identify Code sorted ascending" [ref=f22e1010]:
+                        - button "Identify Code sorted ascending" [ref=f22e1011] [cursor=pointer]:
+                          - text: Identify Code
+                          - generic [ref=f22e373]: sorted ascending
+                      - columnheader "Facility Name" [ref=f22e1012]:
+                        - button "Facility Name" [ref=f22e1013] [cursor=pointer]
+                      - columnheader "Facility Groups" [ref=f22e1014]:
+                        - button "Facility Groups" [ref=f22e1015] [cursor=pointer]
+                      - columnheader "Country" [ref=f22e1016]:
+                        - button "Country" [ref=f22e1017] [cursor=pointer]
+                      - columnheader "State" [ref=f22e1018]:
+                        - button "State" [ref=f22e1019] [cursor=pointer]
+                      - columnheader "Address" [ref=f22e1020]:
+                        - button "Address" [ref=f22e1021] [cursor=pointer]
+                  - rowgroup [ref=f22e386]:
+                    - row [ref=f22e1022]:
+                      - cell [ref=f22e388]:
+                        - checkbox [ref=f22e390] [cursor=pointer]
+                      - cell "0001" [ref=f22e1023]
+                      - cell "Bursa Şube" [ref=f22e1024]
+                      - cell "-" [ref=f22e1025]
+                      - cell "TÜRKİYE" [ref=f22e1026]
+                      - cell "Bursa" [ref=f22e1027]
+                      - cell "Bursa" [ref=f22e1028]
+                    - row [ref=f22e1029]:
+                      - cell [ref=f22e400]:
+                        - checkbox [ref=f22e402] [cursor=pointer]
+                      - cell "0002" [ref=f22e1030]
+                      - cell "İstanbul Şube" [ref=f22e1031]
+                      - cell "-" [ref=f22e1032]
+                      - cell "TÜRKİYE" [ref=f22e1033]
+                      - cell "İstanbul" [ref=f22e1034]
+                      - cell "İstanbul" [ref=f22e1035]
+                    - row [ref=f22e1036]:
+                      - cell [ref=f22e412]:
+                        - checkbox [ref=f22e414] [cursor=pointer]
+                      - cell "0003" [ref=f22e1037]
+                      - cell "Ankara Şube" [ref=f22e1038]
+                      - cell "-" [ref=f22e1039]
+                      - cell "TÜRKİYE" [ref=f22e1040]
+                      - cell "Ankara" [ref=f22e1041]
+                      - cell "Ankara" [ref=f22e1042]
+                - generic [ref=f22e423]:
+                  - generic [ref=f22e425]:
+                    - paragraph [ref=f22e426]: "Rows per page:"
+                    - generic [ref=f22e427]:
+                      - 'combobox "Rows per page: 10" [ref=f22e1043] [cursor=pointer]': "10"
+                      - textbox [aria-hidden]: "10"
+                    - paragraph [ref=f22e429]: 1–3 of 3
+                    - generic [ref=f22e430]:
+                      - button "Go to previous page" [disabled]
+                      - button "Go to next page" [disabled]
+                  - generic [ref=f22e431] [cursor=pointer]:
+                    - checkbox "Dense" [checked] [ref=f22e1044]
+                    - generic [ref=f22e437]: Dense
+            - button "Save" [ref=f22e1045] [cursor=pointer]
+  - generic [ref=f22e443] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f22e444]
+    - generic [ref=f22e448]:
+      - button "Open issues overlay" [ref=f22e449]:
+        - generic [ref=f22e450]:
+          - generic [aria-hidden] [ref=f22e451]: "5"
+          - generic [ref=f22e452]: "6"
+        - generic [ref=f22e453]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f22e454]: s
+      - button "Collapse issues badge" [ref=f22e455]
+  - alert [ref=f22e458]

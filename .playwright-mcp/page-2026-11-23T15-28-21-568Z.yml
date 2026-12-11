@@ -1,0 +1,327 @@
+- generic [ref=f24e1]:
+  - generic [ref=f24e3]:
+    - banner [ref=f24e4]:
+      - generic [ref=f24e5]:
+        - generic [ref=f24e6]:
+          - button [ref=f24e7] [cursor=pointer]
+          - paragraph [ref=f24e13]:
+            - strong [ref=f24e14]: Sustable
+            - text: Carbon
+        - generic [ref=f24e15]:
+          - button [ref=f24e16] [cursor=pointer]:
+            - paragraph [ref=f24e20]: Sustable Şirketi
+          - separator [ref=f24e21]
+          - button [ref=f24e22] [cursor=pointer]
+          - button [ref=f24e33] [cursor=pointer]
+          - button [ref=f24e41] [cursor=pointer]
+          - button [ref=f24e45] [cursor=pointer]
+    - generic [ref=f24e47]:
+      - generic [ref=f24e49]:
+        - button [ref=f24e50] [cursor=pointer]
+        - region [ref=f24e58]:
+          - generic [ref=f24e60]:
+            - list [ref=f24e61]:
+              - listitem [ref=f24e62] [cursor=pointer]: General
+              - generic [ref=f24e65]:
+                - link [ref=f24e66] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/home
+                  - button [ref=f24e67]:
+                    - generic [ref=f24e71]: Home
+                - link [ref=f24e73] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/analytics
+                  - button [ref=f24e74]:
+                    - generic [ref=f24e78]: Analytics
+            - list [ref=f24e80]:
+              - listitem [ref=f24e81] [cursor=pointer]: Carbon Footprint
+              - generic [ref=f24e84]:
+                - link [ref=f24e85] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                  - button [ref=f24e86]:
+                    - generic [ref=f24e90]: Calculate
+                - link [ref=f24e92] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                  - button [ref=f24e93]:
+                    - generic [ref=f24e97]: Results
+                - link [ref=f24e99] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-source
+                  - button [ref=f24e100]:
+                    - generic [ref=f24e104]: GHG Sources
+                - button [ref=f24e106] [cursor=pointer]:
+                  - generic [ref=f24e110]: Admin Operations
+                - link [ref=f24e114] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                  - button [ref=f24e115]:
+                    - generic [ref=f24e119]: My Pending Approvals
+            - list [ref=f24e121]:
+              - listitem [ref=f24e122] [cursor=pointer]: Water Footprint
+              - generic [ref=f24e125]:
+                - link [ref=f24e126] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                  - button [ref=f24e127]:
+                    - generic [ref=f24e131]: Calculate
+                - link [ref=f24e133] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                  - button [ref=f24e134]:
+                    - generic [ref=f24e138]: Results
+                - link [ref=f24e140] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                  - button [ref=f24e141]:
+                    - generic [ref=f24e145]: Water Footprint Definition
+                - link [ref=f24e147] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                  - button [ref=f24e148]:
+                    - generic [ref=f24e152]: Intensity Tracking
+            - list [ref=f24e154]:
+              - listitem [ref=f24e155] [cursor=pointer]: Reporting
+              - generic [ref=f24e158]:
+                - link [ref=f24e159] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/iso-report
+                  - button [ref=f24e160]:
+                    - generic [ref=f24e165]: ISO 14064-1
+                - link [ref=f24e167] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-report
+                  - button [ref=f24e168]:
+                    - generic [ref=f24e171]: GHG Protocol
+                - link [ref=f24e173] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/cdp-report
+                  - button [ref=f24e174]:
+                    - generic [ref=f24e188]: CDP
+                - link [ref=f24e190] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                  - button [ref=f24e191]:
+                    - generic [ref=f24e196]: ISO 14046
+            - list [ref=f24e198]:
+              - listitem [ref=f24e199] [cursor=pointer]: Decarbonization
+              - generic [ref=f24e202]:
+                - link [ref=f24e203] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/decarbonization
+                  - button [ref=f24e204]:
+                    - generic [ref=f24e208]: Reduction
+                - link [ref=f24e210] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/simulation
+                  - button [ref=f24e211]:
+                    - generic [ref=f24e215]: Simulation
+            - list [ref=f24e217]:
+              - listitem [ref=f24e218] [cursor=pointer]: Offsetting
+              - link [ref=f24e222] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/com/138/cfi
+                - button [ref=f24e223]:
+                  - generic [ref=f24e227]: Carbon Financial Instruments
+            - list [ref=f24e229]:
+              - listitem [ref=f24e230] [cursor=pointer]: Inventory
+              - button [ref=f24e234] [cursor=pointer]:
+                - generic [ref=f24e238]: Inventory Management
+      - main [ref=f24e243]:
+        - generic [ref=f24e244]:
+          - generic [ref=f24e247]:
+            - heading [level=4] [ref=f24e248]: GHG Sources
+            - navigation [ref=f24e249]:
+              - list [ref=f24e250]:
+                - listitem [ref=f24e251]:
+                  - link [ref=f24e252] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                    - text: Home
+                - listitem [aria-hidden] [ref=f24e253]
+                - listitem [ref=f24e255]:
+                  - link:
+                    - /url: http://localhost:4201/carbon/com/138/ghg-source
+                    - text: GHG Sources
+          - generic [ref=f24e256]:
+            - generic [ref=f24e257]:
+              - generic [ref=f24e261]:
+                - combobox [ref=f24e262]
+                - button [ref=f24e264] [cursor=pointer]
+                - group [aria-hidden]
+              - generic [ref=f24e269]:
+                - generic: Select Scope
+                - generic [ref=f24e270]:
+                  - combobox [ref=f24e271]
+                  - button [ref=f24e273] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Scope
+              - generic [ref=f24e278]:
+                - generic: Select Category
+                - generic [ref=f24e279]:
+                  - combobox [ref=f24e280]
+                  - button [ref=f24e282] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Category
+            - button [ref=f24e285] [cursor=pointer]: Add Source
+          - separator [ref=f24e289]
+          - generic [ref=f24e292]:
+            - table [ref=f24e293]:
+              - rowgroup [ref=f24e294]:
+                - row [ref=f24e295]:
+                  - columnheader [ref=f24e296]:
+                    - button [ref=f24e297] [cursor=pointer]:
+                      - text: GHG Source Name
+                      - generic [ref=f24e298]: sorted ascending
+                  - columnheader [ref=f24e301]:
+                    - button [ref=f24e302] [cursor=pointer]: Scope
+                  - columnheader [ref=f24e303]:
+                    - button [ref=f24e304] [cursor=pointer]: Category
+                  - columnheader [ref=f24e305]:
+                    - button [ref=f24e306] [cursor=pointer]: Number of Resource Flows
+                  - columnheader [ref=f24e307]
+              - rowgroup [ref=f24e308]:
+                - row [ref=f24e309] [cursor=pointer]:
+                  - cell [ref=f24e310]:
+                    - paragraph [ref=f24e311]: Acil Durum Jeneratörleri
+                  - cell [ref=f24e312]: Scope 1
+                  - cell [ref=f24e313]: Stationary Combustion
+                  - cell [ref=f24e314]: "1"
+                  - cell [ref=f24e315]:
+                    - button [ref=f24e316]
+                - row [ref=f24e321] [cursor=pointer]:
+                  - cell [ref=f24e322]:
+                    - paragraph [ref=f24e323]: Elektrik
+                  - cell [ref=f24e324]: Scope 2
+                  - cell [ref=f24e325]: Electricity Emission
+                  - cell [ref=f24e326]: "1"
+                  - cell [ref=f24e327]:
+                    - button [ref=f24e328]
+                - row [ref=f24e333] [cursor=pointer]:
+                  - cell [ref=f24e334]:
+                    - paragraph [ref=f24e335]: Fabrika Sahası Genişletme ve Ormansızlaştırma
+                  - cell [ref=f24e336]: Scope 1
+                  - cell [ref=f24e337]: Land Use Change And Forestry Emission
+                  - cell [ref=f24e338]: "1"
+                  - cell [ref=f24e339]:
+                    - button [ref=f24e340]
+                - row [ref=f24e345] [cursor=pointer]:
+                  - cell [ref=f24e346]:
+                    - paragraph [ref=f24e347]: hammadde
+                  - cell [ref=f24e348]: Scope 3
+                  - cell [ref=f24e349]: Purchased Goods
+                  - cell [ref=f24e350]: "1"
+                  - cell [ref=f24e351]:
+                    - button [ref=f24e352]
+                - row [ref=f24e357] [cursor=pointer]:
+                  - cell [ref=f24e358]:
+                    - paragraph [ref=f24e359]: Isı/Buhar Elektrik tüketimi
+                  - cell [ref=f24e360]: Scope 2
+                  - cell [ref=f24e361]: Steam/Heat Emission
+                  - cell [ref=f24e362]: "1"
+                  - cell [ref=f24e363]:
+                    - button [ref=f24e364]
+                - row [ref=f24e369] [cursor=pointer]:
+                  - cell [ref=f24e370]:
+                    - paragraph [ref=f24e371]: ısı/buhar doğal gaz
+                  - cell [ref=f24e372]: Scope 2
+                  - cell [ref=f24e373]: Steam/Heat Emission
+                  - cell [ref=f24e374]: "1"
+                  - cell [ref=f24e375]:
+                    - button [ref=f24e376]
+                - row [ref=f24e381] [cursor=pointer]:
+                  - cell [ref=f24e382]:
+                    - paragraph [ref=f24e383]: Katı atık
+                  - cell [ref=f24e384]: Scope 3
+                  - cell [ref=f24e385]: Waste Disposal
+                  - cell [ref=f24e386]: "1"
+                  - cell [ref=f24e387]:
+                    - button [ref=f24e388]
+                - row [ref=f24e393] [cursor=pointer]:
+                  - cell [ref=f24e394]:
+                    - paragraph [ref=f24e395]: QA-IS-202611231305 flare
+                  - cell [ref=f24e396]: Scope 1
+                  - cell [ref=f24e397]: Stationary Combustion
+                  - cell [ref=f24e398]: "3"
+                  - cell [ref=f24e399]:
+                    - button [ref=f24e400]
+                - row [ref=f24e405] [cursor=pointer]:
+                  - cell [ref=f24e406]:
+                    - paragraph [ref=f24e407]: QA-IS-202611231305 ham petrol
+                  - cell [ref=f24e408]: Scope 3
+                  - cell [ref=f24e409]: Use of Product / Fuel
+                  - cell [ref=f24e410]: "1"
+                  - cell [ref=f24e411]:
+                    - button [ref=f24e412]
+                - row [ref=f24e417] [cursor=pointer]:
+                  - cell [ref=f24e418]:
+                    - paragraph [ref=f24e419]: QA-IS-202611231305 kacak
+                  - cell [ref=f24e420]: Scope 1
+                  - cell [ref=f24e421]: Fugitive Emission
+                  - cell [ref=f24e422]: "0"
+                  - cell [ref=f24e423]:
+                    - button [ref=f24e424]
+            - generic [ref=f24e429]:
+              - generic [ref=f24e431]:
+                - paragraph [ref=f24e432]: "Rows per page:"
+                - generic [ref=f24e433]:
+                  - combobox [ref=f24e434] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                - paragraph [ref=f24e435]: 1–10 of 14
+                - generic [ref=f24e436]:
+                  - button [disabled]
+                  - button [ref=f24e437] [cursor=pointer]
+              - generic [ref=f24e440] [cursor=pointer]:
+                - checkbox [checked] [ref=f24e443]
+                - generic [ref=f24e446]: Dense
+  - generic [ref=f24e451] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f24e452]
+    - generic [ref=f24e507]:
+      - button "Open issues overlay" [ref=f24e508]:
+        - generic [ref=f24e509]:
+          - generic [aria-hidden] [ref=f24e510]: "0"
+          - generic [ref=f24e511]: "1"
+        - generic [ref=f24e512]: Issue
+      - button "Collapse issues badge" [ref=f24e513]
+  - alert [ref=f24e456]
+  - dialog [ref=f24e459]:
+    - generic [ref=f24e460]:
+      - generic [ref=f24e461]:
+        - heading "Create GHG Source" [level=6] [ref=f24e462]
+        - button [ref=f24e464] [cursor=pointer]
+      - generic [ref=f24e467]:
+        - generic [ref=f24e469]:
+          - generic [ref=f24e470]: General Informations
+          - generic [ref=f24e474]:
+            - generic [ref=f24e476]:
+              - generic [ref=f24e499]: GHG Source Name
+              - generic [ref=f24e477]:
+                - textbox "GHG Source Name" [ref=f24e478]: QA-IS-202611231305 isleme yakit
+                - group [aria-hidden]:
+                  - generic: GHG Source Name
+            - generic [ref=f24e479]:
+              - generic [ref=f24e481]:
+                - generic [ref=f24e500]: Select Scope
+                - generic [ref=f24e482]:
+                  - combobox "Select Scope" [ref=f24e483]: Scope 3
+                  - button "Open" [ref=f24e520] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Scope
+              - generic [ref=f24e489]:
+                - generic [ref=f24e521]: Select Category
+                - generic [ref=f24e490]:
+                  - combobox "Select Category" [expanded] [active] [ref=f24e491]
+                  - button "Close" [ref=f24e522] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Category
+        - generic [ref=f24e496]:
+          - button "Cancel" [ref=f24e497] [cursor=pointer]
+          - button "Save" [ref=f24e498] [cursor=pointer]
+  - listbox "Select Category" [ref=f24e524]:
+    - listitem [ref=f24e525]:
+      - generic [ref=f24e526]: Transportation And Shipping
+      - list [ref=f24e527]:
+        - option "Upstream Transportation and Distribution" [ref=f24e528] [cursor=pointer]
+        - option "Downstream Transportation and Distribution" [ref=f24e529] [cursor=pointer]
+        - option "Employee Commuting" [ref=f24e530] [cursor=pointer]
+        - option "Visitor and Customer" [ref=f24e531] [cursor=pointer]
+        - option "Business Travel" [ref=f24e532] [cursor=pointer]
+    - listitem [ref=f24e533]:
+      - generic [ref=f24e534]: Product And Services Purchased
+      - list [ref=f24e535]:
+        - option "Purchased Goods" [ref=f24e536] [cursor=pointer]
+        - option "Capital Goods" [ref=f24e537] [cursor=pointer]
+        - option "Waste Disposal" [ref=f24e538] [cursor=pointer]
+        - option "Lease Liability" [ref=f24e539] [cursor=pointer]
+        - option "Service Used" [ref=f24e540] [cursor=pointer]
+    - listitem [ref=f24e541]:
+      - generic [ref=f24e542]: Products Sold
+      - list [ref=f24e543]:
+        - option "Leased Assets" [ref=f24e544] [cursor=pointer]
+        - option "End of Life Treatment" [ref=f24e545] [cursor=pointer]
+        - option "Investment Emission" [ref=f24e546] [cursor=pointer]
+        - option "Use of Product" [ref=f24e547] [cursor=pointer]
+        - option "Processing of Sold Products" [ref=f24e548] [cursor=pointer]

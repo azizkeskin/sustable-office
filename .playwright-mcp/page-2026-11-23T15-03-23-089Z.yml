@@ -1,0 +1,187 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - generic [ref=f3e6]:
+          - button [ref=f3e7] [cursor=pointer]
+          - paragraph [ref=f3e13]:
+            - strong [ref=f3e14]: Sustable
+            - text: Carbon
+        - generic [ref=f3e15]:
+          - button [ref=f3e507] [cursor=pointer]:
+            - paragraph [ref=f3e20]: Organization
+          - separator [ref=f3e21]
+          - button [ref=f3e22] [cursor=pointer]
+          - button [ref=f3e517] [cursor=pointer]
+          - button [ref=f3e518] [cursor=pointer]
+          - button [ref=f3e45] [cursor=pointer]
+    - generic [ref=f3e47]:
+      - generic [ref=f3e49]:
+        - button [ref=f3e50] [cursor=pointer]
+        - region [ref=f3e519]:
+          - generic [ref=f3e60]:
+            - list [ref=f3e61]:
+              - listitem [ref=f3e62] [cursor=pointer]: General
+              - generic [ref=f3e65]:
+                - link [ref=f3e520] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/home
+                  - button [ref=f3e521]:
+                    - generic [ref=f3e71]: Home
+                - link [ref=f3e522] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/analytics
+                  - button [ref=f3e523]:
+                    - generic [ref=f3e78]: Analytics
+            - list [ref=f3e80]:
+              - listitem [ref=f3e81] [cursor=pointer]: Carbon Footprint
+              - generic [ref=f3e84]:
+                - link [ref=f3e524] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/calculate?page=1
+                  - button [ref=f3e525]:
+                    - generic [ref=f3e90]: Calculate
+                - link [ref=f3e526] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/calculate/results?page=1
+                  - button [ref=f3e527]:
+                    - generic [ref=f3e97]: Results
+                - link [ref=f3e528] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/ghg-source
+                  - button [ref=f3e529]:
+                    - generic [ref=f3e104]: GHG Sources
+                - button [ref=f3e530] [cursor=pointer]:
+                  - generic [ref=f3e110]: Admin Operations
+                - link [ref=f3e531] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/pending-approvals
+                  - button [ref=f3e532]:
+                    - generic [ref=f3e119]: My Pending Approvals
+            - list [ref=f3e121]:
+              - listitem [ref=f3e122] [cursor=pointer]: Water Footprint
+              - generic [ref=f3e125]:
+                - link [ref=f3e533] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/water-footprint/calculate?page=1
+                  - button [ref=f3e534]:
+                    - generic [ref=f3e131]: Calculate
+                - link [ref=f3e535] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/water-footprint/results?page=1
+                  - button [ref=f3e536]:
+                    - generic [ref=f3e138]: Results
+                - link [ref=f3e537] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/water-footprint/source
+                  - button [ref=f3e538]:
+                    - generic [ref=f3e145]: Water Footprint Definition
+                - link [ref=f3e539] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/water-footprint/water-intensity
+                  - button [ref=f3e540]:
+                    - generic [ref=f3e152]: Intensity Tracking
+            - list [ref=f3e154]:
+              - listitem [ref=f3e155] [cursor=pointer]: Reporting
+              - generic [ref=f3e158]:
+                - link [ref=f3e541] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/iso-report
+                  - button [ref=f3e542]:
+                    - generic [ref=f3e165]: ISO 14064-1
+                - link [ref=f3e543] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/ghg-report
+                  - button [ref=f3e544]:
+                    - generic [ref=f3e171]: GHG Protocol
+                - link [ref=f3e545] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/cdp-report
+                  - button [ref=f3e546]:
+                    - generic [ref=f3e188]: CDP
+                - link [ref=f3e547] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/water-footprint/iso-14046
+                  - button [ref=f3e548]:
+                    - generic [ref=f3e196]: ISO 14046
+            - list [ref=f3e198]:
+              - listitem [ref=f3e199] [cursor=pointer]: Decarbonization
+              - generic [ref=f3e202]:
+                - link [ref=f3e549] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/decarbonization
+                  - button [ref=f3e550]:
+                    - generic [ref=f3e208]: Reduction
+                - link [ref=f3e551] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/simulation
+                  - button [ref=f3e552]:
+                    - generic [ref=f3e215]: Simulation
+            - list [ref=f3e217]:
+              - listitem [ref=f3e218] [cursor=pointer]: Offsetting
+              - link [ref=f3e553] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/cfi
+                - button [ref=f3e554]:
+                  - generic [ref=f3e227]: Carbon Financial Instruments
+            - list [ref=f3e229]:
+              - listitem [ref=f3e230] [cursor=pointer]: Inventory
+              - button [ref=f3e555] [cursor=pointer]:
+                - generic [ref=f3e238]: Inventory Management
+      - main [ref=f3e243]:
+        - generic [ref=f3e244]:
+          - generic [ref=f3e247]:
+            - heading [level=4] [ref=f3e556]: GHG Sources
+            - navigation [ref=f3e249]:
+              - list [ref=f3e250]:
+                - listitem [ref=f3e251]:
+                  - link [ref=f3e557] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/home
+                    - text: Home
+                - listitem [aria-hidden] [ref=f3e253]
+                - listitem [ref=f3e255]:
+                  - link:
+                    - /url: http://localhost:4201/carbon/ghg-source
+                    - text: GHG Sources
+          - generic [ref=f3e256]:
+            - generic [ref=f3e257]:
+              - generic [ref=f3e261]:
+                - combobox [ref=f3e558]
+                - button [ref=f3e559] [cursor=pointer]
+                - group [aria-hidden]
+              - generic [ref=f3e269]:
+                - generic: Select Scope
+                - generic [ref=f3e270]:
+                  - combobox [ref=f3e560]
+                  - button [ref=f3e561] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Scope
+              - generic [ref=f3e278]:
+                - generic: Select Category
+                - generic [ref=f3e279]:
+                  - combobox [ref=f3e562]
+                  - button [ref=f3e563] [cursor=pointer]
+                  - group [aria-hidden]:
+                    - generic: Select Category
+            - button [ref=f3e564] [cursor=pointer]: Add Source
+          - separator [ref=f3e289]
+          - generic [ref=f3e292]:
+            - table [ref=f3e293]:
+              - rowgroup [ref=f3e294]:
+                - row [ref=f3e565]:
+                  - columnheader [ref=f3e566]:
+                    - button [ref=f3e567] [cursor=pointer]:
+                      - text: GHG Source Name
+                      - generic [ref=f3e298]: sorted ascending
+                  - columnheader [ref=f3e568]:
+                    - button [ref=f3e569] [cursor=pointer]: Scope
+                  - columnheader [ref=f3e570]:
+                    - button [ref=f3e571] [cursor=pointer]: Category
+                  - columnheader [ref=f3e572]:
+                    - button [ref=f3e573] [cursor=pointer]: Number of Resource Flows
+                  - columnheader [ref=f3e307]
+              - rowgroup [ref=f3e308]:
+                - row [ref=f3e574]:
+                  - cell [ref=f3e575]:
+                    - generic [ref=f3e311]: No Data
+            - generic [ref=f3e314]:
+              - generic [ref=f3e316]:
+                - paragraph [ref=f3e317]: "Rows per page:"
+                - generic [ref=f3e318]:
+                  - combobox [ref=f3e577] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                - paragraph [ref=f3e320]: 0–0 of 0
+                - generic [ref=f3e321]:
+                  - button [disabled]
+                  - button [disabled]
+              - generic [ref=f3e322] [cursor=pointer]:
+                - checkbox [checked] [ref=f3e578]
+                - generic [ref=f3e328]: Dense
+  - button "Open Next.js Dev Tools" [ref=f3e334] [cursor=pointer]
+  - alert [ref=f3e338]
+  - generic [active] [ref=f3e580]:
+    - menuitem "English" [ref=f3e582] [cursor=pointer]
+    - menuitem "Turkish" [ref=f3e593] [cursor=pointer]

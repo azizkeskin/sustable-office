@@ -1,0 +1,120 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - banner [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - generic [ref=f2e6]:
+          - button [ref=f2e7] [cursor=pointer]
+          - paragraph [ref=f2e13]:
+            - strong [ref=f2e14]: Sustable
+            - text: Carbon
+        - generic [ref=f2e15]:
+          - button [ref=f2e322] [cursor=pointer]:
+            - paragraph [ref=f2e20]: Organization
+          - separator [ref=f2e21]
+          - button [ref=f2e22] [cursor=pointer]
+          - button "1" [ref=f2e323] [cursor=pointer]
+          - button "settings" [ref=f2e324] [cursor=pointer]
+          - button [ref=f2e46] [cursor=pointer]
+    - generic [ref=f2e48]:
+      - generic [ref=f2e49]:
+        - navigation:
+          - generic [ref=f2e50]:
+            - button [ref=f2e51] [cursor=pointer]
+            - region "scrollable content" [ref=f2e325]:
+              - generic [ref=f2e61]:
+                - list [ref=f2e62]:
+                  - listitem [ref=f2e63] [cursor=pointer]: General
+                  - generic [ref=f2e66]:
+                    - link [ref=f2e326] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/home
+                      - button "Home" [ref=f2e327]
+                    - link [ref=f2e328] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/analytics
+                      - button "Analytics" [ref=f2e329]
+                - list [ref=f2e81]:
+                  - listitem [ref=f2e82] [cursor=pointer]: Carbon Footprint
+                  - generic [ref=f2e85]:
+                    - link [ref=f2e330] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/calculate?page=1
+                      - button "Calculate" [ref=f2e331]
+                    - link [ref=f2e332] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/calculate/results?page=1
+                      - button "Results" [ref=f2e333]
+                    - link [ref=f2e334] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/ghg-source
+                      - button "GHG Sources" [ref=f2e335]
+                    - button "Admin Operations" [ref=f2e336] [cursor=pointer]
+                    - link [ref=f2e337] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/pending-approvals
+                      - button "My Pending Approvals" [ref=f2e338]
+                - list [ref=f2e122]:
+                  - listitem [ref=f2e123] [cursor=pointer]: Water Footprint
+                  - generic [ref=f2e126]:
+                    - link [ref=f2e339] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/water-footprint/calculate?page=1
+                      - button "Calculate" [ref=f2e340]
+                    - link [ref=f2e341] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/water-footprint/results?page=1
+                      - button "Results" [ref=f2e342]
+                    - link [ref=f2e343] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/water-footprint/source
+                      - button "Water Footprint Definition" [ref=f2e344]
+                    - link [ref=f2e345] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/water-footprint/water-intensity
+                      - button "Intensity Tracking" [ref=f2e346]
+                - list [ref=f2e155]:
+                  - listitem [ref=f2e156] [cursor=pointer]: Reporting
+                  - generic [ref=f2e159]:
+                    - link [ref=f2e347] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/iso-report
+                      - button "ISO 14064-1" [ref=f2e348]
+                    - link [ref=f2e349] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/ghg-report
+                      - button "GHG Protocol" [ref=f2e350]
+                    - link [ref=f2e351] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/cdp-report
+                      - button "CDP" [ref=f2e352]
+                    - link [ref=f2e353] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f2e354]
+                - list [ref=f2e199]:
+                  - listitem [ref=f2e200] [cursor=pointer]: Decarbonization
+                  - generic [ref=f2e203]:
+                    - link [ref=f2e355] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/decarbonization
+                      - button "Reduction" [ref=f2e356]
+                    - link [ref=f2e357] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/simulation
+                      - button "Simulation" [ref=f2e358]
+                - list [ref=f2e218]:
+                  - listitem [ref=f2e219] [cursor=pointer]: Offsetting
+                  - link [ref=f2e359] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/cfi
+                    - button "Carbon Financial Instruments" [ref=f2e360]
+                - list [ref=f2e230]:
+                  - listitem [ref=f2e231] [cursor=pointer]: Inventory
+                  - button "Inventory Management" [ref=f2e361] [cursor=pointer]
+      - main [ref=f2e244]:
+        - generic [ref=f2e245]:
+          - generic [ref=f2e246]:
+            - generic [ref=f2e248]:
+              - generic [ref=f2e250]:
+                - heading "ISO 14064-1:2018 Report" [level=4] [ref=f2e362]
+                - paragraph [ref=f2e252]: Greenhouse Gas Emission Inventory Report Management
+              - generic [ref=f2e254]:
+                - heading [level=5]
+                - generic [ref=f2e255]:
+                  - button "Refetch the Report" [ref=f2e363] [cursor=pointer]
+                  - button "Download" [active] [ref=f2e365] [cursor=pointer]
+            - tablist [ref=f2e263]:
+              - tab "General" [selected] [ref=f2e366] [cursor=pointer]
+              - tab "Org. Boundary" [ref=f2e367] [cursor=pointer]
+              - tab "Report Boundary" [ref=f2e368] [cursor=pointer]
+              - tab "Inventory" [ref=f2e369] [cursor=pointer]
+              - tab "Performance Tracking" [ref=f2e370] [cursor=pointer]
+              - tab "Appendix" [ref=f2e371] [cursor=pointer]
+              - tab "Settings" [ref=f2e372] [cursor=pointer]
+          - generic:
+            - heading [level=4]
+  - button "Open Next.js Dev Tools" [ref=f2e291] [cursor=pointer]
+  - alert [ref=f2e295]

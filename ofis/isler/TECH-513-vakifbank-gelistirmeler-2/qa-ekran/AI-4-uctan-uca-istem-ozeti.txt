@@ -1,0 +1,14 @@
+TECH-513 QA Tur 2 - Şirket tarafı EFR üretiminde sahte LLM'e giden istemin özeti (2026-11-26)
+Akış: FE /esg/com/138/ai/efr "Sustable AI" -> BE GET /api/v1/esg/efr/generate (flow=EFR, promptVersion=efr-2026-11-26)
+      -> sustable-ai (vakifbank profili) -> sahte LLM 127.0.0.1:18999/v1/chat/completions
+Gövde alanları: model=stub, stream=true, temperature=0.3, top_p=0.9, stream_options={include_usage:true}; max_tokens YOK
+Mesajlar: system 6.791 karakter, user 1.053 karakter
+user: <referans_icerikler>(none)</referans_icerikler>  (dönemde tek bölüm var); referans bloğunda HTML yok
+system (EN, bölüm dili EN) kuyruğunda bulunan kurallar:
+ - "<referans_icerikler> only serves to avoid contradiction and repeated wording; every fact, name and value inside <analiz_edilecek_veri> is still written..."
+ - "Names of organisations, projects, products, systems and programmes and acronyms that appear inside <analiz_edilecek_veri> (including those written entirely in capitals) are kept exactly as written, letter for letter..."
+system DB istemi (V54_1 sonrası): "Closing: A separate closing paragraph is not required..." ve "Write information-dense, clear and concrete sentences instead of filler..." VAR
+system üslup talimatı (Academic Language, V2 referans verisi): "feature detailed and comprehensive explanations rather than short and direct expressions" HÂLÂ VAR (bkz. 06 Tur 2 G-3)
+BE log: "AI çıktı ihlal=[NUMBER_MISSING] eksikSayıAdedi=1 eksikTerimAdedi=0" (sahte metinde sayı yok; beklenen)
+Hata yolu: sahte LLM 500 -> sustable-ai 4 deneme (Spring AI retry) -> BE /generate 400 -> FE gösterge kalktı, önceki metin geri geldi
+Not: İstem gövdesi şirket verisi içerdiği için dosyaya kopyalanmadı; yalnız özet.

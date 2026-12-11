@@ -1,0 +1,178 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - generic [ref=f7e3]:
+      - banner [ref=f7e4]:
+        - generic [ref=f7e5]:
+          - generic [ref=f7e6]:
+            - button [ref=f7e7] [cursor=pointer]
+            - paragraph [ref=f7e13]:
+              - strong [ref=f7e14]: Sustable
+              - text: Carbon
+          - generic [ref=f7e15]:
+            - button [ref=f7e540] [cursor=pointer]:
+              - paragraph [ref=f7e20]: Sustable Şirketi
+            - separator [ref=f7e21]
+            - button [ref=f7e22] [cursor=pointer]
+            - button "0" [ref=f7e548] [cursor=pointer]
+            - button "settings" [ref=f7e551] [cursor=pointer]
+            - button [ref=f7e41] [cursor=pointer]
+      - generic [ref=f7e43]:
+        - generic [ref=f7e44]:
+          - navigation:
+            - generic [ref=f7e45]:
+              - button [ref=f7e46] [cursor=pointer]
+              - region "scrollable content" [ref=f7e555]:
+                - generic [ref=f7e56]:
+                  - list [ref=f7e57]:
+                    - listitem [ref=f7e58] [cursor=pointer]: Genel
+                    - generic [ref=f7e61]:
+                      - link [ref=f7e556] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/home
+                        - button "Ana Sayfa" [ref=f7e557]
+                      - link [ref=f7e559] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/analytics
+                        - button "Analitik" [ref=f7e560]
+                  - list [ref=f7e76]:
+                    - listitem [ref=f7e77] [cursor=pointer]: Karbon Ayak İzi
+                    - generic [ref=f7e80]:
+                      - link [ref=f7e561] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                        - button "Hesaplama" [ref=f7e562]
+                      - link [ref=f7e563] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                        - button "Sonuçlar" [ref=f7e564]
+                      - link [ref=f7e565] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-source
+                        - button "Sera Gazı Kaynakları" [ref=f7e566]
+                      - button "Yönetici İşlemleri" [ref=f7e567] [cursor=pointer]
+                      - link [ref=f7e570] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                        - button "Onay Bekleyen Kayıtlarım" [ref=f7e571]
+                  - list [ref=f7e117]:
+                    - listitem [ref=f7e118] [cursor=pointer]: Su Ayak İzi
+                    - generic [ref=f7e121]:
+                      - link [ref=f7e573] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                        - button "Hesaplama" [ref=f7e574]
+                      - link [ref=f7e575] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                        - button "Sonuçlar" [ref=f7e576]
+                      - link [ref=f7e577] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                        - button "Su Envanteri" [ref=f7e578]
+                      - link [ref=f7e579] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                        - button "Yoğunluk Takip Parametresi" [ref=f7e580]
+                  - list [ref=f7e150]:
+                    - listitem [ref=f7e151] [cursor=pointer]: Raporlama
+                    - generic [ref=f7e154]:
+                      - link [ref=f7e582] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/iso-report
+                        - button "ISO 14064-1" [ref=f7e583]
+                      - link [ref=f7e584] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-report
+                        - button "GHG Protokol" [ref=f7e585]
+                      - link [ref=f7e586] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/cdp-report
+                        - button "CDP" [ref=f7e587]
+                      - link [ref=f7e588] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                        - button "ISO 14046" [ref=f7e589]
+                  - list [ref=f7e194]:
+                    - listitem [ref=f7e195] [cursor=pointer]: Dekarbonizasyon
+                    - generic [ref=f7e198]:
+                      - link [ref=f7e590] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/decarbonization
+                        - button "Azaltım" [ref=f7e591]
+                      - link [ref=f7e593] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/simulation
+                        - button "Simülasyon" [ref=f7e594]
+                  - list [ref=f7e213]:
+                    - listitem [ref=f7e214] [cursor=pointer]: Dengeleme
+                    - link [ref=f7e596] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cfi
+                      - button "Karbon Finansal Araçları" [ref=f7e597]
+                  - list [ref=f7e225]:
+                    - listitem [ref=f7e226] [cursor=pointer]: Envanter
+                    - button "Envanter Yönetimi" [ref=f7e599] [cursor=pointer]
+        - main [ref=f7e239]:
+          - generic [ref=f7e602]:
+            - generic [ref=f7e604]:
+              - generic [ref=f7e605]:
+                - heading "Sera Gazı Kaynak Akışı" [level=4] [ref=f7e606]
+                - navigation [ref=f7e607]:
+                  - list [ref=f7e608]:
+                    - listitem [ref=f7e609]:
+                      - link "Ana Sayfa" [ref=f7e610] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/home
+                    - listitem [aria-hidden] [ref=f7e611]
+                    - listitem [ref=f7e613]:
+                      - link "Sera Gazı Kaynakları" [ref=f7e614] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-source
+                    - listitem [aria-hidden] [ref=f7e615]
+                    - listitem [ref=f7e617]:
+                      - generic: Sera Gazı Kaynak Akışı
+              - button [ref=f7e620] [cursor=pointer]
+            - generic [ref=f7e626]:
+              - generic [ref=f7e627]: Özet Bilgi
+              - generic [ref=f7e630]:
+                - generic [ref=f7e631]:
+                  - heading "Sera Gazı Kaynağı Adı" [level=6] [ref=f7e632]
+                  - paragraph [ref=f7e633]: QA-IS-202611231305 flare
+                - generic [ref=f7e634]:
+                  - heading "Kapsam" [level=6] [ref=f7e635]
+                  - paragraph [ref=f7e636]: Kapsam 1
+                - generic [ref=f7e637]:
+                  - heading "Kategori" [level=6] [ref=f7e638]
+                  - paragraph [ref=f7e639]: Sabit Yanma
+            - separator [ref=f7e640]
+            - generic [ref=f7e641]:
+              - generic [ref=f7e642]:
+                - generic [ref=f7e643]: Kaynak Akışları
+                - button "Kaynak Akış Ekle" [ref=f7e646] [cursor=pointer]
+              - generic [ref=f7e651]:
+                - table [ref=f7e652]:
+                  - rowgroup [ref=f7e653]:
+                    - row [ref=f7e654]:
+                      - columnheader "Kaynak Akışı sorted ascending" [ref=f7e655]:
+                        - button "Kaynak Akışı sorted ascending" [ref=f7e656] [cursor=pointer]:
+                          - text: Kaynak Akışı
+                          - generic [ref=f7e657]: sorted ascending
+                      - columnheader "İlişkili Tesis Sayısı" [ref=f7e660]:
+                        - button "İlişkili Tesis Sayısı" [ref=f7e661] [cursor=pointer]
+                      - columnheader [ref=f7e662]:
+                        - button
+                  - rowgroup [ref=f7e663]:
+                    - row [ref=f7e664]:
+                      - cell "empty content Veri Bulunamadı" [ref=f7e665]:
+                        - generic [ref=f7e666]:
+                          - img "empty content" [ref=f7e667]
+                          - generic [ref=f7e668]: Veri Bulunamadı
+                - generic [ref=f7e669]:
+                  - generic [ref=f7e671]:
+                    - paragraph [ref=f7e672]: "Sayfa başına satır:"
+                    - generic [ref=f7e673]:
+                      - 'combobox "Sayfa başına satır: 10" [ref=f7e674] [cursor=pointer]': "10"
+                      - textbox [aria-hidden]: "10"
+                    - paragraph [ref=f7e675]: 0-0 / 0
+                    - generic [ref=f7e676]:
+                      - button "Önceki sayfaya git" [disabled]
+                      - button "Sonraki sayfaya git" [disabled]
+                  - generic [ref=f7e677] [cursor=pointer]:
+                    - checkbox "Daralt" [checked] [ref=f7e680]
+                    - generic [ref=f7e683]: Daralt
+    - alert [ref=f7e687]:
+      - generic [ref=f7e688]: Sera gazı kaynağı başarıyla oluşturuldu.
+      - button [ref=f7e693] [cursor=pointer]
+  - generic [ref=f7e447] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f7e448]
+    - generic [ref=f7e503]:
+      - button "Open issues overlay" [ref=f7e504]:
+        - generic [ref=f7e530]:
+          - generic [aria-hidden] [ref=f7e531]: "1"
+          - generic [ref=f7e532]: "2"
+        - generic [ref=f7e508]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f7e533]: s
+      - button "Collapse issues badge" [ref=f7e509]
+  - alert [ref=f7e452]: Sera Gazı Kaynak Akışı | Sustable

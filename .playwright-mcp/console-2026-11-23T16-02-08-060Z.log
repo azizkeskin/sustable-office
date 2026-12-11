@@ -1,0 +1,59 @@
+[     121ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[     197ms] [LOG] [Fast Refresh] done in 178ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[     344ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     848ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1096ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1096ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1096ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1096ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1129ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1345ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/general @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1345ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/settings/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1422ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/settings/person/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    6632ms] [LOG] 🔑 Request interceptor - Adding token to: /company-emission/export @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   12951ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/cyan-blur.png:1
+[   12963ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/red-blur.png:1
+[   16195ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   16276ms] [LOG] [Fast Refresh] done in 181ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   16408ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[   16902ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17172ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17172ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17172ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17172ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17213ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17416ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/general @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17416ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/settings/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   17504ms] [LOG] 🔑 Request interceptor - Adding token to: /iso-14064-1/report/settings/person/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   22767ms] [LOG] 🔑 Request interceptor - Adding token to: /company-emission/export @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   47205ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   77223ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   77230ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  107269ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  137263ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  137291ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  167318ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  197302ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  197343ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  227362ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  257349ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  257387ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  287401ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  317388ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  317425ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  347445ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  377421ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  377464ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  407482ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  437462ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  437508ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  467526ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  467528ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/v1/notifications/unread-count:1
+[  468529ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  468530ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/v1/notifications/unread-count:1
+[  497501ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  497502ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/v1/log/list?startDate=2025-11-23&endDate=2026-11-23&organizationId=1&companyId=138&page=0&size=10:1
+[  498503ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  498504ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/v1/log/list?startDate=2025-11-23&endDate=2026-11-23&organizationId=1&companyId=138&page=0&size=10:1
+[  498531ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[  498532ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/v1/notifications/unread-count:1

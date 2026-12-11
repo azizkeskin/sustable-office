@@ -1,0 +1,29 @@
+[     119ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[     213ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[     351ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     871ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1135ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1142ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1219ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1221ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1221ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1221ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1221ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1221ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1286ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1303ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    2637ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    2695ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation/categories @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    6305ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/cyan-blur.png:1
+[    6317ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/red-blur.png:1
+[   10536ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation/categories @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771

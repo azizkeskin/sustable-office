@@ -1,0 +1,28 @@
+[     315ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4204/auth/login:1
+[     369ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     654ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ http://localhost:8080/api/v1/auth/me:1
+[    1661ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ http://localhost:8080/api/v1/auth/me:1
+[   12730ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   12748ms] [LOG] [Fast Refresh] done in 118ms @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   13079ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   13098ms] [LOG] [Fast Refresh] done in 118ms @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   13235ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   13267ms] [LOG] [Fast Refresh] done in 131ms @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   13398ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[   13925ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14061ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14061ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14061ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14061ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14330ms] [LOG] 🔑 Request interceptor - Adding token to: /dashboard/organization @ http://localhost:4204/_next/static/chunks/_claude_worktrees_is-202611231305_platform_659fcbb4._.js:14591
+[   14778ms] [WARNING] Image with src "https://images.unsplash.com/photo-1579548122080-c35fd6820ecb?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:1031
+[   14783ms] [WARNING] Image with src "https://images.unsplash.com/photo-1614852207233-e8d771f8e9fc?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:1031
+[   14787ms] [WARNING] Image with src "https://images.unsplash.com/photo-1495366554757-8568e69d7f80?q=80&w=3474&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" has a "loader" property that does not implement width. Please implement it or use the "unoptimized" property instead.
+Read more: https://nextjs.org/docs/messages/next-image-missing-loader-width @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:1031
+[   14808ms] [ERROR] Invalid prop `%s` supplied to `React.Fragment`. React.Fragment can only have `key` and `children` props. className @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   14883ms] [ERROR] Invalid prop `%s` supplied to `React.Fragment`. React.Fragment can only have `key` and `children` props. className @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   14969ms] [ERROR] Invalid prop `%s` supplied to `React.Fragment`. React.Fragment can only have `key` and `children` props. className @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   15900ms] [WARNING] Image with src "https://images.unsplash.com/photo-1614852207233-e8d771f8e9fc?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" was detected as the Largest Contentful Paint (LCP). Please add the "priority" property if this image is above the fold.
+Read more: https://nextjs.org/docs/api-reference/next/image#priority @ http://localhost:4204/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:1031

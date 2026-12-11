@@ -1,0 +1,314 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e3]:
+    - banner [ref=f12e4]:
+      - generic [ref=f12e5]:
+        - generic [ref=f12e6]:
+          - button [ref=f12e7] [cursor=pointer]
+          - paragraph [ref=f12e13]:
+            - strong [ref=f12e14]: Sustable
+            - text: Carbon
+        - generic [ref=f12e15]:
+          - button [ref=f12e753] [cursor=pointer]:
+            - paragraph [ref=f12e20]: Sustable Şirketi
+          - separator [ref=f12e21]
+          - button [ref=f12e22] [cursor=pointer]
+          - button "1" [ref=f12e754] [cursor=pointer]
+          - button "settings" [ref=f12e755] [cursor=pointer]
+          - button [ref=f12e42] [cursor=pointer]
+    - generic [ref=f12e44]:
+      - generic [ref=f12e45]:
+        - navigation:
+          - generic [ref=f12e46]:
+            - button [ref=f12e47] [cursor=pointer]
+            - region "scrollable content" [ref=f12e756]:
+              - generic [ref=f12e57]:
+                - list [ref=f12e58]:
+                  - listitem [ref=f12e59] [cursor=pointer]: Genel
+                  - generic [ref=f12e62]:
+                    - link [ref=f12e757] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/home
+                      - button "Ana Sayfa" [ref=f12e758]
+                    - link [ref=f12e759] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/analytics
+                      - button "Analitik" [ref=f12e760]
+                - list [ref=f12e77]:
+                  - listitem [ref=f12e78] [cursor=pointer]: Karbon Ayak İzi
+                  - generic [ref=f12e81]:
+                    - link [ref=f12e761] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                      - button "Hesaplama" [ref=f12e762]
+                    - link [ref=f12e763] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                      - button "Sonuçlar" [ref=f12e764]
+                    - link [ref=f12e765] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-source
+                      - button "Sera Gazı Kaynakları" [ref=f12e766]
+                    - button "Yönetici İşlemleri" [ref=f12e767] [cursor=pointer]
+                    - link [ref=f12e768] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                      - button "Onay Bekleyen Kayıtlarım" [ref=f12e769]
+                - list [ref=f12e118]:
+                  - listitem [ref=f12e119] [cursor=pointer]: Su Ayak İzi
+                  - generic [ref=f12e122]:
+                    - link [ref=f12e770] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                      - button "Hesaplama" [ref=f12e771]
+                    - link [ref=f12e772] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                      - button "Sonuçlar" [ref=f12e773]
+                    - link [ref=f12e774] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                      - button "Su Envanteri" [ref=f12e775]
+                    - link [ref=f12e776] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                      - button "Yoğunluk Takip Parametresi" [ref=f12e777]
+                - list [ref=f12e151]:
+                  - listitem [ref=f12e152] [cursor=pointer]: Raporlama
+                  - generic [ref=f12e155]:
+                    - link [ref=f12e778] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/iso-report
+                      - button "ISO 14064-1" [ref=f12e779]
+                    - link [ref=f12e780] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-report
+                      - button "GHG Protokol" [ref=f12e781]
+                    - link [ref=f12e782] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cdp-report
+                      - button "CDP" [ref=f12e783]
+                    - link [ref=f12e784] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f12e785]
+                - list [ref=f12e195]:
+                  - listitem [ref=f12e196] [cursor=pointer]: Dekarbonizasyon
+                  - generic [ref=f12e199]:
+                    - link [ref=f12e786] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/decarbonization
+                      - button "Azaltım" [ref=f12e787]
+                    - link [ref=f12e788] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/simulation
+                      - button "Simülasyon" [ref=f12e789]
+                - list [ref=f12e214]:
+                  - listitem [ref=f12e215] [cursor=pointer]: Dengeleme
+                  - link [ref=f12e790] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/cfi
+                    - button "Karbon Finansal Araçları" [ref=f12e791]
+                - list [ref=f12e226]:
+                  - listitem [ref=f12e227] [cursor=pointer]: Envanter
+                  - button "Envanter Yönetimi" [ref=f12e792] [cursor=pointer]
+      - main [ref=f12e240]:
+        - generic [ref=f12e241]:
+          - generic [ref=f12e242]:
+            - generic [ref=f12e244]:
+              - generic [ref=f12e246]:
+                - heading "ISO 14064-1:2018 Raporu" [level=4] [ref=f12e793]
+                - paragraph [ref=f12e248]: Sera Gazı Emisyon Envanter Raporu Yönetimi
+              - generic [ref=f12e250]:
+                - heading "2025" [level=5] [ref=f12e794]
+                - generic [ref=f12e252]:
+                  - button "Raporu Yenile" [ref=f12e795] [cursor=pointer]
+                  - button "İndir" [active] [ref=f12e797] [cursor=pointer]
+            - tablist [ref=f12e260]:
+              - tab "Genel" [selected] [ref=f12e798] [cursor=pointer]
+              - tab "Org. Sınırları" [ref=f12e799] [cursor=pointer]
+              - tab "Rapor Sınırları" [ref=f12e800] [cursor=pointer]
+              - tab "Envanter" [ref=f12e801] [cursor=pointer]
+              - tab "Performans Takibi" [ref=f12e802] [cursor=pointer]
+              - tab "Ekler" [ref=f12e803] [cursor=pointer]
+              - tab "Ayarlar" [ref=f12e804] [cursor=pointer]
+          - generic [ref=f12e283]:
+            - heading [level=4]
+            - generic [ref=f12e285]:
+              - generic [ref=f12e286]:
+                - generic [ref=f12e287]:
+                  - generic [ref=f12e288]:
+                    - generic [ref=f12e289]: 1.1 Giriş
+                    - generic [ref=f12e290]: Raporlama yapılan kuruluşun, hesaplama yapılan yılı ve raporlama standartlarını açıklayınız.
+                  - button [ref=f12e292] [cursor=pointer]
+                - generic [ref=f12e298]:
+                  - generic [ref=f12e300]:
+                    - generic [ref=f12e301]:
+                      - button [ref=f12e302] [cursor=pointer]
+                      - button [ref=f12e306] [cursor=pointer]
+                      - button [ref=f12e309] [cursor=pointer]
+                      - button [ref=f12e313] [cursor=pointer]
+                    - generic [ref=f12e318]:
+                      - button [ref=f12e319] [cursor=pointer]
+                      - button [ref=f12e324] [cursor=pointer]
+                  - generic [ref=f12e327]:
+                    - paragraph [ref=f12e329]: Bu sera gazı raporu, “…… …… ….. …… …… ……” arasındaki takvim yılını kapsar. Sera gazı raporları yıllık olarak üretilir.
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e331]:
+                - generic [ref=f12e332]:
+                  - generic [ref=f12e333]:
+                    - generic [ref=f12e334]: 1.2 Amaç, Kapsam ve Hedefler
+                    - generic [ref=f12e335]: Kuruluşunuzun sera gazı politikaları doğrultusundaki amaç, kapsam ve hedeflerini açıklayınız.
+                  - button [ref=f12e337] [cursor=pointer]
+                - generic [ref=f12e343]:
+                  - generic [ref=f12e345]:
+                    - generic [ref=f12e346]:
+                      - button [ref=f12e347] [cursor=pointer]
+                      - button [ref=f12e351] [cursor=pointer]
+                      - button [ref=f12e354] [cursor=pointer]
+                      - button [ref=f12e358] [cursor=pointer]
+                    - generic [ref=f12e363]:
+                      - button [ref=f12e364] [cursor=pointer]
+                      - button [ref=f12e369] [cursor=pointer]
+                  - generic [ref=f12e372]:
+                    - paragraph [ref=f12e374]: Sera gazı raporunun amacı, kurumumuz sorumluluğunda gerçekleştirilen tüm operasyonlara ilişkin sera gazı emisyonlarını ve uzaklaştırmalarını kuruluş seviyesinde hesaplamak ve ISO 14064-1:2018 standardı gerekliliklerine göre sera gazı beyanında bulunmaktır. Sera Gazı Raporu doğrudan ve dolaylı emisyonları kapsamakta olup hesaplamalarda Karbon Dioksit (CO2), Metan (CH4), Azot Oksit (N2O), Azottriflorür (NF3), Hidroflorokarbonlar (HFC), Perflorokarbonlar (PFC) ve Kükürt Hekzaflorürden (SF6) gazları dikkate alınmıştır.
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e376]:
+                - generic [ref=f12e377]:
+                  - generic [ref=f12e378]:
+                    - generic [ref=f12e379]: 1.3 Organizasyon Tanımı
+                    - generic [ref=f12e380]: Organizasyon yapınız hakkında bilgi veriniz.
+                  - button [ref=f12e382] [cursor=pointer]
+                - generic [ref=f12e388]:
+                  - generic [ref=f12e390]:
+                    - generic [ref=f12e391]:
+                      - button [ref=f12e392] [cursor=pointer]
+                      - button [ref=f12e396] [cursor=pointer]
+                      - button [ref=f12e399] [cursor=pointer]
+                      - button [ref=f12e403] [cursor=pointer]
+                    - generic [ref=f12e408]:
+                      - button [ref=f12e409] [cursor=pointer]
+                      - button [ref=f12e414] [cursor=pointer]
+                  - generic [ref=f12e417]:
+                    - paragraph [ref=f12e419]: Örnek şirket tanımı; "Sintek Şirketi, 2005 yılında kurulan bir özel sektör şirketidir. Merkezi New York'ta bulunan bu şirket, özellikle teknoloji ürünleri ve hizmetleri konusunda uzmanlaşmıştır. XYZ Şirketi, inovasyon, mükemmeliyet ve müşteri memnuniyeti ilkeleri üzerine kurulu bir vizyonla faaliyet göstermektedir. Şirketin ürün ve hizmet yelpazesi, yazılım geliştirme, donanım tasarımı, danışmanlık hizmetleri ve dijital pazarlama gibi geniş bir alanı kapsamaktadır. XYZ Şirketi, dünya çapındaki büyük teknoloji şirketleriyle stratejik iş ortaklıkları kurarak müşterilerine en son teknolojik çözümleri sunmaktadır.”
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e421]:
+                - generic [ref=f12e422]:
+                  - generic [ref=f12e423]:
+                    - generic [ref=f12e424]: 1.4 Sera Gazı Yönetim Politikası, Stratejileri ve Programları
+                    - generic [ref=f12e425]: Sera gazı emisyonu ve sürdürülebilirlik politikalarınız ile ilgili yapılabilecek çalışmaları, stratejileri ve programları açıklayınız.
+                  - button [ref=f12e427] [cursor=pointer]
+                - generic [ref=f12e433]:
+                  - generic [ref=f12e435]:
+                    - generic [ref=f12e436]:
+                      - button [ref=f12e437] [cursor=pointer]
+                      - button [ref=f12e441] [cursor=pointer]
+                      - button [ref=f12e444] [cursor=pointer]
+                      - button [ref=f12e448] [cursor=pointer]
+                    - generic [ref=f12e453]:
+                      - button [ref=f12e454] [cursor=pointer]
+                      - button [ref=f12e459] [cursor=pointer]
+                  - generic [ref=f12e462]:
+                    - generic [ref=f12e463]:
+                      - paragraph [ref=f12e464]: İklim değişikliği, işletmeler ve hükümetler için belirleyici bir konu olmaya devam etmektedir. Kuruluşumuz olarak, işimizin karbon emisyonu üreten bir faaliyete dayandığını kabul etmekle başladık. Rekabet gücümüzü ve müşterilerimizin beklediği gibi kaliteli hizmetler sunma kabiliyetimizi korumak için sera gazı emisyonlarımızı zaman içinde azaltma sorumluluğunu üstlendik. Sera gazı azaltım ve sürdürülebilirlik yönetim stratejilerimiz;
+                      - list [ref=f12e465]:
+                        - listitem [ref=f12e466]: • Sera gazı oluşumuna neden olabilecek faaliyetleri kontrol altında tutarak, çevreye verilebilecek zararları azaltmak,
+                        - listitem [ref=f12e467]: • Sera gazı kaynaklarının verimli kullanılmasını sağlayarak sera gazı emisyonunu azaltmak,
+                        - listitem [ref=f12e468]: • Yaptığımız faaliyetlerde enerji yönetimini sağlamak ve geliştirmek,Dünya genelindeki iklim politikaları, uluslararası anlaşmalar, ulusal ve uluslararası taahhütler çerçevesinde sera gazı salımını azaltarak iklim değişikliğinin önüne geçmek için pozitif katkı sağlamak,
+                        - listitem [ref=f12e469]: • Sürekli iyileştirme kapsamında, eğitimler ile çalışan, tedarikçi ve taşeronların enerji ve doğal kaynak tüketimlerini azaltmaktır.
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e471]:
+                - generic [ref=f12e472]:
+                  - generic [ref=f12e473]:
+                    - generic [ref=f12e474]: 1.5 Sorumluluklar
+                    - generic [ref=f12e475]: Sera Gazı Raporunuzun hazırlanmasında görev alan sorumlu personellere ilişkin bilgi veriniz.
+                  - button [ref=f12e477] [cursor=pointer]
+                - generic [ref=f12e482]:
+                  - generic [ref=f12e484]:
+                    - generic [ref=f12e485]:
+                      - button [ref=f12e486] [cursor=pointer]
+                      - button [ref=f12e490] [cursor=pointer]
+                      - button [ref=f12e493] [cursor=pointer]
+                      - button [ref=f12e497] [cursor=pointer]
+                    - generic [ref=f12e502]:
+                      - button [ref=f12e503] [cursor=pointer]
+                      - button [ref=f12e508] [cursor=pointer]
+                  - generic [ref=f12e511]:
+                    - paragraph [ref=f12e513]: Hazırlanan bu rapor ve hesaplamalar, “…….” tarafından sağlanan faaliyet verileri ışığında, Sustable İklim ve Enerji Teknolojileri A.Ş. ekibi ve yazılım platformu ile gerçekleştirilmiştir. Sera Gazı Raporunun hazırlanması için gerekli olan faaliyet verilerinin toplatılmasından ve iletilmesinden, sorumlu çalışmaların koordine edilmesinden ve hazırlanan raporun kontrol edilmesinden sorumlu kişiler ve iletişim bilgileri aşağıda ki tabloda verilmiştir.
+                    - text: "Visit URL: EditRemove"
+                - separator [ref=f12e514]
+                - generic [ref=f12e515]:
+                  - generic [ref=f12e516]: Sorumlu Kişiler
+                  - button "Kişi Ekle" [ref=f12e806] [cursor=pointer]
+                - table [ref=f12e525]:
+                  - rowgroup [ref=f12e526]:
+                    - row [ref=f12e807]:
+                      - columnheader "Adı Soyadı" [ref=f12e808]
+                      - columnheader "İş Ünvanı" [ref=f12e809]
+                      - columnheader [ref=f12e530]
+                  - rowgroup [ref=f12e531]:
+                    - row [ref=f12e810]:
+                      - cell "empty content Veri Bulunamadı" [ref=f12e811]:
+                        - generic [ref=f12e534]:
+                          - img "empty content" [ref=f12e812]
+                          - generic [ref=f12e536]: Veri Bulunamadı
+              - generic [ref=f12e538]:
+                - generic [ref=f12e539]:
+                  - generic [ref=f12e540]:
+                    - generic [ref=f12e541]: 1.6 Hedef Kitle ve Yaygınlaştırma Politikası
+                    - generic [ref=f12e542]: Sera Gazı Raporunuzun hedef kitlesini ve yayılma yöntemlerine ilişkin politikalarını açıklayınız.
+                  - button [ref=f12e544] [cursor=pointer]
+                - generic [ref=f12e550]:
+                  - generic [ref=f12e552]:
+                    - generic [ref=f12e553]:
+                      - button [ref=f12e554] [cursor=pointer]
+                      - button [ref=f12e558] [cursor=pointer]
+                      - button [ref=f12e561] [cursor=pointer]
+                      - button [ref=f12e565] [cursor=pointer]
+                    - generic [ref=f12e570]:
+                      - button [ref=f12e571] [cursor=pointer]
+                      - button [ref=f12e576] [cursor=pointer]
+                  - generic [ref=f12e579]:
+                    - paragraph [ref=f12e581]: Bu rapor, sera gazı emisyon envanteri ve ilgili raporlama yapısı, gösterimi ve açıklamalarıyla ilgilenen tüm “………………” paydaşlarına yöneliktir. Uygun üçüncü taraf doğrulamasının ardından herkese açık olarak sağlanır. Hazırlanmış olan Sera gazı raporu hedef kullanıcıları; Firmamız Üst Yönetimi, çalışanlar, müşterilerimiz, tedarikçiler ve diğer paydaşlardır.
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e583]:
+                - generic [ref=f12e584]:
+                  - generic [ref=f12e585]:
+                    - generic [ref=f12e586]: 1.7. Raporlama Dönemi ve Raporlama Sıklığı
+                    - generic [ref=f12e587]: Raporlama dönemini ve raporlama sıklığını belirtiniz.
+                  - button [ref=f12e589] [cursor=pointer]
+                - generic [ref=f12e595]:
+                  - generic [ref=f12e597]:
+                    - generic [ref=f12e598]:
+                      - button [ref=f12e599] [cursor=pointer]
+                      - button [ref=f12e603] [cursor=pointer]
+                      - button [ref=f12e606] [cursor=pointer]
+                      - button [ref=f12e610] [cursor=pointer]
+                    - generic [ref=f12e615]:
+                      - button [ref=f12e616] [cursor=pointer]
+                      - button [ref=f12e621] [cursor=pointer]
+                  - generic [ref=f12e624]:
+                    - paragraph [ref=f12e626]: Bu sera gazı raporu, “…… …… ….. …… …… ……” arasındaki takvim yılını kapsar.Sera gazı raporları yıllık olarak üretilir.
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e628]:
+                - generic [ref=f12e629]:
+                  - generic [ref=f12e630]:
+                    - generic [ref=f12e631]: 1.8 Temel Yıl
+                    - generic [ref=f12e632]: Seçilen temel yılı ve gerekçelerini açıklayınız.
+                  - button [ref=f12e634] [cursor=pointer]
+                - generic [ref=f12e640]:
+                  - generic [ref=f12e642]:
+                    - generic [ref=f12e643]:
+                      - button [ref=f12e644] [cursor=pointer]
+                      - button [ref=f12e648] [cursor=pointer]
+                      - button [ref=f12e651] [cursor=pointer]
+                      - button [ref=f12e655] [cursor=pointer]
+                    - generic [ref=f12e660]:
+                      - button [ref=f12e661] [cursor=pointer]
+                      - button [ref=f12e666] [cursor=pointer]
+                  - generic [ref=f12e669]:
+                    - paragraph [ref=f12e671]: Kuruluşumuzda sera gazı emisyonlarının ISO 14064-1:2018 gerekliliklerine göre hesaplama çalışması ilk olarak “………………” yılında yapıldığı için ilgili yıl temel yıl olarak belirlenmiştir. Sera gazı hesaplamalarında temel yılın değişmesine neden olacak herhangi bir değişiklik olmamıştır. Temel yılın değişmesi durumunda, kuruluşumuz yeniden belirlenen yıla ait verilerdeki değişiklikleri sonraki raporlarda belirtecektir
+                    - text: "Visit URL: EditRemove"
+              - generic [ref=f12e673]:
+                - generic [ref=f12e674]:
+                  - generic [ref=f12e675]:
+                    - generic [ref=f12e676]: 1.9. Raporlama Standartları ve Doğrulama
+                    - generic [ref=f12e677]: Raporlama standartlarını açıklayınız.
+                  - button [ref=f12e679] [cursor=pointer]
+                - generic [ref=f12e685]:
+                  - generic [ref=f12e687]:
+                    - generic [ref=f12e688]:
+                      - button [ref=f12e689] [cursor=pointer]
+                      - button [ref=f12e693] [cursor=pointer]
+                      - button [ref=f12e696] [cursor=pointer]
+                      - button [ref=f12e700] [cursor=pointer]
+                    - generic [ref=f12e705]:
+                      - button [ref=f12e706] [cursor=pointer]
+                      - button [ref=f12e711] [cursor=pointer]
+                  - generic [ref=f12e714]:
+                    - paragraph [ref=f12e716]: Sera gazı raporu ISO 14064-1:2018 standardı baz alınarak hazırlanmıştır. Ek 1'de bir raporlama endeksi verilmiştir.
+                    - text: "Visit URL: EditRemove"
+  - button "Open Next.js Dev Tools" [ref=f12e722] [cursor=pointer]
+  - alert [ref=f12e726]

@@ -1,0 +1,199 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e103]:
+    - banner [ref=f8e104]:
+      - generic [ref=f8e105]:
+        - generic [ref=f8e106]:
+          - button [ref=f8e107] [cursor=pointer]
+          - paragraph [ref=f8e113]:
+            - strong [ref=f8e114]: Sustable
+            - text: Carbon
+        - generic [ref=f8e115]:
+          - button [ref=f8e501] [cursor=pointer]:
+            - paragraph [ref=f8e120]: Sustable Şirketi
+          - separator [ref=f8e121]
+          - button [ref=f8e122] [cursor=pointer]
+          - button "1" [ref=f8e502] [cursor=pointer]
+          - button "settings" [ref=f8e503] [cursor=pointer]
+          - button [ref=f8e142] [cursor=pointer]
+    - generic [ref=f8e144]:
+      - generic [ref=f8e145]:
+        - navigation:
+          - generic [ref=f8e146]:
+            - button [ref=f8e147] [cursor=pointer]
+            - region "scrollable content" [ref=f8e504]:
+              - generic [ref=f8e157]:
+                - list [ref=f8e158]:
+                  - listitem [ref=f8e159] [cursor=pointer]: Genel
+                  - generic [ref=f8e162]:
+                    - link [ref=f8e505] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/home
+                      - button "Ana Sayfa" [ref=f8e506]
+                    - link [ref=f8e507] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/analytics
+                      - button "Analitik" [ref=f8e508]
+                - list [ref=f8e177]:
+                  - listitem [ref=f8e178] [cursor=pointer]: Karbon Ayak İzi
+                  - generic [ref=f8e181]:
+                    - link [ref=f8e509] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                      - button "Hesaplama" [ref=f8e510]
+                    - link [ref=f8e511] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                      - button "Sonuçlar" [ref=f8e512]
+                    - link [ref=f8e513] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-source
+                      - button "Sera Gazı Kaynakları" [ref=f8e514]
+                    - button "Yönetici İşlemleri" [ref=f8e515] [cursor=pointer]
+                    - generic [ref=f8e213]:
+                      - link [ref=f8e516] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/pending-approvals
+                        - button "Onaylama İşlemleri" [ref=f8e517]
+                      - link [ref=f8e518] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/facility-performance
+                        - button "Tesis Performans İzleme" [ref=f8e519]
+                      - link [ref=f8e520] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/data-lock
+                        - button "Veri Kilidi Yönetimi" [ref=f8e521]
+                      - link [ref=f8e522] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/emission-records
+                        - button "Emisyon Kayıtları Yönetimi" [ref=f8e523]
+                      - link [ref=f8e524] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/unit-price-management
+                        - button "Birim Fiyat Yönetimi" [ref=f8e525]
+                      - link [ref=f8e526] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                        - button "Emisyon Yeniden Hesaplama" [ref=f8e527]
+                    - link [ref=f8e528] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                      - button "Onay Bekleyen Kayıtlarım" [ref=f8e529]
+                - list [ref=f8e257]:
+                  - listitem [ref=f8e258] [cursor=pointer]: Su Ayak İzi
+                  - generic [ref=f8e261]:
+                    - link [ref=f8e530] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                      - button "Hesaplama" [ref=f8e531]
+                    - link [ref=f8e532] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                      - button "Sonuçlar" [ref=f8e533]
+                    - link [ref=f8e534] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                      - button "Su Envanteri" [ref=f8e535]
+                    - link [ref=f8e536] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                      - button "Yoğunluk Takip Parametresi" [ref=f8e537]
+                - list [ref=f8e290]:
+                  - listitem [ref=f8e291] [cursor=pointer]: Raporlama
+                  - generic [ref=f8e294]:
+                    - link [ref=f8e538] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/iso-report
+                      - button "ISO 14064-1" [ref=f8e539]
+                    - link [ref=f8e540] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/ghg-report
+                      - button "GHG Protokol" [ref=f8e541]
+                    - link [ref=f8e542] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cdp-report
+                      - button "CDP" [ref=f8e543]
+                    - link [ref=f8e544] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                      - button "ISO 14046" [ref=f8e545]
+                - list [ref=f8e334]:
+                  - listitem [ref=f8e335] [cursor=pointer]: Dekarbonizasyon
+                  - generic [ref=f8e338]:
+                    - link [ref=f8e546] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/decarbonization
+                      - button "Azaltım" [ref=f8e547]
+                    - link [ref=f8e548] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/simulation
+                      - button "Simülasyon" [ref=f8e549]
+                - list [ref=f8e353]:
+                  - listitem [ref=f8e354] [cursor=pointer]: Dengeleme
+                  - link [ref=f8e550] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/cfi
+                    - button "Karbon Finansal Araçları" [ref=f8e551]
+                - list [ref=f8e365]:
+                  - listitem [ref=f8e366] [cursor=pointer]: Envanter
+                  - button "Envanter Yönetimi" [ref=f8e552] [cursor=pointer]
+      - main [ref=f8e3]:
+        - generic [ref=f8e4]:
+          - generic [ref=f8e7]:
+            - heading "Emisyon Yeniden Hesaplama" [level=4] [ref=f8e553]
+            - navigation [ref=f8e9]:
+              - list [ref=f8e10]:
+                - listitem [ref=f8e11]:
+                  - link "Ana Sayfa" [ref=f8e554] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                - listitem [aria-hidden] [ref=f8e13]
+                - listitem [ref=f8e15]:
+                  - link "Emisyon Yeniden Hesaplama":
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+          - alert [ref=f8e16]:
+            - generic [ref=f8e20]: Emisyon faktörü ya da GWP güncellemesinden sonra seçilen yılın kayıtlı emisyonları, girdileri değişmeden güncel faktörlerle arka planda yeniden hesaplanır. İş çalışırken o yıla veri girişi, güncelleme ve silme yapılamaz. Kilitli (CARBON) yıllar atlanır ve değişmez.
+          - button "Yeni Talep" [active] [ref=f8e555] [cursor=pointer]
+          - generic [ref=f8e28]:
+            - table [ref=f8e29]:
+              - rowgroup [ref=f8e30]:
+                - row [ref=f8e557]:
+                  - columnheader "Yıl" [ref=f8e558]:
+                    - button "Yıl" [ref=f8e559] [cursor=pointer]
+                  - columnheader "Kategoriler" [ref=f8e560]:
+                    - button "Kategoriler" [ref=f8e561] [cursor=pointer]
+                  - columnheader "Neden" [ref=f8e562]:
+                    - button "Neden" [ref=f8e563] [cursor=pointer]
+                  - columnheader "Başlangıç" [ref=f8e564]:
+                    - button "Başlangıç" [ref=f8e565] [cursor=pointer]
+                  - columnheader "Durum" [ref=f8e566]:
+                    - button "Durum" [ref=f8e567] [cursor=pointer]
+                  - columnheader "İlerleme" [ref=f8e568]:
+                    - button "İlerleme" [ref=f8e569] [cursor=pointer]
+                  - columnheader "Bitiş" [ref=f8e570]:
+                    - button "Bitiş" [ref=f8e571] [cursor=pointer]
+                  - columnheader "Talep Eden" [ref=f8e572]:
+                    - button "Talep Eden" [ref=f8e573] [cursor=pointer]
+                  - columnheader [ref=f8e48]:
+                    - button
+              - rowgroup [ref=f8e49]:
+                - row [ref=f8e574]:
+                  - cell "2025" [ref=f8e575]
+                  - cell [ref=f8e576]:
+                    - paragraph [ref=f8e53]: Ürün Kullanım Aşaması / Yakıt
+                  - cell [ref=f8e577]:
+                    - paragraph [ref=f8e55]: Faktör düzeltmesi
+                  - cell "23 Kas 2026 18:42" [ref=f8e578]
+                  - cell "Kilitli — atlandı" [ref=f8e579]
+                  - cell "-" [ref=f8e580]
+                  - cell "23 Kas 2026 18:35" [ref=f8e581]
+                  - cell "contact@sustable.com" [ref=f8e582]
+                  - cell [ref=f8e583]:
+                    - link "Detay" [ref=f8e584] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation/2
+                      - button [ref=f8e66]
+                - row [ref=f8e586]:
+                  - cell "2025" [ref=f8e587]
+                  - cell [ref=f8e588]:
+                    - paragraph [ref=f8e72]: Ürün Kullanım Aşaması / Yakıt
+                  - cell [ref=f8e589]:
+                    - paragraph [ref=f8e74]: Faktör düzeltmesi
+                  - cell "23 Kas 2026 18:31" [ref=f8e590]
+                  - cell "Tamamlandı" [ref=f8e591]
+                  - cell "0 / 1 satır değişti" [ref=f8e592]
+                  - cell "23 Kas 2026 18:31" [ref=f8e593]
+                  - cell "contact@sustable.com" [ref=f8e594]
+                  - cell [ref=f8e595]:
+                    - link "Detay" [ref=f8e596] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation/1
+                      - button [ref=f8e85]
+            - generic [ref=f8e88]:
+              - generic [ref=f8e90]:
+                - paragraph [ref=f8e91]: "Sayfa başına satır:"
+                - generic [ref=f8e92]:
+                  - combobox "Sayfa başına satır:" [ref=f8e598] [cursor=pointer]
+                  - textbox [aria-hidden]: "20"
+                - paragraph [ref=f8e94]: 1-2 / 2
+                - generic [ref=f8e95]:
+                  - button "Önceki sayfaya git" [disabled]
+                  - button "Sonraki sayfaya git" [disabled]
+              - generic [ref=f8e96] [cursor=pointer]:
+                - checkbox "Daralt" [checked] [ref=f8e599]
+                - generic [ref=f8e102]: Daralt
+  - button "Open Next.js Dev Tools" [ref=f8e431] [cursor=pointer]
+  - alert [ref=f8e435]

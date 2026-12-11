@@ -1,0 +1,191 @@
+- generic [active] [ref=f22e1]:
+  - generic [ref=f22e2]:
+    - generic [ref=f22e3]:
+      - banner [ref=f22e4]:
+        - generic [ref=f22e5]:
+          - generic [ref=f22e6]:
+            - button [ref=f22e7] [cursor=pointer]
+            - paragraph [ref=f22e13]:
+              - strong [ref=f22e14]: Sustable
+              - text: Carbon
+          - generic [ref=f22e15]:
+            - button [ref=f22e946] [cursor=pointer]:
+              - paragraph [ref=f22e20]: Sustable Şirketi
+            - separator [ref=f22e21]
+            - button [ref=f22e22] [cursor=pointer]
+            - button "0" [ref=f22e947] [cursor=pointer]
+            - button "settings" [ref=f22e948] [cursor=pointer]
+            - button [ref=f22e45] [cursor=pointer]
+      - generic [ref=f22e47]:
+        - generic [ref=f22e48]:
+          - navigation:
+            - generic [ref=f22e49]:
+              - button [ref=f22e50] [cursor=pointer]
+              - region "scrollable content" [ref=f22e949]:
+                - generic [ref=f22e60]:
+                  - list [ref=f22e61]:
+                    - listitem [ref=f22e62] [cursor=pointer]: General
+                    - generic [ref=f22e65]:
+                      - link [ref=f22e950] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/home
+                        - button "Home" [ref=f22e951]
+                      - link [ref=f22e952] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/analytics
+                        - button "Analytics" [ref=f22e953]
+                  - list [ref=f22e80]:
+                    - listitem [ref=f22e81] [cursor=pointer]: Carbon Footprint
+                    - generic [ref=f22e84]:
+                      - link [ref=f22e954] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                        - button "Calculate" [ref=f22e955]
+                      - link [ref=f22e956] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                        - button "Results" [ref=f22e957]
+                      - link [ref=f22e958] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-source
+                        - button "GHG Sources" [ref=f22e959]
+                      - button "Admin Operations" [ref=f22e960] [cursor=pointer]
+                      - link [ref=f22e961] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                        - button "My Pending Approvals" [ref=f22e962]
+                  - list [ref=f22e121]:
+                    - listitem [ref=f22e122] [cursor=pointer]: Water Footprint
+                    - generic [ref=f22e125]:
+                      - link [ref=f22e963] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                        - button "Calculate" [ref=f22e964]
+                      - link [ref=f22e965] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                        - button "Results" [ref=f22e966]
+                      - link [ref=f22e967] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                        - button "Water Footprint Definition" [ref=f22e968]
+                      - link [ref=f22e969] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                        - button "Intensity Tracking" [ref=f22e970]
+                  - list [ref=f22e154]:
+                    - listitem [ref=f22e155] [cursor=pointer]: Reporting
+                    - generic [ref=f22e158]:
+                      - link [ref=f22e971] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/iso-report
+                        - button "ISO 14064-1" [ref=f22e972]
+                      - link [ref=f22e973] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-report
+                        - button "GHG Protocol" [ref=f22e974]
+                      - link [ref=f22e975] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/cdp-report
+                        - button "CDP" [ref=f22e976]
+                      - link [ref=f22e977] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                        - button "ISO 14046" [ref=f22e978]
+                  - list [ref=f22e198]:
+                    - listitem [ref=f22e199] [cursor=pointer]: Decarbonization
+                    - generic [ref=f22e202]:
+                      - link [ref=f22e979] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/decarbonization
+                        - button "Reduction" [ref=f22e980]
+                      - link [ref=f22e981] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/simulation
+                        - button "Simulation" [ref=f22e982]
+                  - list [ref=f22e217]:
+                    - listitem [ref=f22e218] [cursor=pointer]: Offsetting
+                    - link [ref=f22e983] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/cfi
+                      - button "Carbon Financial Instruments" [ref=f22e984]
+                  - list [ref=f22e229]:
+                    - listitem [ref=f22e230] [cursor=pointer]: Inventory
+                    - button "Inventory Management" [ref=f22e985] [cursor=pointer]
+        - main [ref=f22e243]:
+          - generic [ref=f22e1082]:
+            - generic [ref=f22e1084]:
+              - generic [ref=f22e1085]:
+                - heading "View GHG Source" [level=4] [ref=f22e1086]
+                - navigation [ref=f22e1087]:
+                  - list [ref=f22e1088]:
+                    - listitem [ref=f22e1089]:
+                      - link "Home" [ref=f22e1090] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/home
+                    - listitem [aria-hidden] [ref=f22e1091]
+                    - listitem [ref=f22e1093]:
+                      - link "GHG Sources" [ref=f22e1094] [cursor=pointer]:
+                        - /url: http://localhost:4201/carbon/com/138/ghg-source
+                    - listitem [aria-hidden] [ref=f22e1095]
+                    - listitem [ref=f22e1097]:
+                      - generic: View GHG Source
+              - button [ref=f22e1100] [cursor=pointer]
+            - generic [ref=f22e1106]:
+              - generic [ref=f22e1107]: Summary
+              - generic [ref=f22e1110]:
+                - generic [ref=f22e1111]:
+                  - heading "GHG Source Name" [level=6] [ref=f22e1112]
+                  - paragraph [ref=f22e1113]: QA-IS-202611231305 flare
+                - generic [ref=f22e1114]:
+                  - heading "Scope" [level=6] [ref=f22e1115]
+                  - paragraph [ref=f22e1116]: Scope 1
+                - generic [ref=f22e1117]:
+                  - heading "Category" [level=6] [ref=f22e1118]
+                  - paragraph [ref=f22e1119]: Stationary Combustion
+            - separator [ref=f22e1120]
+            - generic [ref=f22e1121]:
+              - generic [ref=f22e1122]:
+                - generic [ref=f22e1123]: Resource Flows
+                - button "Add Source" [ref=f22e1126] [cursor=pointer]
+              - generic [ref=f22e1131]:
+                - table [ref=f22e1132]:
+                  - rowgroup [ref=f22e1133]:
+                    - row [ref=f22e1134]:
+                      - columnheader "Resource Flows sorted ascending" [ref=f22e1135]:
+                        - button "Resource Flows sorted ascending" [ref=f22e1136] [cursor=pointer]:
+                          - text: Resource Flows
+                          - generic [ref=f22e1137]: sorted ascending
+                      - columnheader "Number of Associated Facilities" [ref=f22e1140]:
+                        - button "Number of Associated Facilities" [ref=f22e1141] [cursor=pointer]
+                      - columnheader [ref=f22e1142]:
+                        - button
+                  - rowgroup [ref=f22e1143]:
+                    - row [ref=f22e1144] [cursor=pointer]:
+                      - cell [ref=f22e1145]:
+                        - paragraph [ref=f22e1146]: QA-IS-202611231305 flare dogalgaz uretim
+                      - cell "1" [ref=f22e1147]
+                      - cell [ref=f22e1148]:
+                        - button [ref=f22e1149]
+                    - row [ref=f22e1154] [cursor=pointer]:
+                      - cell [ref=f22e1155]:
+                        - paragraph [ref=f22e1156]: QA-IS-202611231305 flare hacim
+                      - cell "1" [ref=f22e1157]
+                      - cell [ref=f22e1158]:
+                        - button [ref=f22e1159]
+                    - row [ref=f22e1164] [cursor=pointer]:
+                      - cell [ref=f22e1165]:
+                        - paragraph [ref=f22e1166]: QA-IS-202611231305 flare uretim
+                      - cell "1" [ref=f22e1167]
+                      - cell [ref=f22e1168]:
+                        - button [ref=f22e1169]
+                - generic [ref=f22e1174]:
+                  - generic [ref=f22e1176]:
+                    - paragraph [ref=f22e1177]: "Rows per page:"
+                    - generic [ref=f22e1178]:
+                      - 'combobox "Rows per page: 10" [ref=f22e1179] [cursor=pointer]': "10"
+                      - textbox [aria-hidden]: "10"
+                    - paragraph [ref=f22e1180]: 1–3 of 3
+                    - generic [ref=f22e1181]:
+                      - button "Go to previous page" [disabled]
+                      - button "Go to next page" [disabled]
+                  - generic [ref=f22e1182] [cursor=pointer]:
+                    - checkbox "Dense" [checked] [ref=f22e1185]
+                    - generic [ref=f22e1188]: Dense
+    - alert [ref=f22e1192]:
+      - generic [ref=f22e1193]: GHG Source has been created successfully
+      - button [ref=f22e1198] [cursor=pointer]
+  - generic [ref=f22e443] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f22e444]
+    - generic [ref=f22e448]:
+      - button "Open issues overlay" [ref=f22e449]:
+        - generic [ref=f22e1201]:
+          - generic [aria-hidden] [ref=f22e1202]: "7"
+          - generic [ref=f22e1203]: "8"
+        - generic [ref=f22e453]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f22e454]: s
+      - button "Collapse issues badge" [ref=f22e455]
+  - alert [ref=f22e458]: GHG Source Detail | Sustable

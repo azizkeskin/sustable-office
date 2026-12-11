@@ -1,0 +1,257 @@
+- generic [ref=f33e1]:
+  - generic [ref=f33e3]:
+    - banner [ref=f33e4]:
+      - generic [ref=f33e5]:
+        - generic [ref=f33e6]:
+          - button [ref=f33e7] [cursor=pointer]
+          - paragraph [ref=f33e13]:
+            - strong [ref=f33e14]: Sustable
+            - text: Carbon
+        - generic [ref=f33e15]:
+          - button [ref=f33e16] [cursor=pointer]:
+            - paragraph [ref=f33e20]: Sustable Şirketi
+          - separator [ref=f33e21]
+          - button [ref=f33e22] [cursor=pointer]
+          - button [ref=f33e33] [cursor=pointer]:
+            - generic [ref=f33e34]: "1"
+          - button [ref=f33e42] [cursor=pointer]
+          - button [ref=f33e46] [cursor=pointer]
+    - generic [ref=f33e48]:
+      - generic [ref=f33e50]:
+        - button [ref=f33e51] [cursor=pointer]
+        - region [ref=f33e59]:
+          - generic [ref=f33e61]:
+            - list [ref=f33e62]:
+              - listitem [ref=f33e63] [cursor=pointer]: General
+              - generic [ref=f33e66]:
+                - link [ref=f33e67] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/home
+                  - button [ref=f33e68]:
+                    - generic [ref=f33e72]: Home
+                - link [ref=f33e74] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/analytics
+                  - button [ref=f33e75]:
+                    - generic [ref=f33e79]: Analytics
+            - list [ref=f33e81]:
+              - listitem [ref=f33e82] [cursor=pointer]: Carbon Footprint
+              - generic [ref=f33e85]:
+                - link [ref=f33e86] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                  - button [ref=f33e87]:
+                    - generic [ref=f33e91]: Calculate
+                - link [ref=f33e93] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                  - button [ref=f33e94]:
+                    - generic [ref=f33e98]: Results
+                - link [ref=f33e100] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-source
+                  - button [ref=f33e101]:
+                    - generic [ref=f33e105]: GHG Sources
+                - button [ref=f33e107] [cursor=pointer]:
+                  - generic [ref=f33e111]: Admin Operations
+                - generic [ref=f33e117]:
+                  - link [ref=f33e118] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/pending-approvals
+                    - button [ref=f33e119]:
+                      - generic [ref=f33e122]: Approval Operations
+                  - link [ref=f33e124] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/facility-performance
+                    - button [ref=f33e125]:
+                      - generic [ref=f33e128]: Facility Performance Monitoring
+                  - link [ref=f33e130] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/data-lock
+                    - button [ref=f33e131]:
+                      - generic [ref=f33e134]: Data Lock Management
+                  - link [ref=f33e136] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-records
+                    - button [ref=f33e137]:
+                      - generic [ref=f33e140]: Emission Records Management
+                  - link [ref=f33e142] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/unit-price-management
+                    - button [ref=f33e143]:
+                      - generic [ref=f33e146]: Unit Price Management
+                  - link [ref=f33e148] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                    - button [ref=f33e149]:
+                      - generic [ref=f33e152]: Emission Recalculation
+                - link [ref=f33e154] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                  - button [ref=f33e155]:
+                    - generic [ref=f33e159]: My Pending Approvals
+            - list [ref=f33e161]:
+              - listitem [ref=f33e162] [cursor=pointer]: Water Footprint
+              - generic [ref=f33e165]:
+                - link [ref=f33e166] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                  - button [ref=f33e167]:
+                    - generic [ref=f33e171]: Calculate
+                - link [ref=f33e173] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                  - button [ref=f33e174]:
+                    - generic [ref=f33e178]: Results
+                - link [ref=f33e180] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                  - button [ref=f33e181]:
+                    - generic [ref=f33e185]: Water Footprint Definition
+                - link [ref=f33e187] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                  - button [ref=f33e188]:
+                    - generic [ref=f33e192]: Intensity Tracking
+            - list [ref=f33e194]:
+              - listitem [ref=f33e195] [cursor=pointer]: Reporting
+              - generic [ref=f33e198]:
+                - link [ref=f33e199] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/iso-report
+                  - button [ref=f33e200]:
+                    - generic [ref=f33e205]: ISO 14064-1
+                - link [ref=f33e207] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-report
+                  - button [ref=f33e208]:
+                    - generic [ref=f33e211]: GHG Protocol
+                - link [ref=f33e213] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/cdp-report
+                  - button [ref=f33e214]:
+                    - generic [ref=f33e228]: CDP
+                - link [ref=f33e230] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                  - button [ref=f33e231]:
+                    - generic [ref=f33e236]: ISO 14046
+            - list [ref=f33e238]:
+              - listitem [ref=f33e239] [cursor=pointer]: Decarbonization
+              - generic [ref=f33e242]:
+                - link [ref=f33e243] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/decarbonization
+                  - button [ref=f33e244]:
+                    - generic [ref=f33e248]: Reduction
+                - link [ref=f33e250] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/simulation
+                  - button [ref=f33e251]:
+                    - generic [ref=f33e255]: Simulation
+            - list [ref=f33e257]:
+              - listitem [ref=f33e258] [cursor=pointer]: Offsetting
+              - link [ref=f33e262] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/com/138/cfi
+                - button [ref=f33e263]:
+                  - generic [ref=f33e267]: Carbon Financial Instruments
+            - list [ref=f33e269]:
+              - listitem [ref=f33e270] [cursor=pointer]: Inventory
+              - button [ref=f33e274] [cursor=pointer]:
+                - generic [ref=f33e278]: Inventory Management
+      - main [ref=f33e283]:
+        - generic [ref=f33e284]:
+          - generic [ref=f33e287]:
+            - heading [level=4] [ref=f33e288]: Emission Recalculation
+            - navigation [ref=f33e289]:
+              - list [ref=f33e290]:
+                - listitem [ref=f33e291]:
+                  - link [ref=f33e292] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                    - text: Home
+                - listitem [aria-hidden] [ref=f33e293]
+                - listitem [ref=f33e295]:
+                  - link:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                    - text: Emission Recalculation
+          - alert [ref=f33e296]:
+            - generic [ref=f33e300]: After an emission factor or GWP update, saved emissions of the selected year are recalculated in the background with the current factors; their inputs do not change. While the job runs, data entry, update and deletion for that year are blocked. Locked (CARBON) years are skipped and remain unchanged.
+          - button [ref=f33e303] [cursor=pointer]: New Request
+          - generic [ref=f33e308]:
+            - table [ref=f33e309]:
+              - rowgroup [ref=f33e310]:
+                - row [ref=f33e311]:
+                  - columnheader [ref=f33e312]:
+                    - button [ref=f33e313] [cursor=pointer]: Year
+                  - columnheader [ref=f33e314]:
+                    - button [ref=f33e315] [cursor=pointer]: Categories
+                  - columnheader [ref=f33e316]:
+                    - button [ref=f33e317] [cursor=pointer]: Reason
+                  - columnheader [ref=f33e318]:
+                    - button [ref=f33e319] [cursor=pointer]: Start
+                  - columnheader [ref=f33e320]:
+                    - button [ref=f33e321] [cursor=pointer]: Status
+                  - columnheader [ref=f33e322]:
+                    - button [ref=f33e323] [cursor=pointer]: Progress
+                  - columnheader [ref=f33e324]:
+                    - button [ref=f33e325] [cursor=pointer]: Finished
+                  - columnheader [ref=f33e326]:
+                    - button [ref=f33e327] [cursor=pointer]: Requested By
+                  - columnheader [ref=f33e328]
+              - rowgroup [ref=f33e329]:
+                - row [ref=f33e330]:
+                  - cell [ref=f33e331]: "2025"
+                  - cell [ref=f33e332]:
+                    - paragraph [ref=f33e333]: Use of Product / Fuel
+                  - cell [ref=f33e334]:
+                    - paragraph [ref=f33e335]: Factor correction
+                  - cell [ref=f33e336]: 23 Nov 2026 18:31
+                  - cell [ref=f33e337]:
+                    - generic [ref=f33e338]: Completed
+                  - cell [ref=f33e340]: 0 / 1 rows changed
+                  - cell [ref=f33e341]: 23 Nov 2026 18:31
+                  - cell [ref=f33e342]: contact@sustable.com
+                  - cell [ref=f33e343]:
+                    - link [ref=f33e345] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation/1
+                      - button [ref=f33e346]
+            - generic [ref=f33e349]:
+              - generic [ref=f33e351]:
+                - paragraph [ref=f33e352]: "Rows per page:"
+                - generic [ref=f33e353]:
+                  - combobox [ref=f33e354] [cursor=pointer]
+                  - textbox [aria-hidden]: "20"
+                - paragraph [ref=f33e355]: 1–1 of 1
+                - generic [ref=f33e356]:
+                  - button [disabled]
+                  - button [disabled]
+              - generic [ref=f33e357] [cursor=pointer]:
+                - checkbox [checked] [ref=f33e360]
+                - generic [ref=f33e363]: Dense
+  - button "Open Next.js Dev Tools" [ref=f33e369] [cursor=pointer]
+  - alert [ref=f33e373]
+  - dialog "Emission Recalculation Request" [ref=f33e433]:
+    - heading "Emission Recalculation Request" [level=2] [ref=f33e434]
+    - generic [ref=f33e378]:
+      - generic [ref=f33e380]:
+        - alert [ref=f33e381]:
+          - generic [ref=f33e385]: Records of the selected categories are recalculated with the current factors and GWP. WTT categories are not listed; WTT of a selected category is recalculated with it.
+        - generic [ref=f33e386]:
+          - generic [ref=f33e387]: Select Year
+          - generic [ref=f33e388]:
+            - combobox "Select Year 2024" [active] [ref=f33e435] [cursor=pointer]: "2024"
+            - textbox [aria-hidden]: "2024"
+            - group [aria-hidden]:
+              - generic: Select Year
+        - alert [ref=f33e436]:
+          - generic [ref=f33e440]: There are no emission records to recalculate for this year.
+        - generic [ref=f33e390]:
+          - generic: Emission categories
+          - generic [ref=f33e391]:
+            - combobox "Emission categories" [ref=f33e441] [cursor=pointer]
+            - textbox [aria-hidden]
+            - group [aria-hidden]:
+              - generic: Emission categories
+        - generic [ref=f33e393]:
+          - generic: Start date and time
+          - generic [ref=f33e394]:
+            - textbox "Start date and time" [ref=f33e442]:
+              - /placeholder: MM/DD/YYYY hh:mm
+            - button "Choose date" [ref=f33e443] [cursor=pointer]
+            - group [aria-hidden]:
+              - generic: Start date and time
+        - generic [ref=f33e402]:
+          - generic: Reason
+          - generic [ref=f33e403]:
+            - combobox "Reason" [ref=f33e447] [cursor=pointer]
+            - textbox [aria-hidden]
+            - group [aria-hidden]:
+              - generic: Reason
+        - generic [ref=f33e405]:
+          - generic: Description
+          - generic [ref=f33e406]:
+            - textbox "Description" [ref=f33e448]:
+              - /placeholder: E.g. Flare natural gas CO₂/CH₄ factors corrected (D-1)
+            - group [aria-hidden]:
+              - generic: Description
+      - generic [ref=f33e408]:
+        - button "Cancel" [ref=f33e449] [cursor=pointer]
+        - button "Create Request" [ref=f33e450] [cursor=pointer]

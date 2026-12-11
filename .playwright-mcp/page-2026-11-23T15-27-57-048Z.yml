@@ -1,0 +1,253 @@
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - banner [ref=f23e4]:
+      - generic [ref=f23e5]:
+        - generic [ref=f23e6]:
+          - button [ref=f23e7] [cursor=pointer]
+          - paragraph [ref=f23e13]:
+            - strong [ref=f23e14]: Sustable
+            - text: Carbon
+        - generic [ref=f23e15]:
+          - button [ref=f23e16] [cursor=pointer]:
+            - paragraph [ref=f23e20]: Sustable Şirketi
+          - separator [ref=f23e21]
+          - button [ref=f23e22] [cursor=pointer]
+          - button [ref=f23e33] [cursor=pointer]
+          - button [ref=f23e41] [cursor=pointer]
+          - button [ref=f23e45] [cursor=pointer]
+    - generic [ref=f23e47]:
+      - generic [ref=f23e49]:
+        - button [ref=f23e50] [cursor=pointer]
+        - region [ref=f23e58]:
+          - generic [ref=f23e60]:
+            - list [ref=f23e61]:
+              - listitem [ref=f23e62] [cursor=pointer]: General
+              - generic [ref=f23e65]:
+                - link [ref=f23e66] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/home
+                  - button [ref=f23e67]:
+                    - generic [ref=f23e71]: Home
+                - link [ref=f23e73] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/analytics
+                  - button [ref=f23e74]:
+                    - generic [ref=f23e78]: Analytics
+            - list [ref=f23e80]:
+              - listitem [ref=f23e81] [cursor=pointer]: Carbon Footprint
+              - generic [ref=f23e84]:
+                - link [ref=f23e85] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                  - button [ref=f23e86]:
+                    - generic [ref=f23e90]: Calculate
+                - link [ref=f23e92] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                  - button [ref=f23e93]:
+                    - generic [ref=f23e97]: Results
+                - link [ref=f23e99] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-source
+                  - button [ref=f23e100]:
+                    - generic [ref=f23e104]: GHG Sources
+                - button [ref=f23e106] [cursor=pointer]:
+                  - generic [ref=f23e110]: Admin Operations
+                - link [ref=f23e114] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                  - button [ref=f23e115]:
+                    - generic [ref=f23e119]: My Pending Approvals
+            - list [ref=f23e121]:
+              - listitem [ref=f23e122] [cursor=pointer]: Water Footprint
+              - generic [ref=f23e125]:
+                - link [ref=f23e126] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                  - button [ref=f23e127]:
+                    - generic [ref=f23e131]: Calculate
+                - link [ref=f23e133] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                  - button [ref=f23e134]:
+                    - generic [ref=f23e138]: Results
+                - link [ref=f23e140] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                  - button [ref=f23e141]:
+                    - generic [ref=f23e145]: Water Footprint Definition
+                - link [ref=f23e147] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                  - button [ref=f23e148]:
+                    - generic [ref=f23e152]: Intensity Tracking
+            - list [ref=f23e154]:
+              - listitem [ref=f23e155] [cursor=pointer]: Reporting
+              - generic [ref=f23e158]:
+                - link [ref=f23e159] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/iso-report
+                  - button [ref=f23e160]:
+                    - generic [ref=f23e165]: ISO 14064-1
+                - link [ref=f23e167] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-report
+                  - button [ref=f23e168]:
+                    - generic [ref=f23e171]: GHG Protocol
+                - link [ref=f23e173] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/cdp-report
+                  - button [ref=f23e174]:
+                    - generic [ref=f23e188]: CDP
+                - link [ref=f23e190] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                  - button [ref=f23e191]:
+                    - generic [ref=f23e196]: ISO 14046
+            - list [ref=f23e198]:
+              - listitem [ref=f23e199] [cursor=pointer]: Decarbonization
+              - generic [ref=f23e202]:
+                - link [ref=f23e203] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/decarbonization
+                  - button [ref=f23e204]:
+                    - generic [ref=f23e208]: Reduction
+                - link [ref=f23e210] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/simulation
+                  - button [ref=f23e211]:
+                    - generic [ref=f23e215]: Simulation
+            - list [ref=f23e217]:
+              - listitem [ref=f23e218] [cursor=pointer]: Offsetting
+              - link [ref=f23e222] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/com/138/cfi
+                - button [ref=f23e223]:
+                  - generic [ref=f23e227]: Carbon Financial Instruments
+            - list [ref=f23e229]:
+              - listitem [ref=f23e230] [cursor=pointer]: Inventory
+              - button [ref=f23e234] [cursor=pointer]:
+                - generic [ref=f23e238]: Inventory Management
+      - main [ref=f23e243]:
+        - generic [ref=f23e244]:
+          - generic [ref=f23e247]:
+            - heading [level=4] [ref=f23e248]: Calculate
+            - navigation [ref=f23e249]:
+              - list [ref=f23e250]:
+                - listitem [ref=f23e251]:
+                  - link [ref=f23e252] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                    - text: Home
+                - listitem [aria-hidden] [ref=f23e253]
+                - listitem [ref=f23e255]:
+                  - generic: Calculate
+          - generic [ref=f23e256]:
+            - generic [ref=f23e258]:
+              - generic [ref=f23e259]: Select Year
+              - generic [ref=f23e260]:
+                - combobox [ref=f23e261] [cursor=pointer]: "2025"
+                - textbox [aria-hidden]: "2025"
+                - group [aria-hidden]:
+                  - generic: Select Year
+            - generic [ref=f23e265]:
+              - combobox [ref=f23e266]: 0001 - Bursa Şube
+              - button [ref=f23e268] [cursor=pointer]
+              - group [aria-hidden]
+          - separator [ref=f23e271]
+          - generic [ref=f23e274]:
+            - table [ref=f23e275]:
+              - rowgroup [ref=f23e276]:
+                - row [ref=f23e277]:
+                  - columnheader [ref=f23e278]:
+                    - button [ref=f23e279] [cursor=pointer]: GHG Source Name
+                  - columnheader [ref=f23e280]:
+                    - button [ref=f23e281] [cursor=pointer]: Scope
+                  - columnheader [ref=f23e282]:
+                    - button [ref=f23e283] [cursor=pointer]: Category
+                  - columnheader [ref=f23e284]:
+                    - button [ref=f23e285] [cursor=pointer]: Status
+                  - columnheader [ref=f23e286]
+              - rowgroup [ref=f23e287]:
+                - row [ref=f23e288]:
+                  - cell [ref=f23e289]:
+                    - link [ref=f23e290] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/list?source=2989&facility=2218&year=2025&page=1
+                      - text: QA-IS-202611231305 flare uretim
+                  - cell [ref=f23e291]: Scope 1
+                  - cell [ref=f23e292]: 1.1 - Stationary Combustion
+                  - cell [ref=f23e293]
+                  - cell [ref=f23e307]:
+                    - generic [ref=f23e308]:
+                      - button [ref=f23e309] [cursor=pointer]: Add Data
+                      - button [ref=f23e310] [cursor=pointer]
+                - row [ref=f23e315]:
+                  - cell [ref=f23e316]:
+                    - link [ref=f23e317] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/list?source=2990&facility=2218&year=2025&page=1
+                      - text: QA-IS-202611231305 flare hacim
+                  - cell [ref=f23e318]: Scope 1
+                  - cell [ref=f23e319]: 1.1 - Stationary Combustion
+                  - cell [ref=f23e320]
+                  - cell [ref=f23e334]:
+                    - generic [ref=f23e335]:
+                      - button [ref=f23e336] [cursor=pointer]: Add Data
+                      - button [ref=f23e337] [cursor=pointer]
+                - row [ref=f23e342]:
+                  - cell [ref=f23e343]:
+                    - link [ref=f23e344] [cursor=pointer]:
+                      - /url: http://localhost:4201/carbon/com/138/calculate/list?source=2992&facility=2218&year=2025&page=1
+                      - text: QA-IS-202611231305 flare dogalgaz uretim
+                  - cell [ref=f23e345]: Scope 1
+                  - cell [ref=f23e346]: 1.1 - Stationary Combustion
+                  - cell [ref=f23e347]
+                  - cell [ref=f23e361]:
+                    - generic [ref=f23e362]:
+                      - button [ref=f23e363] [cursor=pointer]: Add Data
+                      - button [ref=f23e364] [cursor=pointer]
+            - generic [ref=f23e369]:
+              - generic [ref=f23e371]:
+                - paragraph [ref=f23e372]: "Rows per page:"
+                - generic [ref=f23e373]:
+                  - combobox [ref=f23e374] [cursor=pointer]: "10"
+                  - textbox [aria-hidden]: "10"
+                - paragraph [ref=f23e375]: 1–3 of 3
+                - generic [ref=f23e376]:
+                  - button [disabled]
+                  - button [disabled]
+              - generic [ref=f23e377] [cursor=pointer]:
+                - checkbox [checked] [ref=f23e380]
+                - generic [ref=f23e383]: Dense
+  - generic [ref=f23e388] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f23e389]
+    - generic [ref=f23e393]:
+      - button "Open issues overlay" [ref=f23e394]:
+        - generic [ref=f23e395]:
+          - generic [aria-hidden] [ref=f23e396]: "7"
+          - generic [ref=f23e397]: "8"
+        - generic [ref=f23e398]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f23e399]: s
+      - button "Collapse issues badge" [ref=f23e400]
+  - alert [ref=f23e403]
+  - dialog [ref=f23e406]:
+    - generic [ref=f23e407]:
+      - generic [ref=f23e408]:
+        - heading "Calculate Activity Data" [level=6] [ref=f23e409]
+        - button [ref=f23e411] [cursor=pointer]
+      - generic [ref=f23e417] [cursor=pointer]
+      - generic [ref=f23e420]:
+        - region "scrollable content" [ref=f23e426]:
+          - generic [ref=f23e428]:
+            - generic [ref=f23e430]:
+              - alert [ref=f23e431]:
+                - generic [ref=f23e435]: Gas sent to flare must not also be counted in 1.1 natural gas consumption sources; otherwise the same gas is reported twice.
+              - alert [ref=f23e436]:
+                - generic [ref=f23e440]: This method estimates flaring emissions from production volume (IPCC Tier 1). If the flared gas volume is known, use "Flare — Flared gas volume basis".
+            - generic [ref=f23e441]:
+              - generic [ref=f23e442]:
+                - generic [ref=f23e443]:
+                  - generic [ref=f23e444]: Consumption Data
+                  - button "Select Period" [ref=f23e447] [cursor=pointer]
+                - grid [ref=f23e453]:
+                  - row [ref=f23e454]:
+                    - columnheader "Period" [ref=f23e455]
+                    - columnheader "Natural gas production (m³)" [ref=f23e459]
+                    - columnheader [ref=f23e463]
+                  - rowgroup [ref=f23e465]:
+                    - row [ref=f23e507]:
+                      - gridcell "2025" [ref=f23e467]
+                      - gridcell "1,000,000.00" [active] [ref=f23e508]
+                      - gridcell [ref=f23e469]
+              - generic [ref=f23e472]:
+                - generic: Description
+                - generic [ref=f23e473]:
+                  - textbox "Description" [ref=f23e474]
+                  - group [aria-hidden]:
+                    - generic: Description
+              - generic [ref=f23e475]:
+                - heading "Historical Records (Reference)" [level=6] [ref=f23e484]
+                - paragraph [ref=f23e504]: No historical records found for this source.
+        - button "Calculate" [ref=f23e491] [cursor=pointer]

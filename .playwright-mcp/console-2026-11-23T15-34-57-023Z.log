@@ -1,0 +1,57 @@
+[     156ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[     217ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[     345ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     887ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1118ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1127ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1205ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1206ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1206ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1206ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1206ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1206ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1277ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1293ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    2434ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    2498ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation/categories @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    7264ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/cyan-blur.png:1
+[    7277ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/red-blur.png:1
+[   12081ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/cyan-blur.png:1
+[   12096ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4201/assets/red-blur.png:1
+[   31281ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   36394ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   36435ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ http://localhost:8080/api/v1/emission-recalculation:1
+[   36436ms] [ERROR] IntlError: MISSING_MESSAGE: Could not resolve `The selected period (2025) is locked for data entry. No modifications are allowed.` in messages for locale `en`.
+    at getFallbackFromErrorAndNotify (http://localhost:4201/carbon/_next/static/chunks/node_modules_4807280b._.js:27318:23)
+    at translateFn.translateBaseFn [as rich] (http://localhost:4201/carbon/_next/static/chunks/node_modules_4807280b._.js:27340:20)
+    at t (http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_libs_90f2d047._.js:3469:30)
+    at errorMutationMiddleware.useMutationNext.shownMessages (http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:699:97)
+    at Array.map (<anonymous>)
+    at Object.onError (http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:698:28)
+    at _class.execute (http://localhost:4201/carbon/_next/static/chunks/node_modules_%40tanstack_query-core_build_modern_b32ff441._.js:1414:168)
+    at async http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_a486d30e._.js:658:13
+    at async http://localhost:4201/carbon/_next/static/chunks/node_modules_4807280b._.js:23364:21 @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2434
+[   36586ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[   36613ms] [LOG] [Fast Refresh] done in 127ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[   57451ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   57492ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   57539ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[   57630ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[   57663ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[   57663ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771

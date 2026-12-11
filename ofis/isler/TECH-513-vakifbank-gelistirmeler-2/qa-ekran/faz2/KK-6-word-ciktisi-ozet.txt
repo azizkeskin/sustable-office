@@ -1,0 +1,13 @@
+KK-6 / G-13 — EFR Word çıktısı (GET /api/v1/esg/efr/ai/download?companyId=138&period=2027, 200, 96.255 bayt)
+Yöntem: docx tarayıcıda (kullanıcı oturumu) indirildi, zip içinden word/document.xml açıldı (dosyaya yazılmadı).
+
+"Giriş > Deneme" bölümü (paydaştan aktarılıp şirket kartında bir kelime düzenlenip kaydedildikten sonra):
+  Paragraflar: "QA eski Quill metni: ERTA kapsamında italik ve altı çizili ifade." (kalın koşu <w:b>)
+               "Ortalanmış paragraf" (<w:jc w:val="center"/>)
+               "Birinci madde", "İkinci madde" (<w:numPr> numaralı liste), "Madde işareti"
+               "üstü çizili son satır. Sirket duzenlemesi."
+  Tablo (<w:tbl>, 3x3):
+      Kapsam   | Değer | Birim
+      Kapsam 1 | 1250  | ton CO2e
+      Kapsam 2 | 830   | ton CO2e
+Sonuç: aktarılan tablo Word'de gerçek Word tablosu; biçimler (kalın, ortalama, liste) korunuyor.

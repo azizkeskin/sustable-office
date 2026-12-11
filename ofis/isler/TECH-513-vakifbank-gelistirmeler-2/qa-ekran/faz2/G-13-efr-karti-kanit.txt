@@ -1,0 +1,25 @@
+G-13 — Şirket EFR kartı (ESG, şirket 138, dönem 2027, bölüm "Giriş > Deneme", griCode 856)
+
+1) Sustable AI (sahte LLM, 3 paragraflı düz metin, paragraflar boş satırla ayrık)
+   - Akış sırasında "Preparing the text… This may take a few minutes." göründü, editör contenteditable=false (P-7).
+   - Akış bitince editör: <p>ERTA kapsamında …</p><p>İkinci paragraf: …</p><p>Üçüncü paragraf … (QA Faz 2).</p>
+     (kart kırmızı çerçeveli/kirli; .ProseMirror p margin 10px)
+   - Kaydet → POST /esg/efr/content/save 200; category-answers yanıtında aynı üç <p>.
+   - Word (GET /esg/efr/ai/download): üç ayrı <w:p> paragraf, aralarında <w:br/> yok (P-1 giderildi).
+
+2) Metni tamamen silip kaydet (P-2)
+   - Editör <p><br class="ProseMirror-trailingBreak"></p>; Kaydet → 200 {"success":true}, ERR106 yok.
+   - Saklanan cevap "<p></p>", kart kirli değil.
+
+3) Görselli/renkli/başlıklı/girintili eski (Quill biçimli) içerik — QA'nın kaydettiği yerel test içeriği:
+   <h2>QA Başlık</h2><p class="ql-align-center"><span style="color: rgb(230,0,0)">Kırmızı yazı</span> ve
+   <span style="background-color: rgb(255,255,0)">sarı arka plan</span></p><p class="ql-indent-1">Girintili paragraf</p>
+   <p><img src="data:image/png;base64,…(1x1 png)"></p><p>Son satır QA.</p>
+   - Açılışta: başlık, ortalama, kırmızı yazı, sarı arka plan, girinti ve görsel görünür; kart kirli değil.
+   - Bir kelime ekleyip kaydet → saklanan HTML: <h2>, style="text-align: center;", color, background-color,
+     class="ql-indent-1", <img class="editor-image" src="data:image/png;base64,…">, "Son satır QA. Duzenlendi."
+   - Word: başlık (büyük punto w:sz=28), <w:jc center>, <w:color E60000>, <w:shd fill FFFF00>, <w:ind left=720>,
+     görsel <w:drawing> "Girintili paragraf" ile "Son satır" arasında.
+
+4) Paydaştan aktarılan tablolu bölüm (KK-6): kart açılışta kirli değil; bir kelime eklenip kaydedildi; tablo hem
+   kayıtta hem yenilemeden sonra hem Word'de (<w:tbl> 3x3) duruyor (bkz. KK-6-word-ciktisi-ozet.txt).

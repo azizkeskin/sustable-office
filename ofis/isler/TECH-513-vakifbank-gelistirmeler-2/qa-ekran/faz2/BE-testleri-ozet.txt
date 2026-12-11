@@ -1,0 +1,42 @@
+KK-14 — e-posta dalı (tech-513-mail) mvn -o test özet satırları
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 72.65 s -- in TSRS paydaş — hesapsız yetkilinin token linki (KK-14)
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.728 s -- in ESG paydaş — hesapsız yetkilinin token linki (KK-14)
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.348 s -- in EsgAuthorisedPersonAccess
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.200 s -- in EsgInternalShareHolderUserService
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in ShareHolderAuthorisedPersonMailService
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.336 s -- in dış paydaş eski şablon ve konuyu korur
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 s -- in iç paydaş hatırlatması
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.069 s -- in yüksek öncelik (KK-11)
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.135 s -- in iletişim listesi (KK-12)
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in yetkili kişi (birim müdürü)
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in iç paydaş daveti
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.708 s -- in SendEmailService paydaş mailleri
+Tests run: 71, Failures: 0, Errors: 0, Skipped: 0
+BUILD SUCCESS
+
+Genel dal (tech-513) G-7/G-11 hedefli tur
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.867 s -- in TSRS paydaş raporu — rapor bölümleri
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.245 s -- in /company-info: kalan süre
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in Şirket portalı (giriş yapmış paydaş): gönderim kuralı
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.419 s -- in Token portalı: gönderim kuralı
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.350 s -- in Tamamlanma yüzdesi ve durum: soru, bölüm ve tablo birlikte sayılır
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.167 s -- in TSRS paydaş raporu — gönderim kuralı ve kalan süre
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.352 s -- in Tablo aktarma
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.792 s -- in Aktarma durumu (transferState)
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.202 s -- in Rapor bazında seçim
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 s -- in Salt okunur görünüm
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 s -- in Bölüm aktarma
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.670 s -- in ESG paydaş raporu — şirket tarafı görünüm, aktarma ve rapor bazında seçim
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.133 s -- in Bağlamada kopya
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.488 s -- in Token portalı
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in Şirket portalı (giriş yapmış paydaş)
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.761 s -- in ESG paydaş raporu — rapor bölümleri
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.459 s -- in Token portalı: gönderim kuralı
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in Şirket portalı (giriş yapmış paydaş): gönderim kuralı
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.197 s -- in /company-info: kalan süre
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.389 s -- in Tamamlanma yüzdesi ve durum: soru, bölüm ve tablo birlikte sayılır
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.176 s -- in ESG paydaş raporu — gönderim kuralı ve kalan süre
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.023 s -- in ESG paydaş raporu — gönderim kopyası
+Tests run: 50, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.418 s -- in io.sustable.api.service.shareholder.section.ShareHolderSectionHtmlTest
+Tests run: 259, Failures: 0, Errors: 0, Skipped: 0
+BUILD SUCCESS

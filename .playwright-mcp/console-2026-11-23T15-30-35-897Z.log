@@ -1,0 +1,31 @@
+[     122ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5957
+[     183ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js:5817
+[     328ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4201/carbon/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js:14538
+[     814ms] [LOG] 🔑 Request interceptor - Adding token to: /auth/me @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1050ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1059ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1149ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[    1150ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1150ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1150ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1150ms] [LOG] 🔑 Request interceptor - Adding token to: /user/profile-photo/get @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1150ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[    1223ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[   11189ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   21205ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   31188ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   31215ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   31221ms] [LOG] 🔑 Request interceptor - Adding token to: /emission-recalculation @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   31272ms] [WARNING] MUI: You have provided an out-of-range value `20` for the select component.
+Consider providing a value that matches one of the available options or ''.
+The available values are `5`, `10`, `25`. @ http://localhost:4201/carbon/_next/static/chunks/node_modules_%40mui_material_48ebe53b._.js:18709
+[   61210ms] [LOG] 🔑 Request interceptor - Adding token to: /notifications/unread-count @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771
+[   61228ms] [LOG] 🔑 Request interceptor - Adding token to: /log/list @ http://localhost:4201/carbon/_next/static/chunks/_claude_worktrees_is-202611231305_platform_core_src_ad26cb2f._.js:14771

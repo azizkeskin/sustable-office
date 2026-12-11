@@ -1,0 +1,853 @@
+diff --git a/docs/EMISSION_INPUT_GUIDE_API.md b/docs/EMISSION_INPUT_GUIDE_API.md
+index 554c4abd..209d166c 100644
+--- a/docs/EMISSION_INPUT_GUIDE_API.md
++++ b/docs/EMISSION_INPUT_GUIDE_API.md
+@@ -179,8 +179,9 @@ Bu kural tüm birimler için geçerlidir; önceden 4 alanlı birimlerde "Açıkl
+ | `activityAmountDeviation` | `number \| null` | Sapma referansı (normalize) — [GHG_SOURCE_DEVIATION_THRESHOLD_API.md](GHG_SOURCE_DEVIATION_THRESHOLD_API.md) §5 |
+ | `activityAmountDeviationPercent` | `number \| null` | Faaliyet miktarı sapma yüzdesi |
+ 
+-Çarpım formüllü çok alanlı birimlerde `arg0…arg3Deviation(Percent)` null döner; `hasDeviation`
+-`activityAmountDeviationPercent`'ten belirlenir.
++Çarpım formüllü çok alanlı birimlerde `arg0…arg3Deviation(Percent)` null, `arg0HasDeviation…arg3HasDeviation`
++false döner; `hasDeviation` `activityAmountDeviationPercent`'ten belirlenir. Diğer birimlerde alan bazlı eşik
++kararı `argNHasDeviation`'dadır (2026-12-04) — [GHG_SOURCE_DEVIATION_THRESHOLD_API.md](GHG_SOURCE_DEVIATION_THRESHOLD_API.md) §5.
+ 
+ ### 5. `calculate/save` isteği — `rowCount`
+ 
+diff --git a/docs/GHG_SOURCE_DEVIATION_THRESHOLD_API.md b/docs/GHG_SOURCE_DEVIATION_THRESHOLD_API.md
+index 681d253d..65e6cfdd 100644
+--- a/docs/GHG_SOURCE_DEVIATION_THRESHOLD_API.md
++++ b/docs/GHG_SOURCE_DEVIATION_THRESHOLD_API.md
+@@ -114,6 +114,10 @@ Mevcut kaynağın yalnızca sapma eşik değerini değiştirir. Diğer alanları
+         "arg1": null,
+         "arg1Deviation": null,
+         "arg1DeviationPercent": null,
++        "arg0HasDeviation": true,
++        "arg1HasDeviation": false,
++        "arg2HasDeviation": false,
++        "arg3HasDeviation": false,
+         "hasDeviation": true
+       }
+     ],
+@@ -134,6 +138,10 @@ Mevcut kaynağın yalnızca sapma eşik değerini değiştirir. Diğer alanları
+         "arg0": 1500.0,
+         "arg0Deviation": null,
+         "arg0DeviationPercent": null,
++        "arg0HasDeviation": false,
++        "arg1HasDeviation": false,
++        "arg2HasDeviation": false,
++        "arg3HasDeviation": false,
+         "hasDeviation": false
+       }
+     ]
+@@ -148,11 +156,18 @@ Mevcut kaynağın yalnızca sapma eşik değerini değiştirir. Diğer alanları
+ | Alan | Tip | Açıklama |
+ |------|-----|----------|
+ | `arg0Deviation` | `number \| null` | Kıyaslama yapılan referans değer (normalize edilmiş önceki kayıt). |
+-| `arg0DeviationPercent` | `number \| null` | Sapma yüzdesi. Pozitif → girilen değer referansın üstünde; negatif → altında. |
+-| `hasDeviation` | `boolean` | Herhangi bir arg'da `\|sapma\|` ≥ `deviationThreshold` ise `true`. |
++| `arg0DeviationPercent` | `number \| null` | Sapma yüzdesi. Pozitif → girilen değer referansın üstünde; negatif → altında. Eşik aşılmasa da (ör. `0.00`) dolu döner. |
++| `arg0HasDeviation` | `boolean` | Alan bazlı eşik kararı: `\|arg0DeviationPercent\|` ≥ `deviationThreshold` ise `true`. Yüzde `null`, eşik tanımsız (null/0), önceki kayıt yok ya da birim çarpım formüllüyse `false`. Her zaman dolu döner. |
++| `hasDeviation` | `boolean` | Alan bayraklarından (`arg0HasDeviation…arg3HasDeviation`) herhangi biri `true` ise `true`. |
+ 
+ > `arg1`, `arg2`, `arg3` için aynı yapı geçerlidir.
+ 
++**Alan bayrakları (2026-12-04, IS-202612041521):** `arg0HasDeviation…arg3HasDeviation` eklendi. Alan çipinin uyarı
++rengi yüzdenin varlığına (`argNDeviationPercent != null`) değil bu bayrağa bağlanmalıdır; yüzde eşik aşılmasa da
++dolu döner (ör. değer değişmediyse `0.00`). Örnek, eşik %20: önceki ay 100, bu ay 100 → `arg0DeviationPercent: 0.00`,
++`arg0HasDeviation: false`; bu ay 130 → `30.00`, `true`. İki alanlı birimde arg0 %0 ve arg1 %50 ise yalnız
++`arg1HasDeviation: true`, satır `hasDeviation: true`.
++
+ ### Çarpım formüllü çok alanlı birimler (2026-12-03, IS-202612032133)
+ 
+ Birimde en az iki giriş alanı varsa ve hesap alanların çarpımıyla yapılıyorsa (ör. "ton x km (ton ve km ayrı)",
+@@ -166,7 +181,8 @@ arıtma dahil) ve Tanap doğal gaz; bunlarda yukarıdaki alan bazlı sapma aynen
+ | `activityAmountDeviationPercent` | `number \| null` | Faaliyet miktarı sapma yüzdesi. |
+ | `hasDeviation` | `boolean` | `\|activityAmountDeviationPercent\|` ≥ `deviationThreshold` ise `true`. |
+ 
+-Bu birimlerde `arg0…arg3Deviation` ve `arg0…arg3DeviationPercent` **null** döner. Örnek: önceki ay 10 t × 100 km, bu ay
++Bu birimlerde `arg0…arg3Deviation` ve `arg0…arg3DeviationPercent` **null**, `arg0HasDeviation…arg3HasDeviation`
++**false** döner. Örnek: önceki ay 10 t × 100 km, bu ay
+ 20 t × 50 km → ikisi de 1.000 ton-km, sapma %0. `activityAmount` / `activityUnit` alanları için
+ [EMISSION_INPUT_GUIDE_API.md](EMISSION_INPUT_GUIDE_API.md) §4.
+ 
+@@ -182,6 +198,7 @@ Bu birimlerde `arg0…arg3Deviation` ve `arg0…arg3DeviationPercent` **null** d
+ 
+ ### Hesaplama Sonucunda
+ - `hasDeviation = true` ise ilgili giriş satırını **sarı/turuncu** ile vurgula.
++- Alan çipini yalnız `argXHasDeviation = true` ise uyarı renginde göster (yüzdenin dolu olması yetmez).
+ - `argXDeviationPercent` değerini küçük badge veya tooltip olarak göster.
+   - Örn: `+25.00%` (kırmızı — yukarı sapma), `-12.30%` (turuncu — aşağı sapma).
+ - `argXDeviation` alanı referans (geçmiş) değeridir; bunu *"Önceki Dönem: 1.200"* gibi gösterebilirsin.
+@@ -201,10 +218,12 @@ Kullanıcı GHG Kaynağı Tanımlar
+ Kullanıcı Emisyon Hesabı Yapar (calculate/calculate-save)
+     └── API önceki dönemi bulur (findPreviousEmissionArguments)
+     └── deviationThreshold > 0 ise sapma hesaplar
+-    └── |sapma| >= threshold ise hasDeviation = true
++    └── alan için |sapma| >= threshold ise argXHasDeviation = true
++    └── herhangi bir argXHasDeviation true ise hasDeviation = true
+ 
+ UI Sonucu Gösterir
+-    └── hasDeviation = true → uyarı vurgular
++    └── hasDeviation = true → satırı vurgular
++    └── argXHasDeviation = true → alan çipini uyarı renginde gösterir
+     └── argXDeviationPercent → yüzde gösterir
+     └── argXDeviation → referans değer gösterir
+ ```
+diff --git a/docs/README.md b/docs/README.md
+index 6afcf6a0..9666a9a6 100644
+--- a/docs/README.md
++++ b/docs/README.md
+@@ -50,7 +50,7 @@ Mimari haritalar (veri modeli, güvenlik, hesaplama, raporlama, migration, enteg
+ - [EMISSION_RECALCULATION_API.md](EMISSION_RECALCULATION_API.md) — Faktör/GWP güncellemesi sonrası emisyonların arka planda yeniden hesaplanması: talep, iptal, fark raporu (`/api/v1/emission-recalculation`). API referansı.
+ - [EMISSION_INPUT_GUIDE_API.md](EMISSION_INPUT_GUIDE_API.md) — Ayrık girişli faktörler (3.1/3.2 "ton x km (ton ve km ayrı)", 3.3 "Otobüs (Servis)"): step4 yanıtında `inputKind`/`methodNote`/`argNHelp`, Excel şablonu düzeni ve iki okuma yolunun ortak satır kuralları (tam boş satır atlanır, eksik alan `ERR577`, çarpım toplamı ve `rowCount`), hesap yanıtında `activityAmount`/`activityUnit` ve faaliyet miktarı sapması, onay listesinde `argument` kodu (`/emission/data/step4`, `/emission-calculator`, `/emission-ghg-source/template`). API referansı.
+ - [PENDING_EMISSION_APPROVAL_API.md](PENDING_EMISSION_APPROVAL_API.md) — Onay bekleyen emisyonları listeleme/onaylama/reddetme; `arguments[].argument` kodu ve `rowCount` (`/api/v1/pending-emission`). API referansı.
+-- [GHG_SOURCE_DEVIATION_THRESHOLD_API.md](GHG_SOURCE_DEVIATION_THRESHOLD_API.md) — GHG kaynak sapma eşiği (`/emission-ghg-source`, emission-calculator). Adı API, içeriği UI copilot promptu.
++- [GHG_SOURCE_DEVIATION_THRESHOLD_API.md](GHG_SOURCE_DEVIATION_THRESHOLD_API.md) — GHG kaynak sapma eşiği (`/emission-ghg-source`, emission-calculator): hesap yanıtında alan bazlı `argNDeviationPercent` ve eşik bayrağı `argNHasDeviation`, satır `hasDeviation`. Adı API, içeriği UI copilot promptu.
+ - [ARGUMENT_HISTORY_UI_PROMPT.md](ARGUMENT_HISTORY_UI_PROMPT.md) — Son 3 emisyon kaydının arg0–arg3 değerleri (`GET /emission-calculator/argument-history`). UI promptu.
+ 
+ ## Atık / EMS
+diff --git a/src/main/java/io/sustable/api/controller/emission/EmissionCalculatorController.java b/src/main/java/io/sustable/api/controller/emission/EmissionCalculatorController.java
+index 9a4c7a83..19e33175 100644
+--- a/src/main/java/io/sustable/api/controller/emission/EmissionCalculatorController.java
++++ b/src/main/java/io/sustable/api/controller/emission/EmissionCalculatorController.java
+@@ -134,9 +134,18 @@ public class EmissionCalculatorController {
+    * <ul>
+    *   <li>Tüm satırlar aynı yıla ait olmalıdır.
+    *   <li>Yıllık ve aylık veri aynı dosyada bulunamaz.
+-   *   <li>Yıllık veri ise dosyada yalnızca 1 kayıt olabilir.
++   *   <li>Aynı dönemin satırları (yıllık dönem dahil) {@code /ghg-source/import} ile aynı kuralla
++   *       birleştirilir; yıllık dönemde birden fazla satır reddedilmez.
+    * </ul>
+    *
++   * <p><b>Rol kuralı (kasıtlı, IS-202612041521 KK-7):</b> uç yalnız veri girişçisi rollerine
++   * açıktır. Bu, veri girişçisinin iki aşamalı akışıdır: önce bu uçla önizleme (kayıt yok), sonra
++   * {@code /calculate/save} ile kayıt; onay açıksa kayıt onay kuyruğuna düşer. Yönetici ve şirket
++   * kullanıcısı rolleri önizlemesiz doğrudan kayıt yapan {@code /ghg-source/import} ucunu kullanır;
++   * frontend de aynı ayrımı yapar. Rolü genişletmek ürün kararıdır (2026-12-04'te "olduğu gibi
++   * kalsın" kararı alındı); genişletilecekse frontend'in yöneticiyi de önizleme diyaloğuna
++   * yönlendirmesi gerekir.
++   *
+    * @param file Emisyon veri girişi Excel dosyası
+    * @param companyId Şirket ID (zorunlu)
+    * @param facilityId Tesis ID (zorunlu)
+diff --git a/src/main/java/io/sustable/api/dto/emission/EmissionCalculateDetailDto.java b/src/main/java/io/sustable/api/dto/emission/EmissionCalculateDetailDto.java
+index 6b7c4a6f..05fb812a 100644
+--- a/src/main/java/io/sustable/api/dto/emission/EmissionCalculateDetailDto.java
++++ b/src/main/java/io/sustable/api/dto/emission/EmissionCalculateDetailDto.java
+@@ -79,8 +79,25 @@ public class EmissionCalculateDetailDto {
+   private BigDecimal arg3Deviation;
+ 
+   /**
+-   * Herhangi bir arg değerinde tarihsel ortalamaya göre %20 ve üzeri sapma olup olmadığını
+-   * belirtir. false → sapma yok veya hesaplanamadı.
++   * Alan bazlı eşik kararı: {@code |arg0DeviationPercent| ≥ deviationThreshold} ise {@code true}.
++   * Yüzde null, kaynakta eşik tanımsız (null/0) ya da birim çarpım formüllü çok alanlıysa {@code
++   * false}. Ekrandaki alan çipinin uyarı rengi bu bayrağa bağlıdır.
++   */
++  private boolean arg0HasDeviation;
++
++  /** arg1 için alan bazlı eşik kararı; kural {@link #arg0HasDeviation} ile aynıdır. */
++  private boolean arg1HasDeviation;
++
++  /** arg2 için alan bazlı eşik kararı; kural {@link #arg0HasDeviation} ile aynıdır. */
++  private boolean arg2HasDeviation;
++
++  /** arg3 için alan bazlı eşik kararı; kural {@link #arg0HasDeviation} ile aynıdır. */
++  private boolean arg3HasDeviation;
++
++  /**
++   * Satır bazlı sapma: alan bayraklarından herhangi biri {@code true} ise {@code true}; çarpım
++   * formüllü çok alanlı birimde {@code |activityAmountDeviationPercent| ≥ deviationThreshold}.
++   * false → sapma yok veya hesaplanamadı (eşik tanımsız ya da önceki kayıt yok).
+    */
+   private boolean hasDeviation;
+ }
+diff --git a/src/main/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestrator.java b/src/main/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestrator.java
+index e2f72385..d19d92a5 100644
+--- a/src/main/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestrator.java
++++ b/src/main/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestrator.java
+@@ -573,13 +573,18 @@ public class EmissionCalculateOrchestrator {
+    *
+    * <p>{@code deviationThreshold} null veya 0 ise sapma kontrolü hiç yapılmaz.
+    *
++   * <p>Her alan için {@code argNHasDeviation} yalnız o alanın {@code |sapma| ≥ eşik} olduğunda
++   * {@code true} olur; satır {@code hasDeviation} bunların herhangi biridir. Eşik tanımsızsa,
++   * önceki kayıt yoksa ya da birim çarpım formüllüyse alan bayrakları {@code false} kalır. Birim
++   * testinden doğrudan çağrıldığı için paket görünürlüğündedir.
++   *
+    * @param calculate Hesaplanan emisyon DTO
+    * @param companyId Şirket ID
+    * @param facilityId Tesis ID
+    * @param ghgSourceId Sera Gazı Kaynağı ID
+    * @param deviationThreshold Kaynak özelinde eşik değeri (%); null veya 0 ise kontrol atlanır
+    */
+-  private void enrichWithDeviations(
++  void enrichWithDeviations(
+       CompanyEmissionDto calculate,
+       Long companyId,
+       Long facilityId,
+@@ -662,37 +667,32 @@ public class EmissionCalculateOrchestrator {
+         // ────────────────────────────────────────────────────────────────────
+       }
+ 
+-      boolean hasDeviation = false;
+-
++      // Alan bazlı eşik kararı (ekrandaki alan çipi), satır bayrağı bunların herhangi biri
+       BigDecimal dev0 = calcDeviationPercent(dto.getArg0(), refArg0);
+       dto.setArg0DeviationPercent(dev0);
+       dto.setArg0Deviation(refArg0);
+-      if (dev0 != null && dev0.abs().compareTo(deviationThreshold) >= 0) {
+-        hasDeviation = true;
+-      }
++      dto.setArg0HasDeviation(exceedsThreshold(dev0, deviationThreshold));
+ 
+       BigDecimal dev1 = calcDeviationPercent(dto.getArg1(), refArg1);
+       dto.setArg1DeviationPercent(dev1);
+       dto.setArg1Deviation(refArg1);
+-      if (dev1 != null && dev1.abs().compareTo(deviationThreshold) >= 0) {
+-        hasDeviation = true;
+-      }
++      dto.setArg1HasDeviation(exceedsThreshold(dev1, deviationThreshold));
+ 
+       BigDecimal dev2 = calcDeviationPercent(dto.getArg2(), refArg2);
+       dto.setArg2DeviationPercent(dev2);
+       dto.setArg2Deviation(refArg2);
+-      if (dev2 != null && dev2.abs().compareTo(deviationThreshold) >= 0) {
+-        hasDeviation = true;
+-      }
++      dto.setArg2HasDeviation(exceedsThreshold(dev2, deviationThreshold));
+ 
+       BigDecimal dev3 = calcDeviationPercent(dto.getArg3(), refArg3);
+       dto.setArg3DeviationPercent(dev3);
+       dto.setArg3Deviation(refArg3);
+-      if (dev3 != null && dev3.abs().compareTo(deviationThreshold) >= 0) {
+-        hasDeviation = true;
+-      }
++      dto.setArg3HasDeviation(exceedsThreshold(dev3, deviationThreshold));
+ 
+-      dto.setHasDeviation(hasDeviation);
++      dto.setHasDeviation(
++          dto.isArg0HasDeviation()
++              || dto.isArg1HasDeviation()
++              || dto.isArg2HasDeviation()
++              || dto.isArg3HasDeviation());
+       previousDto = dto; // bir sonraki iterasyon için referansı güncelle
+     }
+   }
+@@ -718,7 +718,8 @@ public class EmissionCalculateOrchestrator {
+   /**
+    * Faaliyet miktarı sapması: ilk dönem DB'deki önceki kaydın alan çarpımıyla, sonraki dönemler
+    * istekteki bir önceki dönemin faaliyet miktarıyla karşılaştırılır; aylık ↔ yıllık ×12/÷12 yalnız
+-   * çarpıma uygulanır. Alan bazlı sapma alanları {@code null} kalır.
++   * çarpıma uygulanır. Alan bazlı sapma alanları {@code null}, alan bayrakları ({@code
++   * argNHasDeviation}) {@code false} kalır.
+    */
+   private void enrichWithActivityAmountDeviations(
+       List<EmissionCalculateDetailDto> emissions,
+@@ -760,11 +761,16 @@ public class EmissionCalculateOrchestrator {
+       BigDecimal deviation = calcDeviationPercent(dto.getActivityAmount(), reference);
+       dto.setActivityAmountDeviationPercent(deviation);
+       dto.setActivityAmountDeviation(reference);
+-      dto.setHasDeviation(deviation != null && deviation.abs().compareTo(deviationThreshold) >= 0);
++      dto.setHasDeviation(exceedsThreshold(deviation, deviationThreshold));
+       previousDto = dto;
+     }
+   }
+ 
++  /** Sapma yüzdesi hesaplanmışsa ve {@code |sapma| ≥ eşik} ise {@code true}. */
++  private static boolean exceedsThreshold(BigDecimal deviation, BigDecimal threshold) {
++    return deviation != null && deviation.abs().compareTo(threshold) >= 0;
++  }
++
+   private static BigDecimal argumentOf(EmissionCalculateDetailDto dto, Argument argument) {
+     return switch (argument) {
+       case ARG_0 -> dto.getArg0();
+diff --git a/src/test/java/io/sustable/api/service/calculator/input/Kategori3GirisExcelIntegrationTest.java b/src/test/java/io/sustable/api/service/calculator/input/Kategori3GirisExcelIntegrationTest.java
+index de4bd273..af42aa21 100644
+--- a/src/test/java/io/sustable/api/service/calculator/input/Kategori3GirisExcelIntegrationTest.java
++++ b/src/test/java/io/sustable/api/service/calculator/input/Kategori3GirisExcelIntegrationTest.java
+@@ -3,6 +3,7 @@ package io.sustable.api.service.calculator.input;
+ import static org.assertj.core.api.Assertions.assertThat;
+ import static org.assertj.core.api.Assertions.assertThatThrownBy;
+ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
++import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+ 
+ import io.sustable.api.authentication.model.enums.RoleType;
+@@ -51,6 +52,7 @@ import org.junit.jupiter.api.DisplayName;
+ import org.junit.jupiter.api.Test;
+ import org.springframework.beans.factory.annotation.Autowired;
+ import org.springframework.data.domain.PageRequest;
++import org.springframework.http.MediaType;
+ import org.springframework.jdbc.core.JdbcTemplate;
+ import org.springframework.mock.web.MockMultipartFile;
+ import org.springframework.security.access.AccessDeniedException;
+@@ -78,6 +80,7 @@ class Kategori3GirisExcelIntegrationTest extends AbstractIntegrationTest {
+   private static final long FLIGHT_FREE_ID = 8_873_013L;
+   private static final long OTHER_COMPANY_ID = 9_000_002L;
+   private static final long OTHER_COMPANY_SOURCE_ID = 8_873_014L;
++  private static final long THRESHOLD_SOURCE_ID = 8_873_015L;
+ 
+   @Autowired private JdbcTemplate jdbc;
+   @Autowired private EntityManager entityManager;
+@@ -532,7 +535,13 @@ class Kategori3GirisExcelIntegrationTest extends AbstractIntegrationTest {
+ 
+     CompanyEmissionRespDto deviating =
+         orchestrator.calculate(request(FREIGHT_SOURCE_ID, consumption("2025-02", "20", "100")));
+-    assertThat(deviating.getEmissionList().get(0).isHasDeviation()).isTrue();
++    EmissionCalculateDetailDto deviatingDetail = deviating.getEmissionList().get(0);
++    assertThat(deviatingDetail.isHasDeviation()).isTrue();
++    // IS-202612041521 KK-5: çarpım formüllü birimde alan bayrakları sapmada da false kalır
++    assertThat(deviatingDetail.isArg0HasDeviation()).isFalse();
++    assertThat(deviatingDetail.isArg1HasDeviation()).isFalse();
++    assertThat(deviatingDetail.isArg2HasDeviation()).isFalse();
++    assertThat(deviatingDetail.isArg3HasDeviation()).isFalse();
+   }
+ 
+   @Test
+@@ -548,6 +557,232 @@ class Kategori3GirisExcelIntegrationTest extends AbstractIntegrationTest {
+     assertThat(detail.isHasDeviation()).isFalse();
+   }
+ 
++  // ── IS-202612041521: alan bazlı sapma bayrakları (KK-1…KK-8) ────────────────
++
++  @Test
++  @DisplayName(
++      "IS-202612041521 KK-1/KK-2/KK-8: eşik %20, önceki 100 → bu ay 100 bayrak false, 130 bayrak true")
++  void fieldFlagFollowsThreshold() {
++    insertThresholdSingleArgumentSource();
++    saveDirect(THRESHOLD_SOURCE_ID, consumption("2025-01", "100"));
++
++    EmissionCalculateDetailDto same =
++        orchestrator
++            .calculate(request(THRESHOLD_SOURCE_ID, consumption("2025-02", "100")))
++            .getEmissionList()
++            .get(0);
++    assertThat(same.getArg0DeviationPercent()).isEqualByComparingTo("0");
++    assertThat(same.isArg0HasDeviation()).isFalse();
++    assertThat(same.isHasDeviation()).isFalse();
++
++    EmissionCalculateDetailDto deviating =
++        orchestrator
++            .calculate(request(THRESHOLD_SOURCE_ID, consumption("2025-02", "130")))
++            .getEmissionList()
++            .get(0);
++    assertThat(deviating.getArg0DeviationPercent()).isEqualByComparingTo("30");
++    assertThat(deviating.isArg0HasDeviation()).isTrue();
++    assertThat(deviating.isArg1HasDeviation()).isFalse();
++    assertThat(deviating.isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName("IS-202612041521 KK-8: eşikli kaynakta önceki kayıt yoksa bayraklar false")
++  void fieldFlagFalseWithoutPreviousRecord() {
++    insertThresholdSingleArgumentSource();
++
++    EmissionCalculateDetailDto detail =
++        orchestrator
++            .calculate(request(THRESHOLD_SOURCE_ID, consumption("2025-02", "130")))
++            .getEmissionList()
++            .get(0);
++
++    assertThat(detail.getArg0DeviationPercent()).isNull();
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isFalse();
++  }
++
++  @Test
++  @DisplayName("IS-202612041521 KK-4: eşik tanımsız kaynakta %100 artışta da bayraklar false")
++  void fieldFlagFalseWithoutThreshold() {
++    insertSingleArgumentSource();
++    saveDirect(FLIGHT_FREE_ID, consumption("2025-01", "100"));
++
++    EmissionCalculateDetailDto detail =
++        orchestrator
++            .calculate(request(FLIGHT_FREE_ID, consumption("2025-02", "200")))
++            .getEmissionList()
++            .get(0);
++
++    assertThat(detail.getArg0DeviationPercent()).isNull();
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isFalse();
++  }
++
++  @Test
++  @DisplayName("IS-202612041521 KK-6: toplu Excel önizlemesinde alan bayrağı hesapla aynı")
++  void bulkPreviewCarriesFieldFlag() throws Exception {
++    insertThresholdSingleArgumentSource();
++    saveDirect(THRESHOLD_SOURCE_ID, consumption("2025-01", "100"));
++    byte[] file;
++    try (Workbook workbook = new org.apache.poi.xssf.usermodel.XSSFWorkbook()) {
++      Sheet sheet = workbook.createSheet("Veri");
++      sheet.createRow(0).createCell(0).setCellValue("başlık");
++      fill(sheet, 1, "2025-02", 100, "değişmedi");
++      fill(sheet, 2, "2025-03", 130, "arttı");
++      file = bytes(workbook);
++    }
++
++    List<EmissionCalculateDetailDto> details =
++        bulkService
++            .calculateFromExcel(
++                COMPANY_ID, FACILITY_ID, THRESHOLD_SOURCE_ID, "2025", multipart(file))
++            .getEmissionList();
++
++    assertThat(details)
++        .extracting(EmissionCalculateDetailDto::getPeriod)
++        .containsExactly("2025-02", "2025-03");
++    assertThat(details.get(0).isArg0HasDeviation()).isFalse();
++    assertThat(details.get(0).isHasDeviation()).isFalse();
++    assertThat(details.get(1).getArg0DeviationPercent()).isEqualByComparingTo("30");
++    assertThat(details.get(1).isArg0HasDeviation()).isTrue();
++    assertThat(details.get(1).isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName(
++      "IS-202612041521 sözleşme: POST /calculate yanıtında arg0HasDeviation…arg3HasDeviation boolean")
++  void calculateJsonCarriesFieldFlags() throws Exception {
++    insertThresholdSingleArgumentSource();
++    saveDirect(THRESHOLD_SOURCE_ID, consumption("2025-01", "100"));
++
++    String body =
++        mockMvc
++            .perform(
++                post("/v1/emission-calculator/calculate")
++                    .contentType(MediaType.APPLICATION_JSON)
++                    .content(json(request(THRESHOLD_SOURCE_ID, consumption("2025-02", "130")))))
++            .andExpect(status().isOk())
++            .andReturn()
++            .getResponse()
++            .getContentAsString();
++    JsonNode detail = objectMapper.readTree(body).at("/body/content/emissionList/0");
++
++    assertThat(detail.get("arg0HasDeviation").isBoolean()).isTrue();
++    assertThat(detail.get("arg0HasDeviation").asBoolean()).isTrue();
++    for (String field : List.of("arg1HasDeviation", "arg2HasDeviation", "arg3HasDeviation")) {
++      assertThat(detail.get(field).isBoolean()).as(field).isTrue();
++      assertThat(detail.get(field).asBoolean()).as(field).isFalse();
++    }
++    assertThat(detail.get("hasDeviation").asBoolean()).isTrue();
++  }
++
++  // ── IS-202612041521 KK-7: bulk-excel rol kuralı değişmez ────────────────────
++
++  @Test
++  @DisplayName("IS-202612041521 KK-7: şirket yöneticisi bulk-excel'de 403 alır")
++  void bulkExcelForbiddenForCompanyAdmin() throws Exception {
++    bulkExcel().andExpect(status().isForbidden());
++  }
++
++  @Test
++  @WithSustableUser(
++      role = RoleType.ROLE_ADMIN,
++      userType = UserType.ORGANIZATION,
++      organizationId = ORGANIZATION_ID,
++      companyIds = {COMPANY_ID})
++  @DisplayName("IS-202612041521 KK-7: organizasyon yöneticisi bulk-excel'de 403 alır")
++  void bulkExcelForbiddenForOrganizationAdmin() throws Exception {
++    bulkExcel().andExpect(status().isForbidden());
++  }
++
++  @Test
++  @WithSustableUser(
++      role = RoleType.ROLE_USER,
++      userType = UserType.COMPANY,
++      organizationId = ORGANIZATION_ID,
++      companyId = COMPANY_ID,
++      companyIds = {COMPANY_ID})
++  @DisplayName("IS-202612041521 KK-7: şirket kullanıcısı bulk-excel'de 403 alır")
++  void bulkExcelForbiddenForCompanyUser() throws Exception {
++    bulkExcel().andExpect(status().isForbidden());
++  }
++
++  @Test
++  @WithSustableUser(
++      role = RoleType.ROLE_USER,
++      userType = UserType.ORGANIZATION,
++      organizationId = ORGANIZATION_ID,
++      companyIds = {COMPANY_ID})
++  @DisplayName("IS-202612041521 KK-7: organizasyon kullanıcısı bulk-excel'de 403 alır")
++  void bulkExcelForbiddenForOrganizationUser() throws Exception {
++    bulkExcel().andExpect(status().isForbidden());
++  }
++
++  @Test
++  @DisplayName(
++      "IS-202612041521 KK-7: tesisine ve kaynağına atanmış şirket veri girişçisi bulk-excel'de 200 alır")
++  void bulkExcelAllowedForCompanyDataEntry() throws Exception {
++    jdbc.update(
++        "insert into company_role_ghg_source (id, create_date, create_user, is_deleted,"
++            + " modify_date, modify_user, company_id, role_type, ghg_source_id) values (?, now(),"
++            + " 'test', false, now(), 'test', ?, 'ROLE_DATA_ENTRY', ?)",
++        8_873_102L,
++        COMPANY_ID,
++        FREIGHT_SOURCE_ID);
++    io.sustable.api.authentication.service.impl.UserDetailsImpl dataEntry =
++        io.sustable.api.authentication.service.impl.UserDetailsImpl.builder()
++            .id(9_000_001L)
++            .username("veri-girisci")
++            .email("veri-girisci@test.local")
++            .password("n/a")
++            .enabled(true)
++            .status(true)
++            .isTwoFactorAuthentication(false)
++            .authorities(
++                List.of(
++                    new org.springframework.security.core.authority.SimpleGrantedAuthority(
++                        "ROLE_DATA_ENTRY_COMPANY")))
++            .roles(List.of(RoleType.ROLE_DATA_ENTRY))
++            .userType(UserType.COMPANY)
++            .organizationId(ORGANIZATION_ID)
++            .companyId(COMPANY_ID)
++            .companies(
++                List.of(
++                    new io.sustable.api.authentication.model.dto.UserCompanyDto(
++                        COMPANY_ID, "test-company")))
++            .userFacilities(
++                List.of(
++                    new io.sustable.api.authentication.model.dto.UserFacilityDto(
++                        FACILITY_ID, FACILITY_NAME, COMPANY_ID)))
++            .tokenVersion(0)
++            .build();
++
++    bulkExcel(
++            org.springframework.security.test.web.servlet.request
++                .SecurityMockMvcRequestPostProcessors.authentication(
++                new org.springframework.security.authentication.UsernamePasswordAuthenticationToken(
++                    dataEntry, null, dataEntry.getAuthorities())))
++        .andExpect(status().isOk());
++  }
++
++  private org.springframework.test.web.servlet.ResultActions bulkExcel(
++      org.springframework.test.web.servlet.request.RequestPostProcessor... processors)
++      throws Exception {
++    var request =
++        org.springframework.test.web.servlet.request.MockMvcRequestBuilders.multipart(
++                "/v1/emission-calculator/calculate/bulk-excel")
++            .file(new MockMultipartFile("file", "k3.xlsx", null, bulkFile()))
++            .param("companyId", String.valueOf(COMPANY_ID))
++            .param("facilityId", String.valueOf(FACILITY_ID))
++            .param("ghgSourceId", String.valueOf(FREIGHT_SOURCE_ID))
++            .param("year", "2025");
++    for (var processor : processors) {
++      request.with(processor);
++    }
++    return mockMvc.perform(request);
++  }
++
+   @Test
+   @DisplayName(
+       "KK-19: bekleyen kayıtta alanlar ARG_0→ARG_3 sırasıyla argument koduyla, rowCount ile döner")
+@@ -986,6 +1221,21 @@ class Kategori3GirisExcelIntegrationTest extends AbstractIntegrationTest {
+     assertThat(text).contains("Average local bus (yolcu-km, İngiltere ortalama doluluğu)");
+   }
+ 
++  /** Tek alanlı "ton x km" birimli, sapma eşiği %20 olan, tesise bağlı kaynak. */
++  private void insertThresholdSingleArgumentSource() {
++    insertSource(
++        THRESHOLD_SOURCE_ID,
++        "UPSTREAM_TRANSPORTATION_EMISSION",
++        "UT_VAN_CLASS_1_DIESEL",
++        "TON_X_KM",
++        new BigDecimal("20"));
++    entityManager.flush();
++    EmissionGhgSource source = sourceRepository.findById(THRESHOLD_SOURCE_ID).orElseThrow();
++    source.setFacilities(new HashSet<>(List.of(entityManager.find(Facility.class, FACILITY_ID))));
++    entityManager.flush();
++    entityManager.clear();
++  }
++
+   /** Mevcut tek alanlı "ton x km" birimiyle tanımlı, tesise bağlı kaynak. */
+   private void insertSingleArgumentSource() {
+     insertSource(
+diff --git a/src/test/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestratorDeviationTest.java b/src/test/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestratorDeviationTest.java
+new file mode 100644
+index 00000000..d7a78a81
+--- /dev/null
++++ b/src/test/java/io/sustable/api/service/calculator/orchestrator/EmissionCalculateOrchestratorDeviationTest.java
+@@ -0,0 +1,284 @@
++package io.sustable.api.service.calculator.orchestrator;
++
++import static org.assertj.core.api.Assertions.assertThat;
++import static org.mockito.ArgumentMatchers.any;
++import static org.mockito.ArgumentMatchers.anyLong;
++import static org.mockito.ArgumentMatchers.anyString;
++import static org.mockito.Mockito.never;
++import static org.mockito.Mockito.verify;
++import static org.mockito.Mockito.when;
++
++import io.sustable.api.dto.emission.CompanyEmissionCalculateDto;
++import io.sustable.api.dto.emission.CompanyEmissionDto;
++import io.sustable.api.dto.emission.EmissionArgumentAverageDto;
++import io.sustable.api.dto.emission.EmissionCalculateDetailDto;
++import io.sustable.api.model.emission.EmissionParameter;
++import io.sustable.api.model.emission.EmissionStep4;
++import io.sustable.api.model.enums.Argument;
++import io.sustable.api.service.calculator.CompanyEmissionService;
++import java.math.BigDecimal;
++import java.util.ArrayList;
++import java.util.List;
++import java.util.Map;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.DisplayName;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.api.extension.ExtendWith;
++import org.mockito.InjectMocks;
++import org.mockito.Mock;
++import org.mockito.junit.jupiter.MockitoExtension;
++import org.springframework.test.util.ReflectionTestUtils;
++import tools.jackson.databind.json.JsonMapper;
++
++/**
++ * IS-202612041521 KK-8: alan bazlı sapma bayrakları ({@code argNHasDeviation}). Bayrak yalnız o
++ * alanın {@code |sapma| ≥ eşik} olduğunda {@code true}; eşik tanımsız, önceki kayıt yok ve çarpım
++ * formüllü birim yollarında {@code false} kalır. Satır {@code hasDeviation} alan bayraklarının
++ * herhangi biridir (çarpım formüllü birimde faaliyet miktarı kararı).
++ */
++@ExtendWith(MockitoExtension.class)
++class EmissionCalculateOrchestratorDeviationTest {
++
++  private static final Long COMPANY_ID = 1L;
++  private static final Long FACILITY_ID = 2L;
++  private static final Long SOURCE_ID = 3L;
++  private static final BigDecimal THRESHOLD = new BigDecimal("20");
++
++  @Mock private CompanyEmissionService companyEmissionService;
++
++  @InjectMocks private EmissionCalculateOrchestrator orchestrator;
++
++  @BeforeEach
++  void injectFieldDependencies() {
++    // Sınıf yapıcıyla kurulduğu için Mockito alan enjeksiyonu yapmaz.
++    ReflectionTestUtils.setField(orchestrator, "companyEmissionService", companyEmissionService);
++  }
++
++  @Test
++  @DisplayName("KK-1: tek alan, önceki 100 / bu ay 100 (%0) → alan ve satır bayrağı false")
++  void zeroDeviationKeepsFlagsFalse() {
++    previous("2025", "1", "100");
++    EmissionCalculateDetailDto detail = detail("2025-02", "100");
++
++    enrich(THRESHOLD, singleArgUnit(), detail);
++
++    assertThat(detail.getArg0DeviationPercent()).isEqualByComparingTo("0");
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isFalse();
++  }
++
++  @Test
++  @DisplayName("KK-2: tek alan, önceki 100 / bu ay 130 (%30) → alan ve satır bayrağı true")
++  void deviationAboveThresholdSetsFieldFlag() {
++    previous("2025", "1", "100");
++    EmissionCalculateDetailDto detail = detail("2025-02", "130");
++
++    enrich(THRESHOLD, singleArgUnit(), detail);
++
++    assertThat(detail.getArg0DeviationPercent()).isEqualByComparingTo("30");
++    assertThat(detail.isArg0HasDeviation()).isTrue();
++    assertThat(detail.isArg1HasDeviation()).isFalse();
++    assertThat(detail.isArg2HasDeviation()).isFalse();
++    assertThat(detail.isArg3HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName("KK-8: sınır — tam eşik (%20) true, eşiğin altı (%19,99) false, negatif (-%30) true")
++  void thresholdBoundaryAndNegativeDeviation() {
++    previous("2025", "1", "100");
++    EmissionCalculateDetailDto atThreshold = detail("2025-02", "120");
++    enrich(THRESHOLD, singleArgUnit(), atThreshold);
++    assertThat(atThreshold.isArg0HasDeviation()).isTrue();
++
++    EmissionCalculateDetailDto below = detail("2025-02", "119.99");
++    enrich(THRESHOLD, singleArgUnit(), below);
++    assertThat(below.getArg0DeviationPercent()).isEqualByComparingTo("19.99");
++    assertThat(below.isArg0HasDeviation()).isFalse();
++    assertThat(below.isHasDeviation()).isFalse();
++
++    EmissionCalculateDetailDto negative = detail("2025-02", "70");
++    enrich(THRESHOLD, singleArgUnit(), negative);
++    assertThat(negative.getArg0DeviationPercent()).isEqualByComparingTo("-30");
++    assertThat(negative.isArg0HasDeviation()).isTrue();
++    assertThat(negative.isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName(
++      "KK-3: çarpımsız çok alanlı birim, arg0 %0 / arg1 %50 → yalnız arg1 bayrağı, satır true")
++  void multiArgumentNonProductFlagsOnlyExceedingField() {
++    previous("2025", "1", "100", "100");
++    EmissionCalculateDetailDto detail = detail("2025-02", "100", "150");
++
++    enrich(THRESHOLD, stockUnit(), detail);
++
++    assertThat(detail.getArg0DeviationPercent()).isEqualByComparingTo("0");
++    assertThat(detail.getArg1DeviationPercent()).isEqualByComparingTo("50");
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isArg1HasDeviation()).isTrue();
++    assertThat(detail.isArg2HasDeviation()).isFalse();
++    assertThat(detail.isArg3HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName("KK-3: çarpımsız çok alanlı birim, iki alan da eşiğin altında → satır false")
++  void multiArgumentNonProductBelowThreshold() {
++    previous("2025", "1", "100", "100");
++    EmissionCalculateDetailDto detail = detail("2025-02", "110", "90");
++
++    enrich(THRESHOLD, stockUnit(), detail);
++
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isArg1HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isFalse();
++  }
++
++  @Test
++  @DisplayName("KK-4: eşik null veya 0 → sapma hesaplanmaz, tüm bayraklar false, DB sorgulanmaz")
++  void missingThresholdKeepsFlagsFalse() {
++    for (BigDecimal threshold : new BigDecimal[] {null, BigDecimal.ZERO}) {
++      EmissionCalculateDetailDto detail = detail("2025-02", "500", "500");
++
++      enrich(threshold, stockUnit(), detail);
++
++      assertAllFlagsFalse(detail);
++      assertThat(detail.getArg0DeviationPercent()).isNull();
++    }
++    verify(companyEmissionService, never())
++        .findPreviousEmissionArguments(anyLong(), anyLong(), anyLong(), anyString(), anyString());
++  }
++
++  @Test
++  @DisplayName("KK-8: önceki kayıt yok → yüzde null, tüm bayraklar false")
++  void noPreviousRecordKeepsFlagsFalse() {
++    when(companyEmissionService.findPreviousEmissionArguments(any(), any(), any(), any(), any()))
++        .thenReturn(new EmissionArgumentAverageDto());
++    EmissionCalculateDetailDto detail = detail("2025-01", "500");
++
++    enrich(THRESHOLD, singleArgUnit(), detail);
++
++    assertThat(detail.getArg0DeviationPercent()).isNull();
++    assertAllFlagsFalse(detail);
++  }
++
++  @Test
++  @DisplayName(
++      "KK-5: çarpım formüllü çok alanlı birim, faaliyet miktarı %100 sapar → satır true, alan bayrakları false")
++  void productFormulaUnitKeepsFieldFlagsFalse() {
++    previous("2025", "1", "10", "100");
++    EmissionCalculateDetailDto detail = detail("2025-02", "20", "100");
++    detail.setActivityAmount(new BigDecimal("2000"));
++
++    enrich(THRESHOLD, productUnit(), detail);
++
++    assertThat(detail.getActivityAmountDeviationPercent()).isEqualByComparingTo("100");
++    assertThat(detail.isHasDeviation()).isTrue();
++    assertThat(detail.getArg0DeviationPercent()).isNull();
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isArg1HasDeviation()).isFalse();
++    assertThat(detail.isArg2HasDeviation()).isFalse();
++    assertThat(detail.isArg3HasDeviation()).isFalse();
++  }
++
++  @Test
++  @DisplayName(
++      "KK-8: çok dönemli istek — ilk ay önceki kayıt yok (false), ikinci ay bir önceki girişe göre %50 (true)")
++  void laterPeriodComparesWithPreviousEntry() {
++    when(companyEmissionService.findPreviousEmissionArguments(any(), any(), any(), any(), any()))
++        .thenReturn(new EmissionArgumentAverageDto());
++    EmissionCalculateDetailDto february = detail("2025-02", "150");
++    EmissionCalculateDetailDto january = detail("2025-01", "100");
++
++    enrich(THRESHOLD, singleArgUnit(), february, january);
++
++    assertAllFlagsFalse(january);
++    assertThat(february.getArg0DeviationPercent()).isEqualByComparingTo("50");
++    assertThat(february.isArg0HasDeviation()).isTrue();
++    assertThat(february.isHasDeviation()).isTrue();
++  }
++
++  @Test
++  @DisplayName("Sözleşme: JSON'da arg0HasDeviation…arg3HasDeviation her zaman boolean döner")
++  void jsonCarriesFieldFlags() {
++    EmissionCalculateDetailDto detail = detail("2025-02", "130");
++    detail.setArg1HasDeviation(true);
++
++    @SuppressWarnings("unchecked")
++    Map<String, Object> json = JsonMapper.builder().build().convertValue(detail, Map.class);
++
++    assertThat(json)
++        .containsEntry("arg0HasDeviation", false)
++        .containsEntry("arg1HasDeviation", true)
++        .containsEntry("arg2HasDeviation", false)
++        .containsEntry("arg3HasDeviation", false)
++        .containsEntry("hasDeviation", false);
++  }
++
++  // ── yardımcılar ───────────────────────────────────────────────────────────
++
++  private void enrich(
++      BigDecimal threshold, EmissionStep4 unit, EmissionCalculateDetailDto... details) {
++    CompanyEmissionCalculateDto emission = new CompanyEmissionCalculateDto();
++    emission.setEmissions(new ArrayList<>(List.of(details)));
++    CompanyEmissionDto calculate = new CompanyEmissionDto();
++    calculate.setEmission(emission);
++    orchestrator.enrichWithDeviations(
++        calculate, COMPANY_ID, FACILITY_ID, SOURCE_ID, threshold, unit);
++  }
++
++  private void previous(String period, String month, String... args) {
++    EmissionArgumentAverageDto previous = new EmissionArgumentAverageDto();
++    previous.setSourcePeriod(period);
++    previous.setSourceMonth(month);
++    previous.setAverageArg0(new BigDecimal(args[0]));
++    if (args.length > 1) {
++      previous.setAverageArg1(new BigDecimal(args[1]));
++    }
++    when(companyEmissionService.findPreviousEmissionArguments(any(), any(), any(), any(), any()))
++        .thenReturn(previous);
++  }
++
++  private static EmissionCalculateDetailDto detail(String period, String... args) {
++    EmissionCalculateDetailDto detail = new EmissionCalculateDetailDto();
++    detail.setPeriod(period);
++    detail.setArg0(new BigDecimal(args[0]));
++    if (args.length > 1) {
++      detail.setArg1(new BigDecimal(args[1]));
++    }
++    return detail;
++  }
++
++  private static void assertAllFlagsFalse(EmissionCalculateDetailDto detail) {
++    assertThat(detail.isArg0HasDeviation()).isFalse();
++    assertThat(detail.isArg1HasDeviation()).isFalse();
++    assertThat(detail.isArg2HasDeviation()).isFalse();
++    assertThat(detail.isArg3HasDeviation()).isFalse();
++    assertThat(detail.isHasDeviation()).isFalse();
++  }
++
++  /** Tek alanlı birim (ör. "ton x km"). */
++  private static EmissionStep4 singleArgUnit() {
++    return unit("TON_X_KM", Argument.ARG_0);
++  }
++
++  /** Çarpımsız çok alanlı birim: {@code STOK_} birimleri toplama/çıkarma ile hesaplanır. */
++  private static EmissionStep4 stockUnit() {
++    return unit("STOK_TEST", Argument.ARG_0, Argument.ARG_1);
++  }
++
++  /** Çarpım formüllü çok alanlı birim (ör. ton × km). */
++  private static EmissionStep4 productUnit() {
++    return unit("TON_X_KM_SPLIT", Argument.ARG_0, Argument.ARG_1);
++  }
++
++  private static EmissionStep4 unit(String identifier, Argument... arguments) {
++    EmissionStep4 unit = new EmissionStep4(identifier);
++    for (Argument argument : arguments) {
++      EmissionParameter parameter = new EmissionParameter(argument.name(), argument);
++      unit.getEmissionParameterSet().add(parameter);
++    }
++    return unit;
++  }
++}

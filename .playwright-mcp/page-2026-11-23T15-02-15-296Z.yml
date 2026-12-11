@@ -1,0 +1,25 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e7]:
+      - button [ref=e8] [cursor=pointer]
+      - button "settings" [ref=e11] [cursor=pointer]
+  - main [ref=e12]:
+    - generic [ref=e16]:
+      - generic [ref=e17]: Login
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic: Email
+          - generic [ref=e23]:
+            - textbox "Email" [ref=e24]
+            - group [aria-hidden]:
+              - generic: Email
+        - generic [ref=e25]:
+          - generic: Password
+          - generic [ref=e26]:
+            - textbox "Password" [ref=e27]
+            - button [ref=e29] [cursor=pointer]
+            - group [aria-hidden]:
+              - generic: Password
+        - link "Forgot Password?" [ref=e31] [cursor=pointer]:
+          - /url: /auth/forgot-password
+        - button "Login" [ref=e32] [cursor=pointer]

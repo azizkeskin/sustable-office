@@ -1,0 +1,3 @@
+- generic [active] [ref=f37e1]:
+  - button "Open Next.js Dev Tools" [ref=f37e13] [cursor=pointer]
+  - alert [ref=f37e17]

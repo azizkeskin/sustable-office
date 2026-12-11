@@ -1,0 +1,10 @@
+# Hedef LDAP test sınıfları — backend worktree is-202612071427, 2026-12-07
+# Komut: rm -rf target/test-classes && mvn -o test -Dtest='UserLdapIntegrationTest,LdapPlatformLoginIntegrationTest,LdapLoginUsernameCaseIntegrationTest,ShareHolderLdapIntegrationTest,ShareHolderLdapDisabledIntegrationTest,ExceptionConstantsConsistency*'
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in io.sustable.api.core.exception.ExceptionConstantsConsistencyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 67.82 s -- in io.sustable.api.authentication.service.LdapLoginUsernameCaseIntegrationTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.873 s -- in io.sustable.api.authentication.service.LdapPlatformLoginIntegrationTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.839 s -- in io.sustable.api.controller.user.UserLdapIntegrationTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.297 s -- in io.sustable.api.controller.shareholder.ShareHolderLdapIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.352 s -- in ShareHolderLdap (LDAP kapalı)
+[INFO] Tests run: 72, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

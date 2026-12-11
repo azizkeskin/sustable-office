@@ -1,0 +1,244 @@
+- generic [ref=f19e1]:
+  - generic [ref=f19e3]:
+    - banner [ref=f19e4]:
+      - generic [ref=f19e5]:
+        - generic [ref=f19e6]:
+          - button [ref=f19e7] [cursor=pointer]
+          - paragraph [ref=f19e13]:
+            - strong [ref=f19e14]: Sustable
+            - text: Carbon
+        - generic [ref=f19e15]:
+          - button [ref=f19e16] [cursor=pointer]:
+            - paragraph [ref=f19e20]: Sustable Şirketi
+          - separator [ref=f19e21]
+          - button [ref=f19e22] [cursor=pointer]
+          - button [ref=f19e29] [cursor=pointer]
+          - button [ref=f19e37] [cursor=pointer]
+          - button [ref=f19e41] [cursor=pointer]
+    - generic [ref=f19e43]:
+      - generic [ref=f19e45]:
+        - button [ref=f19e46] [cursor=pointer]
+        - region [ref=f19e54]:
+          - generic [ref=f19e56]:
+            - list [ref=f19e57]:
+              - listitem [ref=f19e58] [cursor=pointer]: Genel
+              - generic [ref=f19e61]:
+                - link [ref=f19e62] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/home
+                  - button [ref=f19e63]:
+                    - generic [ref=f19e67]: Ana Sayfa
+                - link [ref=f19e69] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/analytics
+                  - button [ref=f19e70]:
+                    - generic [ref=f19e74]: Analitik
+            - list [ref=f19e76]:
+              - listitem [ref=f19e77] [cursor=pointer]: Karbon Ayak İzi
+              - generic [ref=f19e80]:
+                - link [ref=f19e81] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                  - button [ref=f19e82]:
+                    - generic [ref=f19e86]: Hesaplama
+                - link [ref=f19e88] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                  - button [ref=f19e89]:
+                    - generic [ref=f19e93]: Sonuçlar
+                - link [ref=f19e95] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-source
+                  - button [ref=f19e96]:
+                    - generic [ref=f19e100]: Sera Gazı Kaynakları
+                - button [ref=f19e102] [cursor=pointer]:
+                  - generic [ref=f19e106]: Yönetici İşlemleri
+                - generic [ref=f19e112]:
+                  - link [ref=f19e113] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/pending-approvals
+                    - button [ref=f19e114]:
+                      - generic [ref=f19e117]: Onaylama İşlemleri
+                  - link [ref=f19e119] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/facility-performance
+                    - button [ref=f19e120]:
+                      - generic [ref=f19e123]: Tesis Performans İzleme
+                  - link [ref=f19e125] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/data-lock
+                    - button [ref=f19e126]:
+                      - generic [ref=f19e129]: Veri Kilidi Yönetimi
+                  - link [ref=f19e131] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-records
+                    - button [ref=f19e132]:
+                      - generic [ref=f19e135]: Emisyon Kayıtları Yönetimi
+                  - link [ref=f19e137] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/unit-price-management
+                    - button [ref=f19e138]:
+                      - generic [ref=f19e141]: Birim Fiyat Yönetimi
+                  - link [ref=f19e143] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                    - button [ref=f19e144]:
+                      - generic [ref=f19e147]: Emisyon Yeniden Hesaplama
+                - link [ref=f19e149] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                  - button [ref=f19e150]:
+                    - generic [ref=f19e154]: Onay Bekleyen Kayıtlarım
+            - list [ref=f19e156]:
+              - listitem [ref=f19e157] [cursor=pointer]: Su Ayak İzi
+              - generic [ref=f19e160]:
+                - link [ref=f19e161] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                  - button [ref=f19e162]:
+                    - generic [ref=f19e166]: Hesaplama
+                - link [ref=f19e168] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                  - button [ref=f19e169]:
+                    - generic [ref=f19e173]: Sonuçlar
+                - link [ref=f19e175] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                  - button [ref=f19e176]:
+                    - generic [ref=f19e180]: Su Envanteri
+                - link [ref=f19e182] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                  - button [ref=f19e183]:
+                    - generic [ref=f19e187]: Yoğunluk Takip Parametresi
+            - list [ref=f19e189]:
+              - listitem [ref=f19e190] [cursor=pointer]: Raporlama
+              - generic [ref=f19e193]:
+                - link [ref=f19e194] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/iso-report
+                  - button [ref=f19e195]:
+                    - generic [ref=f19e200]: ISO 14064-1
+                - link [ref=f19e202] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-report
+                  - button [ref=f19e203]:
+                    - generic [ref=f19e206]: GHG Protokol
+                - link [ref=f19e208] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/cdp-report
+                  - button [ref=f19e209]:
+                    - generic [ref=f19e223]: CDP
+                - link [ref=f19e225] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                  - button [ref=f19e226]:
+                    - generic [ref=f19e231]: ISO 14046
+            - list [ref=f19e233]:
+              - listitem [ref=f19e234] [cursor=pointer]: Dekarbonizasyon
+              - generic [ref=f19e237]:
+                - link [ref=f19e238] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/decarbonization
+                  - button [ref=f19e239]:
+                    - generic [ref=f19e243]: Azaltım
+                - link [ref=f19e245] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/simulation
+                  - button [ref=f19e246]:
+                    - generic [ref=f19e250]: Simülasyon
+            - list [ref=f19e252]:
+              - listitem [ref=f19e253] [cursor=pointer]: Dengeleme
+              - link [ref=f19e257] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/com/138/cfi
+                - button [ref=f19e258]:
+                  - generic [ref=f19e262]: Karbon Finansal Araçları
+            - list [ref=f19e264]:
+              - listitem [ref=f19e265] [cursor=pointer]: Envanter
+              - button [ref=f19e269] [cursor=pointer]:
+                - generic [ref=f19e273]: Envanter Yönetimi
+      - main [ref=f19e278]:
+        - generic [ref=f19e279]:
+          - generic [ref=f19e282]:
+            - heading [level=4] [ref=f19e283]: Emisyon Yeniden Hesaplama
+            - navigation [ref=f19e284]:
+              - list [ref=f19e285]:
+                - listitem [ref=f19e286]:
+                  - link [ref=f19e287] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                    - text: Ana Sayfa
+                - listitem [aria-hidden] [ref=f19e288]
+                - listitem [ref=f19e290]:
+                  - link:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                    - text: Emisyon Yeniden Hesaplama
+          - alert [ref=f19e291]:
+            - generic [ref=f19e295]: Emisyon faktörü ya da GWP güncellemesinden sonra seçilen yılın kayıtlı emisyonları, girdileri değişmeden güncel faktörlerle arka planda yeniden hesaplanır. İş çalışırken o yıla veri girişi, güncelleme ve silme yapılamaz. Kilitli (CARBON) yıllar atlanır ve değişmez.
+          - button [ref=f19e298] [cursor=pointer]: Yeni Talep
+          - generic [ref=f19e303]:
+            - table [ref=f19e304]:
+              - rowgroup [ref=f19e305]:
+                - row [ref=f19e306]:
+                  - columnheader [ref=f19e307]:
+                    - button [ref=f19e308] [cursor=pointer]: Yıl
+                  - columnheader [ref=f19e309]:
+                    - button [ref=f19e310] [cursor=pointer]: Kategoriler
+                  - columnheader [ref=f19e311]:
+                    - button [ref=f19e312] [cursor=pointer]: Neden
+                  - columnheader [ref=f19e313]:
+                    - button [ref=f19e314] [cursor=pointer]: Başlangıç
+                  - columnheader [ref=f19e315]:
+                    - button [ref=f19e316] [cursor=pointer]: Durum
+                  - columnheader [ref=f19e317]:
+                    - button [ref=f19e318] [cursor=pointer]: İlerleme
+                  - columnheader [ref=f19e319]:
+                    - button [ref=f19e320] [cursor=pointer]: Bitiş
+                  - columnheader [ref=f19e321]:
+                    - button [ref=f19e322] [cursor=pointer]: Talep Eden
+                  - columnheader [ref=f19e323]
+              - rowgroup [ref=f19e324]:
+                - row [ref=f19e325]:
+                  - cell [ref=f19e326]:
+                    - generic [ref=f19e327]: Veri Bulunamadı
+            - generic [ref=f19e330]:
+              - generic [ref=f19e332]:
+                - paragraph [ref=f19e333]: "Sayfa başına satır:"
+                - generic [ref=f19e334]:
+                  - combobox [ref=f19e335] [cursor=pointer]
+                  - textbox [aria-hidden]: "20"
+                - paragraph [ref=f19e336]: 0-0 / 0
+                - generic [ref=f19e337]:
+                  - button [disabled]
+                  - button [disabled]
+              - generic [ref=f19e338] [cursor=pointer]:
+                - checkbox [checked] [ref=f19e341]
+                - generic [ref=f19e344]: Daralt
+  - button "Open Next.js Dev Tools" [ref=f19e350] [cursor=pointer]
+  - alert [ref=f19e354]
+  - dialog "Emisyon Yeniden Hesaplama Talebi" [ref=f19e417]:
+    - heading "Emisyon Yeniden Hesaplama Talebi" [level=2] [ref=f19e418]
+    - generic [ref=f19e359]:
+      - generic [ref=f19e361]:
+        - alert [ref=f19e362]:
+          - generic [ref=f19e366]: Seçilen kategorilerin kayıtları güncel faktör ve GWP ile yeniden hesaplanır. WTT kategorileri listelenmez; seçilen kategorinin hesabında WTT varsa o da yeniden hesaplanır.
+        - generic [ref=f19e367]:
+          - generic [ref=f19e368]: Yıl Seç
+          - generic [ref=f19e369]:
+            - combobox "Yıl Seç 2025" [ref=f19e419] [cursor=pointer]: "2025"
+            - textbox [aria-hidden]: "2025"
+            - group [aria-hidden]:
+              - generic: Yıl Seç
+        - generic [ref=f19e371]:
+          - generic: Emisyon kategorileri
+          - generic [ref=f19e372]:
+            - combobox "Emisyon kategorileri" [ref=f19e420] [cursor=pointer]
+            - textbox [aria-hidden]
+            - group [aria-hidden]:
+              - generic: Emisyon kategorileri
+          - generic [ref=f19e392]: En az bir kategori seçilmelidir
+        - generic [ref=f19e374]:
+          - generic: Başlangıç tarihi ve saati
+          - generic [ref=f19e375]:
+            - textbox "Başlangıç tarihi ve saati" [invalid] [ref=f19e421]:
+              - /placeholder: GG.AA.YYYY ss:dd
+            - button "Tarih seç" [ref=f19e422] [cursor=pointer]
+            - group [aria-hidden]:
+              - generic: Başlangıç tarihi ve saati
+          - generic [ref=f19e396]: Başlangıç saati girilmelidir
+        - generic [ref=f19e383]:
+          - generic [ref=f19e406]: Neden
+          - generic [ref=f19e384]:
+            - combobox "Neden Faktör düzeltmesi" [active] [ref=f19e423] [cursor=pointer]: Faktör düzeltmesi
+            - textbox [aria-hidden]: FACTOR_CORRECTION
+            - group [aria-hidden]:
+              - generic: Neden
+        - generic [ref=f19e386]:
+          - generic: Açıklama
+          - generic [ref=f19e387]:
+            - textbox "Açıklama" [invalid] [ref=f19e424]:
+              - /placeholder: Ör. Flare doğal gaz CO₂/CH₄ faktörleri düzeltildi (D-1)
+            - group [aria-hidden]:
+              - generic: Açıklama
+          - generic [ref=f19e398]: Açıklama en az 5 karakter olmalıdır
+      - generic [ref=f19e389]:
+        - button "Vazgeç" [ref=f19e425] [cursor=pointer]
+        - button "Talep Oluştur" [ref=f19e426] [cursor=pointer]

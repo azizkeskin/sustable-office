@@ -1,0 +1,19 @@
+# 2. tur tam backend test turu — worktree is-202612071427, 2026-12-07
+# Komut: rm -rf target/test-classes && mvn -o test
+# 'Running ' satırı: 536
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.958 s -- in io.sustable.api.core.security.TrustedEdgeLoginLockoutIntegrationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in io.sustable.api.core.exception.ExceptionConstantsConsistencyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.056 s -- in io.sustable.api.authentication.service.LdapLoginUsernameCaseIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.493 s -- in io.sustable.api.authentication.service.DbLoginUsernameCaseIntegrationTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.987 s -- in io.sustable.api.authentication.service.TokenRefreshRotationIntegrationTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.558 s -- in io.sustable.api.authentication.service.LdapPlatformLoginIntegrationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.303 s -- in io.sustable.api.authentication.service.LoginAttemptLimitIntegrationTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.326 s -- in UserAdminController
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.238 s -- in io.sustable.api.controller.user.AuthControllerLoginAuditTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.377 s -- in io.sustable.api.controller.user.UserLdapIntegrationTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.211 s -- in io.sustable.api.controller.shareholder.ShareHolderLdapIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 s -- in ShareHolderLdap (LDAP kapalı)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.235 s -- in io.sustable.api.service.log.LoginAuditLogServiceTest
+...
+[INFO] Tests run: 2901, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

@@ -1,0 +1,246 @@
+- generic [ref=f34e1]:
+  - generic [ref=f34e3]:
+    - banner [ref=f34e4]:
+      - generic [ref=f34e5]:
+        - generic [ref=f34e6]:
+          - button [ref=f34e7] [cursor=pointer]
+          - paragraph [ref=f34e13]:
+            - strong [ref=f34e14]: Sustable
+            - text: Carbon
+        - generic [ref=f34e15]:
+          - button [ref=f34e623] [cursor=pointer]:
+            - paragraph [ref=f34e20]: Sustable Şirketi
+          - separator [ref=f34e21]
+          - button [ref=f34e22] [cursor=pointer]
+          - button [ref=f34e624] [cursor=pointer]:
+            - generic [ref=f34e34]: "1"
+          - button [ref=f34e625] [cursor=pointer]
+          - button [ref=f34e46] [cursor=pointer]
+    - generic [ref=f34e48]:
+      - generic [ref=f34e50]:
+        - button [ref=f34e51] [cursor=pointer]
+        - region [ref=f34e626]:
+          - generic [ref=f34e61]:
+            - list [ref=f34e62]:
+              - listitem [ref=f34e63] [cursor=pointer]: General
+              - generic [ref=f34e66]:
+                - link [ref=f34e627] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/home
+                  - button [ref=f34e628]:
+                    - generic [ref=f34e72]: Home
+                - link [ref=f34e629] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/analytics
+                  - button [ref=f34e630]:
+                    - generic [ref=f34e79]: Analytics
+            - list [ref=f34e81]:
+              - listitem [ref=f34e82] [cursor=pointer]: Carbon Footprint
+              - generic [ref=f34e85]:
+                - link [ref=f34e631] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate?page=1
+                  - button [ref=f34e632]:
+                    - generic [ref=f34e91]: Calculate
+                - link [ref=f34e633] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/calculate/results?page=1
+                  - button [ref=f34e634]:
+                    - generic [ref=f34e98]: Results
+                - link [ref=f34e635] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-source
+                  - button [ref=f34e636]:
+                    - generic [ref=f34e105]: GHG Sources
+                - button [ref=f34e637] [cursor=pointer]:
+                  - generic [ref=f34e111]: Admin Operations
+                - generic [ref=f34e117]:
+                  - link [ref=f34e638] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/pending-approvals
+                    - button [ref=f34e639]:
+                      - generic [ref=f34e122]: Approval Operations
+                  - link [ref=f34e640] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/facility-performance
+                    - button [ref=f34e641]:
+                      - generic [ref=f34e128]: Facility Performance Monitoring
+                  - link [ref=f34e642] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/data-lock
+                    - button [ref=f34e643]:
+                      - generic [ref=f34e134]: Data Lock Management
+                  - link [ref=f34e644] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-records
+                    - button [ref=f34e645]:
+                      - generic [ref=f34e140]: Emission Records Management
+                  - link [ref=f34e646] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/unit-price-management
+                    - button [ref=f34e647]:
+                      - generic [ref=f34e146]: Unit Price Management
+                  - link [ref=f34e648] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/admin/emission-recalculation
+                    - button [ref=f34e649]:
+                      - generic [ref=f34e152]: Emission Recalculation
+                - link [ref=f34e650] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/pending-approvals
+                  - button [ref=f34e651]:
+                    - generic [ref=f34e159]: My Pending Approvals
+            - list [ref=f34e161]:
+              - listitem [ref=f34e162] [cursor=pointer]: Water Footprint
+              - generic [ref=f34e165]:
+                - link [ref=f34e652] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/calculate?page=1
+                  - button [ref=f34e653]:
+                    - generic [ref=f34e171]: Calculate
+                - link [ref=f34e654] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/results?page=1
+                  - button [ref=f34e655]:
+                    - generic [ref=f34e178]: Results
+                - link [ref=f34e656] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/source
+                  - button [ref=f34e657]:
+                    - generic [ref=f34e185]: Water Footprint Definition
+                - link [ref=f34e658] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/water-intensity
+                  - button [ref=f34e659]:
+                    - generic [ref=f34e192]: Intensity Tracking
+            - list [ref=f34e194]:
+              - listitem [ref=f34e195] [cursor=pointer]: Reporting
+              - generic [ref=f34e198]:
+                - link [ref=f34e660] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/iso-report
+                  - button [ref=f34e661]:
+                    - generic [ref=f34e205]: ISO 14064-1
+                - link [ref=f34e662] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/ghg-report
+                  - button [ref=f34e663]:
+                    - generic [ref=f34e211]: GHG Protocol
+                - link [ref=f34e664] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/cdp-report
+                  - button [ref=f34e665]:
+                    - generic [ref=f34e228]: CDP
+                - link [ref=f34e666] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/water-footprint/iso-14046
+                  - button [ref=f34e667]:
+                    - generic [ref=f34e236]: ISO 14046
+            - list [ref=f34e238]:
+              - listitem [ref=f34e239] [cursor=pointer]: Decarbonization
+              - generic [ref=f34e242]:
+                - link [ref=f34e668] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/decarbonization
+                  - button [ref=f34e669]:
+                    - generic [ref=f34e248]: Reduction
+                - link [ref=f34e670] [cursor=pointer]:
+                  - /url: http://localhost:4201/carbon/com/138/simulation
+                  - button [ref=f34e671]:
+                    - generic [ref=f34e255]: Simulation
+            - list [ref=f34e257]:
+              - listitem [ref=f34e258] [cursor=pointer]: Offsetting
+              - link [ref=f34e672] [cursor=pointer]:
+                - /url: http://localhost:4201/carbon/com/138/cfi
+                - button [ref=f34e673]:
+                  - generic [ref=f34e267]: Carbon Financial Instruments
+            - list [ref=f34e269]:
+              - listitem [ref=f34e270] [cursor=pointer]: Inventory
+              - button [ref=f34e674] [cursor=pointer]:
+                - generic [ref=f34e278]: Inventory Management
+      - main [ref=f34e283]:
+        - generic [ref=f34e284]:
+          - generic [ref=f34e287]:
+            - heading [level=4] [ref=f34e675]: Data Lock Management
+            - navigation [ref=f34e289]:
+              - list [ref=f34e290]:
+                - listitem [ref=f34e291]:
+                  - link [ref=f34e676] [cursor=pointer]:
+                    - /url: http://localhost:4201/carbon/com/138/home
+                    - text: Home
+                - listitem [aria-hidden] [ref=f34e293]
+                - listitem [ref=f34e295]:
+                  - link:
+                    - /url: http://localhost:4201/carbon/com/138/admin/data-lock
+                    - text: Data Lock Management
+          - generic [ref=f34e298]:
+            - generic [ref=f34e299]: Select Year
+            - generic [ref=f34e300]:
+              - combobox [ref=f34e677] [cursor=pointer]: "2024"
+              - textbox [aria-hidden]: "2024"
+              - group [aria-hidden]:
+                - generic: Select Year
+          - table [ref=f34e304]:
+            - rowgroup [ref=f34e305]:
+              - row [ref=f34e678]:
+                - columnheader [ref=f34e679]: Category
+                - columnheader [ref=f34e680]: Status
+                - columnheader [ref=f34e681]: Note
+                - columnheader [ref=f34e682]: Last Updated
+                - columnheader [ref=f34e683]: Actions
+            - rowgroup [ref=f34e312]:
+              - row [ref=f34e684]:
+                - cell [ref=f34e685]:
+                  - generic [ref=f34e511]: Carbon Emissions
+                - cell [ref=f34e687]:
+                  - generic [ref=f34e516]: Locked
+                - cell [ref=f34e689]: QA-IS-202611231305 gecici kilit
+                - cell [ref=f34e690]: 23.11.2026 18:33
+                - cell [ref=f34e691]:
+                  - button [ref=f34e692] [cursor=pointer]: Unlock
+              - row [ref=f34e694]:
+                - cell [ref=f34e695]:
+                  - generic [ref=f34e530]: Water Footprint
+                - cell [ref=f34e697]:
+                  - generic [ref=f34e535]: Open
+                - cell [ref=f34e699]: —
+                - cell [ref=f34e700]: —
+                - cell [ref=f34e701]:
+                  - button [ref=f34e702] [cursor=pointer]: Lock
+              - row [ref=f34e704]:
+                - cell [ref=f34e705]:
+                  - generic [ref=f34e549]: TSRS
+                - cell [ref=f34e707]:
+                  - generic [ref=f34e554]: Open
+                - cell [ref=f34e709]: —
+                - cell [ref=f34e710]: —
+                - cell [ref=f34e711]:
+                  - button [ref=f34e712] [cursor=pointer]: Lock
+              - row [ref=f34e714]:
+                - cell [ref=f34e715]:
+                  - generic [ref=f34e568]: GRI Reporting
+                - cell [ref=f34e717]:
+                  - generic [ref=f34e573]: Open
+                - cell [ref=f34e719]: —
+                - cell [ref=f34e720]: —
+                - cell [ref=f34e721]:
+                  - button [ref=f34e722] [cursor=pointer]: Lock
+              - row [ref=f34e724]:
+                - cell [ref=f34e725]:
+                  - generic [ref=f34e587]: PCAF Financial
+                - cell [ref=f34e727]:
+                  - generic [ref=f34e592]: Open
+                - cell [ref=f34e729]: —
+                - cell [ref=f34e730]: —
+                - cell [ref=f34e731]:
+                  - button [ref=f34e732] [cursor=pointer]: Lock
+              - row [ref=f34e734]:
+                - cell [ref=f34e735]:
+                  - generic [ref=f34e606]: Waste Management
+                - cell [ref=f34e737]:
+                  - generic [ref=f34e611]: Open
+                - cell [ref=f34e739]: —
+                - cell [ref=f34e740]: —
+                - cell [ref=f34e741]:
+                  - button [ref=f34e742] [cursor=pointer]: Lock
+  - generic [ref=f34e431] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f34e432]
+    - generic [ref=f34e744]:
+      - button "Open issues overlay" [ref=f34e745]:
+        - generic [ref=f34e746]:
+          - generic [aria-hidden] [ref=f34e747]: "0"
+          - generic [ref=f34e748]: "1"
+        - generic [ref=f34e749]: Issue
+      - button "Collapse issues badge" [ref=f34e750]
+  - alert [ref=f34e436]
+  - dialog "Unlock Carbon Emissions" [ref=f34e755]:
+    - heading "Unlock Carbon Emissions" [level=2] [ref=f34e756]
+    - generic [ref=f34e759]:
+      - generic: Note (optional)
+      - generic [ref=f34e760]:
+        - textbox "Note (optional)" [ref=f34e761]:
+          - /placeholder: Enter a note for this lock...
+        - group [aria-hidden]:
+          - generic: Note (optional)
+    - generic [ref=f34e762]:
+      - button "Cancel" [ref=f34e763] [cursor=pointer]
+      - button "Confirm" [ref=f34e764] [cursor=pointer]
